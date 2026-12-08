@@ -3,8 +3,11 @@
 from __future__ import annotations
 
 import base64
+import logging
 import os
 from pathlib import Path
+
+logger = logging.getLogger(__name__)
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DADOS = PROJECT_ROOT / "dados"
@@ -39,6 +42,7 @@ def _materialize_credentials() -> None:
     """
     auth_json = _env_value("NOTEBOOKLM_AUTH_JSON", "NOTEBOOKLM_AUTH_B64")
     if not auth_json:
+        logger.warning("sem NOTEBOOKLM_AUTH_JSON/B64: usando credencial já em disco")
         return
     STORAGE_PATH.parent.mkdir(parents=True, exist_ok=True)
     STORAGE_PATH.write_text(auth_json, encoding="utf-8")
@@ -48,6 +52,15 @@ def _materialize_credentials() -> None:
     )
     if master_json:
         (STORAGE_PATH.parent / "master_token.json").write_text(master_json, encoding="utf-8")
+
+    logger.info(
+        "credenciais materializadas: storage=%d bytes, master=%d bytes em %s",
+        STORAGE_PATH.stat().st_size,
+        (STORAGE_PATH.parent / "master_token.json").stat().st_size
+        if (STORAGE_PATH.parent / "master_token.json").exists()
+        else 0,
+        STORAGE_PATH.parent,
+    )
 
     # Com o arquivo em disco, o motor usa o master token para reemitir cookies.
     os.environ.pop("NOTEBOOKLM_AUTH_JSON", None)

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import logging
 import os
 
 from fastapi import FastAPI, Header, HTTPException
@@ -9,13 +10,25 @@ from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
 from . import __version__
-from .config import prepare_environment, registry_path
+from .config import STORAGE_PATH, prepare_environment, registry_path
 from .engine import open_engine
 from .models import NotebookEntry
 from .registry import Registry, RegistryError
 from .router import HubRouter
 
+logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
+
 app = FastAPI(title="NotebookLM Hub", version=__version__)
+
+
+@app.on_event("startup")
+def _startup() -> None:
+    prepare_environment()
+    logging.getLogger(__name__).info(
+        "hub iniciado: home=%s storage=%s",
+        os.environ.get("NOTEBOOKLM_HOME", "?"),
+        STORAGE_PATH.exists(),
+    )
 
 
 class AskBody(BaseModel):
