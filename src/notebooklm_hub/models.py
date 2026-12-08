@@ -73,3 +73,24 @@ class HubAnswer:
     @property
     def sucessos(self) -> tuple[NotebookAnswer, ...]:
         return tuple(r for r in self.respostas if not r.erro)
+
+    def to_dict(self) -> dict[str, object]:
+        return {
+            "pergunta": self.pergunta,
+            "destino": self.destino,
+            "respostas": [
+                {
+                    "notebook_id": r.notebook.id,
+                    "titulo": r.notebook.titulo,
+                    "papel": r.notebook.papel,
+                    "resposta": r.resposta,
+                    "conversa_id": r.conversa_id,
+                    "citacoes": [
+                        {"numero": c.numero, "fonte": c.fonte, "trecho": c.trecho}
+                        for c in r.citacoes
+                    ],
+                    "erro": r.erro,
+                }
+                for r in self.respostas
+            ],
+        }

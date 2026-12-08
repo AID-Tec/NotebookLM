@@ -68,6 +68,19 @@ def test_preserva_citacoes_do_motor():
     assert resposta.respostas[0].citacoes[0].fonte == "fonte-1"
 
 
+def test_to_dict_serializa_resposta_e_erros():
+    engine = FakeEngine(falhas={"b"})
+    resposta = asyncio.run(
+        HubRouter(engine).ask("pergunta", (_notebook("a", "A"), _notebook("b", "B")), destino="x")
+    )
+
+    dados = resposta.to_dict()
+
+    assert dados["destino"] == "x"
+    assert dados["respostas"][0]["titulo"] == "A"
+    assert dados["respostas"][1]["erro"]
+
+
 def test_sem_notebooks_falha_antes_de_chamar_o_motor():
     engine = FakeEngine()
 

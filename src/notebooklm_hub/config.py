@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import base64
 import os
 from pathlib import Path
 
@@ -18,11 +19,46 @@ def registry_path() -> Path:
     return Path(override).expanduser() if override else REGISTRY_PATH
 
 
+def _env_value(nome: str, nome_b64: str) -> str:
+    """Lê o valor puro ou a versão base64 (uma linha, sem escapes)."""
+    valor = os.environ.get(nome, "").strip()
+    if valor:
+        return valor
+    codificado = os.environ.get(nome_b64, "").strip()
+    if not codificado:
+        return ""
+    return base64.b64decode(codificado).decode("utf-8")
+
+
+def _materialize_credentials() -> None:
+    """Recria a credencial em disco a partir do cofre do host.
+
+    Na nuvem não há disco persistente: o ``storage_state`` e o ``master_token``
+    chegam por variável de ambiente e são gravados no perfil antes do primeiro
+    uso. Sem o arquivo do master token, o motor não consegue reemitir cookies.
+    """
+    auth_json = _env_value("NOTEBOOKLM_AUTH_JSON", "NOTEBOOKLM_AUTH_B64")
+    if not auth_json:
+        return
+    STORAGE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    STORAGE_PATH.write_text(auth_json, encoding="utf-8")
+
+    master_json = _env_value(
+        "NOTEBOOKLM_MASTER_TOKEN_JSON", "NOTEBOOKLM_MASTER_TOKEN_B64"
+    )
+    if master_json:
+        (STORAGE_PATH.parent / "master_token.json").write_text(master_json, encoding="utf-8")
+
+    # Com o arquivo em disco, o motor usa o master token para reemitir cookies.
+    os.environ.pop("NOTEBOOKLM_AUTH_JSON", None)
+
+
 def prepare_environment() -> None:
     """Aponta o motor para as credenciais locais do projeto, se existirem.
 
     Sem isso, o ``notebooklm-py`` procuraria ``~/.notebooklm`` e o hub não
     acharia o login feito pelo ``Login.bat``. Variável já definida vence.
     """
+    _materialize_credentials()
     if NOTEBOOKLM_HOME.is_dir():
         os.environ.setdefault("NOTEBOOKLM_HOME", str(NOTEBOOKLM_HOME))

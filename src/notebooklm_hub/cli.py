@@ -4,14 +4,13 @@ from __future__ import annotations
 
 import asyncio
 import json
-from typing import Any
 
 import typer
 
 from . import __version__
 from .config import STORAGE_PATH, prepare_environment, registry_path
 from .engine import open_engine
-from .models import HubAnswer, NotebookEntry
+from .models import HubAnswer, NotebookEntry, NotebookInfo
 from .registry import Registry, RegistryError
 from .router import HubRouter
 
@@ -38,27 +37,6 @@ def _entry_for(notebook_id: str) -> NotebookEntry:
         destinos=("avulso",),
         papel="desconhecido",
     )
-
-
-def _answer_to_dict(answer: HubAnswer) -> dict[str, Any]:
-    return {
-        "pergunta": answer.pergunta,
-        "destino": answer.destino,
-        "respostas": [
-            {
-                "notebook_id": r.notebook.id,
-                "titulo": r.notebook.titulo,
-                "papel": r.notebook.papel,
-                "resposta": r.resposta,
-                "conversa_id": r.conversa_id,
-                "citacoes": [
-                    {"numero": c.numero, "fonte": c.fonte, "trecho": c.trecho} for c in r.citacoes
-                ],
-                "erro": r.erro,
-            }
-            for r in answer.respostas
-        ],
-    }
 
 
 def _print_answer(answer: HubAnswer) -> None:
@@ -189,7 +167,7 @@ def ask(
     resposta = asyncio.run(_executar())
 
     if json_saida:
-        typer.echo(json.dumps(_answer_to_dict(resposta), ensure_ascii=False, indent=2))
+        typer.echo(json.dumps(resposta.to_dict(), ensure_ascii=False, indent=2))
     else:
         _print_answer(resposta)
 
@@ -221,7 +199,7 @@ def doctor(
     if online:
         prepare_environment()
 
-        async def _testar() -> list[Any]:
+        async def _testar() -> list[NotebookInfo]:
             async with open_engine() as engine:
                 return await engine.list_notebooks()
 
