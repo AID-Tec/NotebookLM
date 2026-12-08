@@ -97,28 +97,29 @@ API HTTP — nunca com o Google. A credencial do NotebookLM continua só na nuve
 hub mcp --listar
 
 # fumaça real: cliente MCP por stdio chama catalogo e fontes
-$env:HUB_API_TOKEN = (Get-Content -LiteralPath dados\hub_api_token.txt -Raw).Trim()
 .\.venv\Scripts\python.exe scripts\smoke_mcp.py
 ```
 
-O cliente MCP precisa de `HUB_API_URL` (padrão: a URL do Render) e
-`HUB_API_TOKEN` no ambiente. Exemplo de configuração, no formato de cliente
-com `type`/`command`/`environment` — ajuste ao seu:
+O servidor está registrado em `opencode.json` deste projeto. No PC ele lê o
+token do cofre local (`dados/hub_api_token.txt`), então o cliente não carrega
+segredo. Fora do PC, use `HUB_API_TOKEN` no ambiente (e `HUB_API_URL` se o hub
+não for o do Render).
+
+Configuração equivalente:
 
 ```json
 {
   "mcp": {
-    "notebooklm-hub": {
-      "type": "local",
-      "command": ["D:\\AIDSoluções\\tools\\NotebookLM\\.venv\\Scripts\\hub.exe", "mcp"],
-      "environment": {
-        "HUB_API_URL": "https://notebooklm-hub.onrender.com",
-        "HUB_API_TOKEN": "<token do cofre>"
+    "servers": {
+      "notebooklm-hub": {
+        "type": "local",
+        "command": ["D:\\AIDSoluções\\tools\\NotebookLM\\.venv\\Scripts\\hub.exe", "mcp"]
       }
     }
   }
 }
 ```
+
 
 ## Exemplo real
 

@@ -22,9 +22,10 @@
   como `READY`; o reenvio do mesmo arquivo voltou `existente: mesmo conteúdo já
   enviado`; o arquivo foi removido e o notebook voltou a 44/50.
 - **F2 concluída**: servidor MCP (`hub mcp`, stdio) expõe `catalogo`, `consultar`,
-  `fontes` e `ingerir`; fala só com a API HTTP. Validado com cliente MCP real por
-  stdio (`scripts/smoke_mcp.py`): catálogo e fontes de produção retornaram.
-- Testes: 54 passando. `ruff check src` e `ruff check scripts` limpos.
+  `fontes` e `ingerir`; fala só com a API HTTP. Registrado no `opencode.json` do
+  projeto, conectado ao vivo. Validado nesta sessão pelo próprio agente:
+  `catalogo` (1 notebook), `fontes` (44/50) e `consultar` com **34 citações**.
+- Testes: 56 passando. `ruff check src` e `ruff check scripts` limpos.
 - Repositório: `https://github.com/AID-Tec/NotebookLM` (público), branch `main`.
 - `AGENTS.md` completo, com commit próprio. Histórico do repositório limpo do
   arquivo que continha o token antigo (backup em `dados/`).

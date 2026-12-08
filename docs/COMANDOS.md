@@ -57,29 +57,31 @@ python -m venv .venv
 .\.venv\Scripts\hub.exe mcp
 
 # fumaça real: cliente MCP por stdio chama catalogo e fontes
-$env:HUB_API_URL = "https://notebooklm-hub.onrender.com"
-$env:HUB_API_TOKEN = (Get-Content -LiteralPath dados\hub_api_token.txt -Raw).Trim()
 .\.venv\Scripts\python.exe scripts\smoke_mcp.py
 ```
 
 Ferramentas: `catalogo`, `consultar`, `fontes`, `ingerir`. O servidor fala só
-com a API HTTP: `HUB_API_URL` (padrão: Render) e `HUB_API_TOKEN` no ambiente do
-cliente. Exemplo de configuração em um cliente MCP:
+com a API HTTP; o token vem do ambiente ou, no PC, de
+`dados/hub_api_token.txt`. `HUB_API_URL` ausente usa a URL do Render.
+
+Configuração no cliente (`opencode.json` do projeto já tem esta entrada):
 
 ```json
 {
   "mcp": {
-    "notebooklm-hub": {
-      "type": "local",
-      "command": ["D:\\AIDSoluções\\tools\\NotebookLM\\.venv\\Scripts\\hub.exe", "mcp"],
-      "environment": {
-        "HUB_API_URL": "https://notebooklm-hub.onrender.com",
-        "HUB_API_TOKEN": "<token do cofre>"
+    "servers": {
+      "notebooklm-hub": {
+        "type": "local",
+        "command": ["D:\\AIDSoluções\\tools\\NotebookLM\\.venv\\Scripts\\hub.exe", "mcp"]
       }
     }
   }
 }
 ```
+
+No PC, o token sai do cofre local (`dados/hub_api_token.txt`); fora do PC,
+`HUB_API_TOKEN` e `HUB_API_URL` vão no ambiente do cliente. O servidor está
+registrado em `opencode.json` deste projeto (criado com `opencode mcp add`).
 
 ## Ingestão
 

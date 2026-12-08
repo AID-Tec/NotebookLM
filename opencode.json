@@ -1,0 +1,13 @@
+{
+  "mcp": {
+    "servers": {
+      "notebooklm-hub": {
+        "type": "local",
+        "command": [
+          "D:\\AIDSoluções\\tools\\NotebookLM\\.venv\\Scripts\\hub.exe",
+          "mcp"
+        ]
+      }
+    }
+  }
+}

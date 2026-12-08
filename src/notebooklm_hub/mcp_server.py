@@ -13,6 +13,7 @@ from pathlib import Path
 import httpx
 from mcp.server.mcpserver import MCPServer
 
+from .config import DADOS
 from .ingest import EXTENSOES_SUPORTADAS, coletar
 
 URL_PADRAO = "https://notebooklm-hub.onrender.com"
@@ -31,11 +32,24 @@ servidor = MCPServer(
 )
 
 
+def _token() -> str:
+    """Token da API: ambiente primeiro; no PC, cai no cofre local."""
+    direto = os.environ.get("HUB_API_TOKEN", "").strip()
+    if direto:
+        return direto
+    try:
+        return (DADOS / "hub_api_token.txt").read_text(encoding="utf-8").strip()
+    except OSError:
+        return ""
+
+
 def _cliente() -> httpx.Client:
     url = os.environ.get("HUB_API_URL", URL_PADRAO).rstrip("/")
-    token = os.environ.get("HUB_API_TOKEN", "").strip()
+    token = _token()
     if not token:
-        raise RuntimeError("HUB_API_TOKEN não configurado no ambiente do MCP")
+        raise RuntimeError(
+            "HUB_API_TOKEN não configurado e dados/hub_api_token.txt ausente"
+        )
     return httpx.Client(base_url=url, headers={"x-hub-token": token}, timeout=TIMEOUT)
 
 

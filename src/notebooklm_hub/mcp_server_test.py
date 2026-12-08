@@ -40,9 +40,10 @@ class FakeCliente:
 
 
 @pytest.fixture(autouse=True)
-def _token(monkeypatch: pytest.MonkeyPatch) -> None:
+def _token(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
     monkeypatch.setenv("HUB_API_TOKEN", "token-de-teste")
     monkeypatch.setenv("HUB_API_URL", "https://exemplo.test")
+    monkeypatch.setattr(mcp_server, "DADOS", tmp_path)
 
 
 def _usar(monkeypatch: pytest.MonkeyPatch, resposta: FakeResposta) -> FakeCliente:
@@ -137,3 +138,20 @@ def test_sem_token_devolve_erro(monkeypatch: pytest.MonkeyPatch) -> None:
 
     assert resultado["ok"] is False
     assert "HUB_API_TOKEN" in resultado["erro"]
+
+
+def test_token_cai_no_cofre_local(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    monkeypatch.delenv("HUB_API_TOKEN", raising=False)
+    (tmp_path / "hub_api_token.txt").write_text("token-do-cofre\n", encoding="utf-8")
+
+    assert mcp_server._token() == "token-do-cofre"
+
+
+def test_token_do_ambiente_vence_o_cofre(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    (tmp_path / "hub_api_token.txt").write_text("token-do-cofre", encoding="utf-8")
+
+    assert mcp_server._token() == "token-de-teste"
