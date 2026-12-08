@@ -50,27 +50,27 @@ Global rules (`~/.config/opencode/AGENTS.md`) also apply. This file wins on conf
 <!-- PT: Tudo fica DENTRO da pasta única. Clones ou espelhos de outros repositórios também ficam dentro dela, em espelhos/ (no .gitignore). -->
 - Forbidden to create, change, move or install anything outside it without explicit authorization. If needed, stop and say: what, where exactly and why.
 <!-- PT: Proibido criar, alterar, mover ou instalar algo fora dela sem autorização explícita. Se necessário, pare e diga: o quê, onde exatamente e por quê. -->
-- Read-only references (consult only): [PATHS or "none"].
+- Read-only references (consult only): `D:\AIDSoluções\conexoes` (cofre e preferências) e `D:\AIDSoluções\docs`.
 <!-- PT: Referências somente leitura (só consulta): caminhos, ou "nenhuma". -->
-- Off-limits folders (never read, edit or copy): [PATHS or "none"].
+- Off-limits folders (never read, edit or copy): `D:\AnDes` (área separada, proibida pela `AREA.md`).
 <!-- PT: Pastas proibidas (nunca ler, editar nem copiar): caminhos, ou "nenhuma". -->
 
 ### 5. Scope
 <!-- PT: 5. Escopo -->
-- The project DOES: [list].
+- The project DOES: manter um catálogo de notebooks do NotebookLM com destinos M:N; rotear perguntas por destino e devolver respostas citadas; ingerir documentos locais respeitando o teto de 50 fontes por notebook; expor CLI, API HTTP e MCP; servir de agente de suporte, consulta e resumo sobre fontes próprias.
 <!-- PT: O projeto FAZ: lista. -->
-- The project does NOT do: [list].
+- The project does NOT do: hospedar o conteúdo do NotebookLM; burlar cota ou automatizar login do Google; responder sem fonte citada; guardar dado de cliente fora do banco gratuito aprovado.
 <!-- PT: O projeto NÃO faz: lista. -->
-- Users and access: [only the owner | team | clients; login needed? who is admin?].
+- Users and access: dono como admin (CLI e API com token). Clientes entram só na F4, pelo portal com login multi-tenant.
 <!-- PT: Usuários e acesso: só o dono, equipe ou clientes; precisa de login? quem é o admin? -->
-- Coverage and platform: [city | Brazil | other; web | Windows | CLI].
+- Coverage and platform: Brasil; CLI no Windows (PC do dono) e API HTTP na nuvem (Render free), com Postgres Neon.
 <!-- PT: Abrangência e plataforma: cidade, Brasil ou outra; web, Windows ou linha de comando. -->
 
 ### 6. Data and privacy
 <!-- PT: 6. Dados e privacidade -->
-- Data sources: [list: APIs, public sites, files]. Use only public data, respecting each source's terms of use and `robots.txt`. Record every source in `docs/DECISOES.md`.
+- Data sources: notebooks do NotebookLM do dono (Google) e documentos locais enviados por ele (PDF, texto, markdown, docx, epub). Nada de scraping de sites públicos. Cada fonte entra registrada em `docs/DECISOES.md`.
 <!-- PT: Fontes de dados: lista. Usar somente dados públicos, respeitando os termos de uso e o robots.txt de cada fonte. Registrar toda fonte em docs/DECISOES.md. -->
-- Personal or sensitive data ([which]): keep in `dados/` (in `.gitignore`); never push without owner authorization. Never invent data; record the origin of each item.
+- Personal or sensitive data (credenciais Google, conteúdo dos notebooks e dos documentos): keep in `dados/` (in `.gitignore`); never push without owner authorization. Never invent data; record the origin of each item.
 <!-- PT: Dados pessoais ou sensíveis: ficam em dados/ (no .gitignore); nunca subir sem autorização do dono. Nunca inventar dados; registrar a origem de cada item. -->
 
 ### 7. Hosting and resources (optional)
@@ -84,7 +84,7 @@ Global rules (`~/.config/opencode/AGENTS.md`) also apply. This file wins on conf
 
 ### 8. Stack and commands
 <!-- PT: 8. Stack e comandos -->
-- Stack: [defined stack | "not defined: choose per global rule 9 after the interview"]. Do not switch without approval.
+- Stack: Python 3.12+ (3.14 no PC), `notebooklm-py` 0.8.7, Typer, PyYAML, FastAPI/Uvicorn, psycopg; testes com pytest e lint com ruff. Nuvem: Render free + Postgres Neon free; rotinas em GitHub Actions. Do not switch without approval.
 <!-- PT: Stack: a definida, ou "não definida: escolher pela regra global 9 após a entrevista". Não trocar sem aprovação. -->
 - Commands: `docs/COMANDOS.md` (filled by the AI with commands that already exist; the owner may edit). Never guess a command.
 <!-- PT: Comandos: docs/COMANDOS.md (preenchido pela IA só com comandos que já existem; o dono pode editar). Nunca chutar comando. -->
@@ -93,28 +93,28 @@ Global rules (`~/.config/opencode/AGENTS.md`) also apply. This file wins on conf
 <!-- PT: 9. Segredos e arquivos protegidos -->
 - Secrets live only in `.env` at the project root (in `.gitignore`) and in a vault/environment variable. `.env.example` has names only, with empty values. Docs may contain variable names, never values.
 <!-- PT: Segredos ficam só no .env da raiz (no .gitignore) e em cofre/variável de ambiente. O .env.example tem só nomes, com valores vazios. Docs podem ter nomes de variáveis, nunca valores. -->
-- Never print, edit, move or commit `.env` and any file with keys or tokens (global rule 13). Also protected: [LIST or "none"].
+- Never print, edit, move or commit `.env` and any file with keys or tokens (global rule 13). Also protected: todo o `dados/` (chave de deploy, `storage_state.json`, tokens da API e credenciais exportadas para a nuvem).
 <!-- PT: Nunca exibir, editar, mover ou commitar o .env e arquivos com chaves ou tokens (regra global 13). Também protegidos: lista, ou "nenhum". -->
-- Never versionable: `.env`, `espelhos/`, `dados/`, `tmp-projeto/`, [OTHERS].
+- Never versionable: `.env`, `espelhos/`, `dados/`, `tmp-projeto/`, `.expx/`, `.claude/`, `.opencode/`, `*.log`.
 <!-- PT: Nunca versionar: .env, espelhos/, dados/, tmp-projeto/ e outros. -->
 
 ### 10. Autonomy
 <!-- PT: 10. Autonomia -->
-- The AI may act alone and report afterwards: [list of safe, repeatable actions].
+- The AI may act alone and report afterwards: criar e editar arquivos dentro da pasta, rodar testes e lint, instalar dependências no `.venv`, gerar documentação, rodar o hub localmente, consultar em leitura o Neon (SQL de SELECT) e os logs/deploys do Render, disparar os workflows de verificação (keepalive e vigia).
 <!-- PT: A IA pode agir sozinha e avisar depois: lista de ações seguras e repetíveis. -->
-- Always ask first: push [or "push authorized after validation"], deleting files, schema or locked-rule changes, paid services, production actions, anything outside the folder.
+- Always ask first: push (autorizado após validação: testes e ruff verdes), deleting files, schema or locked-rule changes, paid services, production actions, anything outside the folder.
 <!-- PT: Sempre perguntar antes: push (ou "push autorizado após validação"), apagar arquivos, mudar schema ou regras travadas, serviços pagos, ações em produção, qualquer coisa fora da pasta. -->
 
 ### 11. Business and content rules (optional)
 <!-- PT: 11. Regras de negócio e conteúdo (opcional) -->
-- Locked rules (tone, CTA, what must never be disclosed, proof requirements): [list].
+- Locked rules (tone, CTA, what must never be disclosed, proof requirements): nunca revelar valores de segredo; a nuvem recebe só cookies, nunca o master token; a mesma credencial não pode ser usada no PC e na nuvem ao mesmo tempo; toda resposta do agente precisa de fonte citada.
 <!-- PT: Regras travadas (tom, CTA, o que nunca divulgar, exigência de provas): lista. -->
-- Forbidden/required terms: [list].
+- Forbidden/required terms: nunca afirmar que o limite de 50 fontes por notebook foi removido ou burlado (a estratégia é distribuir em mais notebooks); nunca prometer login automatizado do Google; sempre citar a fonte.
 <!-- PT: Termos proibidos ou obrigatórios: lista. -->
 
 ### 12. Routines (optional)
 <!-- PT: 12. Rotinas (opcional) -->
-- Scheduled or automatic jobs: [what, when, where it runs]. Periodic updates: [minimum frequency, who configures it].
+- Scheduled or automatic jobs: `keepalive.yml` a cada 10 min e `vigia-credencial.yml` a cada 6h, ambos em GitHub Actions; deploy automático no Render a cada push na `main`. Periodic updates: `docs/STATUS.md` a cada sessão; `docs/DECISOES.md` só acrescenta e é atualizado quando há decisão nova.
 <!-- PT: Tarefas agendadas ou automáticas: o quê, quando, onde roda. Atualizações periódicas: frequência mínima, quem configura. -->
 
 ### 13. Documentation and status
