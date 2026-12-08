@@ -56,6 +56,36 @@ curl.exe -s -H "x-hub-token: $env:HUB_API_TOKEN" http://127.0.0.1:8799/auth/chec
 curl.exe -s -X POST http://127.0.0.1:8799/ask -H "x-hub-token: $env:HUB_API_TOKEN" -H "Content-Type: application/json" -d '{\"pergunta\":\"...\",\"destino\":\"reforma-tributaria\"}'
 ```
 
+## Ciclo de credencial (quando o vigia avisar)
+
+```powershell
+# 1. login novo na conta dedicada (Edge)
+.\Login.bat
+
+# 2. exportar só os cookies + versão
+.\.venv\Scripts\python.exe scripts\export_cloud_credentials.py
+# imprime NOTEBOOKLM_AUTH_VERSAO=<timestamp> — use esse valor no passo 3
+
+# 3. no Render, atualizar NOTEBOOKLM_AUTH_B64 e NOTEBOOKLM_AUTH_VERSAO
+#    e reiniciar o serviço
+```
+
+A versão é o que faz a credencial nova vencer a que está no banco. Sem
+`DATABASE_URL` o hub usa apenas o arquivo local (modo PC).
+
+## Banco (Neon)
+
+| Variável | Uso |
+| --- | --- |
+| `DATABASE_URL` | URI do projeto Neon `NotebookLM`; liga a persistência |
+| `NOTEBOOKLM_AUTH_VERSAO` | marcador de qual credencial é a mais nova |
+
+Conferir o que está guardado:
+
+```sql
+SELECT id, versao, length(conteudo) AS bytes, atualizado_em FROM credencial;
+```
+
 ## Rotinas automáticas (GitHub Actions)
 
 | Workflow | Quando | O que faz |
@@ -74,6 +104,7 @@ $env:GIT_SSH_COMMAND='ssh -i "D:\AIDSoluções\tools\NotebookLM\dados\deploy_key
 git push origin main
 ```
 
-> O Render não tem o app do GitHub neste repositório, então o auto-deploy não
-> dispara: publicar exige `RENDER_TRIGGER_DEPLOY` (via Composio) ou o botão no
-> painel.
+> O app do GitHub já está instalado em `AID-Tec` para este repositório: **todo
+> push na `main` dispara deploy automático** (`trigger=new_commit`). Se o deploy
+> não aparecer, confira a instalação do app no Render; o botão manual continua
+> disponível no painel.
