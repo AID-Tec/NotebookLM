@@ -17,12 +17,14 @@
 - **Credencial persistida no Neon** (projeto `NotebookLM`): semeada no boot,
   restaurada após restart (comprovado: `credencial restaurada do banco`) e
   regravada quando o Google rotaciona cookies.
-- **F1 concluída (ingestão)**: `hub sources` lista fontes e vagas; `hub ingest`
-  envia arquivos sem duplicar (título normalizado + manifesto SHA-256) e
-  distribui entre os notebooks do destino até o teto de 50.
-- Testes: 39 passando. `ruff check src` e `ruff check scripts` limpos.
+- **F1 concluída e validada em produção**: `hub sources` listou **44 fontes**
+  (6 vagas) e `POST /ingest` enviou um arquivo de teste em **9s**, que apareceu
+  como `READY`; o reenvio do mesmo arquivo voltou `existente: mesmo conteúdo já
+  enviado`; o arquivo foi removido e o notebook voltou a 44/50.
+- Testes: 46 passando. `ruff check src` e `ruff check scripts` limpos.
 - Repositório: `https://github.com/AID-Tec/NotebookLM` (público), branch `main`.
-- `AGENTS.md` completo, com commit próprio.
+- `AGENTS.md` completo, com commit próprio. Histórico do repositório limpo do
+  arquivo que continha o token antigo (backup em `dados/`).
 
 ## Regras que não podem ser quebradas
 
@@ -36,19 +38,15 @@
 
 ## Pendências
 
-- **Validar a ingestão na conta real**: a CLI foi testada com motor falso e a
-  fiação conferida, mas o teste ao vivo não pode rodar enquanto a credencial do
-  PC estiver "gasta" pela nuvem. Na próxima rotação (`Login.bat`), rodar
-  `hub sources` e um `hub ingest --dry-run`, depois um envio pequeno.
-- Dar à conta dedicada permissão de **Editora** nos notebooks que vão receber
-  documentos (hoje o notebook de teste é `viewer`).
+- **Testar o envio local** (`hub ingest` no PC): o fluxo pela API está validado;
+  o comando local usa a mesma lógica, mas só pode rodar com credencial recém-
+  logada no PC, para não derrubar a sessão da nuvem.
 - O re-login no Google continua humano por desenho; a automação cobre detecção
   (e-mail) e continuidade da sessão (persistência + rotação).
 - Serviço n8n segue no ar sem uso, mantido acordado por um cron do cron-job.org.
 
 ## Próximos passos
 
-1. Validar `hub sources` / `hub ingest` na conta real (após rotação de login).
-2. F2: servidor MCP expondo `ask`, `sources` e `ingest` para agentes.
-3. Registrar mais notebooks/destinos em `notebooks.yaml` (começar por suporte).
-4. Portal multi-tenant (F4) depois do MCP.
+1. F2: servidor MCP expondo `ask`, `sources` e `ingest` para agentes.
+2. Registrar mais notebooks/destinos em `notebooks.yaml` (começar por suporte).
+3. Portal multi-tenant (F4) depois do MCP.

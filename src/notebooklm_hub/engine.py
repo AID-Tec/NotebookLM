@@ -15,6 +15,13 @@ class NotebookLMEngine:
     def __init__(self, client: NotebookLMClient) -> None:
         self._client = client
 
+    @staticmethod
+    def _rotulo(valor: object) -> str:
+        """Enum vira o valor legível (``SourceType.PDF`` -> ``pdf``)."""
+        if valor is None:
+            return ""
+        return str(getattr(valor, "value", valor))
+
     async def list_notebooks(self) -> list[NotebookInfo]:
         itens = await self._client.notebooks.list()
         return [
@@ -32,7 +39,7 @@ class NotebookLMEngine:
             SourceInfo(
                 id=item.id,
                 titulo=item.title or "",
-                tipo=str(getattr(item, "kind", "") or "desconhecido"),
+                tipo=self._rotulo(getattr(item, "kind", None)) or "desconhecido",
                 status=str(getattr(getattr(item, "status", None), "name", "") or ""),
             )
             for item in itens
@@ -56,7 +63,7 @@ class NotebookLMEngine:
         return SourceInfo(
             id=fonte.id,
             titulo=fonte.title or titulo or "",
-            tipo=str(getattr(fonte, "kind", "") or "desconhecido"),
+            tipo=self._rotulo(getattr(fonte, "kind", None)) or "desconhecido",
             status=str(getattr(getattr(fonte, "status", None), "name", "") or ""),
         )
 
