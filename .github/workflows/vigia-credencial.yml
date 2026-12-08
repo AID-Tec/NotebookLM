@@ -1,0 +1,39 @@
+name: vigia-credencial
+
+# Se a sessão do NotebookLM morrer, /auth/check devolve 503, o job falha e o
+# GitHub manda e-mail para o dono do repositório. Assim o refazer-login só
+# acontece quando realmente precisa.
+#
+# Rodar depois do keepalive (minuto 17) evita pegar o cold start do Render.
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Perguntar ao hub se a sessão vale
+        env:
+          HUB_API_TOKEN: ${{ secrets.HUB_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${HUB_API_TOKEN:-}" ]; then
+            echo "segredo HUB_API_TOKEN ausente no repositório" >&2
+            exit 1
+          fi
+          body=$(mktemp)
+          code=$(curl -sS -o "$body" -w '%{http_code}' --max-time 180 \
+            -H "x-hub-token: $HUB_API_TOKEN" \
+            https://notebooklm-hub.onrender.com/auth/check || true)
+          echo "HTTP $code"
+          cat "$body"
+          if [ "$code" != "200" ]; then
+            echo "sessão do NotebookLM inválida: refaça o login local e atualize NOTEBOOKLM_AUTH_B64" >&2
+            exit 1
+          fi

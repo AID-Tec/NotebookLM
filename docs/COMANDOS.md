@@ -52,8 +52,20 @@ $env:HUB_API_TOKEN = (Get-Content -LiteralPath dados\hub_api_token.txt -Raw).Tri
 # exemplos de chamada
 curl.exe -s http://127.0.0.1:8799/health
 curl.exe -s -H "x-hub-token: $env:HUB_API_TOKEN" http://127.0.0.1:8799/notebooks
+curl.exe -s -H "x-hub-token: $env:HUB_API_TOKEN" http://127.0.0.1:8799/auth/check
 curl.exe -s -X POST http://127.0.0.1:8799/ask -H "x-hub-token: $env:HUB_API_TOKEN" -H "Content-Type: application/json" -d '{\"pergunta\":\"...\",\"destino\":\"reforma-tributaria\"}'
 ```
+
+## Rotinas automáticas (GitHub Actions)
+
+| Workflow | Quando | O que faz |
+| --- | --- | --- |
+| `keepalive.yml` | a cada 10 min | bate em `/health` para o Render free não dormir |
+| `vigia-credencial.yml` | a cada 6h | chama `/auth/check`; se a sessão cair, o job falha e o GitHub avisa |
+
+O token usado pelo vigia fica no segredo `HUB_API_TOKEN` do repositório. Para
+trocar o token: gerar novo, gravar `dados/hub_api_token.txt`, atualizar a env var
+no Render e recriar o segredo do GitHub (cifrado com a chave pública do repo).
 
 ## Git
 

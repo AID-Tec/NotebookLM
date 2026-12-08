@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import logging
 import os
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Header, HTTPException
 from fastapi.responses import JSONResponse
@@ -18,17 +20,19 @@ from .router import HubRouter
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
 
-app = FastAPI(title="NotebookLM Hub", version=__version__)
 
-
-@app.on_event("startup")
-def _startup() -> None:
+@asynccontextmanager
+async def _lifespan(_: FastAPI) -> AsyncIterator[None]:
     prepare_environment()
     logging.getLogger(__name__).info(
         "hub iniciado: home=%s storage=%s",
         os.environ.get("NOTEBOOKLM_HOME", "?"),
         STORAGE_PATH.exists(),
     )
+    yield
+
+
+app = FastAPI(title="NotebookLM Hub", version=__version__, lifespan=_lifespan)
 
 
 class AskBody(BaseModel):
@@ -83,6 +87,28 @@ def notebooks(
             for n in entradas
         ],
     }
+
+
+@app.get("/auth/check")
+async def auth_check(
+    x_hub_token: str | None = Header(default=None),
+) -> JSONResponse:
+    """Diz se a sessão do NotebookLM ainda vale, sem gastar cota de resposta.
+
+    Serve para o vigia agendado: se o Google revogar a sessão, isto devolve 503
+    e o job falha, avisando o dono para refazer o login.
+    """
+    _check_token(x_hub_token)
+    prepare_environment()
+    try:
+        async with open_engine() as engine:
+            infos = await engine.list_notebooks()
+    except Exception as exc:  # noqa: BLE001 - qualquer falha de auth vira 503
+        return JSONResponse(
+            status_code=503,
+            content={"status": "invalida", "erro": str(exc)[:300]},
+        )
+    return JSONResponse(status_code=200, content={"status": "ok", "notebooks": len(infos)})
 
 
 @app.post("/ask")
