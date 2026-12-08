@@ -158,3 +158,44 @@ def _hash(conteudo: str | None) -> str | None:
     if not conteudo:
         return None
     return hashlib.sha256(conteudo.encode("utf-8")).hexdigest()
+
+
+TABELA_ESTADO = """
+CREATE TABLE IF NOT EXISTS estado (
+    id TEXT PRIMARY KEY,
+    conteudo JSONB NOT NULL,
+    atualizado_em TIMESTAMPTZ NOT NULL DEFAULT now()
+)
+"""
+
+
+def carregar_json(chave: str) -> dict[str, object]:
+    """Lê um estado JSON arbitrário (ex.: manifesto de ingestão)."""
+    try:
+        with _conectar() as conn, conn.cursor() as cur:
+            cur.execute("SELECT conteudo FROM estado WHERE id = %s", (chave,))
+            linha = cur.fetchone()
+    except Exception as exc:  # noqa: BLE001 - estado ausente não derruba o hub
+        logger.warning("estado %s indisponível: %s", chave, exc)
+        return {}
+    if not linha or not isinstance(linha[0], dict):
+        return {}
+    return linha[0]
+
+
+def salvar_json(chave: str, dados: dict[str, object]) -> None:
+    """Grava um estado JSON arbitrário (ex.: manifesto de ingestão)."""
+    from psycopg.types.json import Jsonb
+
+    with _conectar() as conn, conn.cursor() as cur:
+        cur.execute(TABELA_ESTADO)
+        cur.execute(
+            """
+            INSERT INTO estado (id, conteudo, atualizado_em)
+            VALUES (%s, %s, now())
+            ON CONFLICT (id) DO UPDATE
+               SET conteudo = EXCLUDED.conteudo,
+                   atualizado_em = now()
+            """,
+            (chave, Jsonb(dados)),
+        )

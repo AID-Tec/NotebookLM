@@ -15,11 +15,16 @@ from .ingest import (
     chave_titulo,
     coletar,
     planejar,
+    salvar_manifesto,
 )
 from .models import NotebookEntry, SourceInfo
 
 NB1 = NotebookEntry(id="nb1", titulo="Notebook 1", destinos=("d",))
 NB2 = NotebookEntry(id="nb2", titulo="Notebook 2", destinos=("d",))
+
+
+def _persistir_em(caminho: Path):
+    return lambda manifesto: salvar_manifesto(caminho, manifesto)
 
 
 def _arquivo(nome: str, sha: str = "abc") -> Arquivo:
@@ -164,7 +169,7 @@ class FakeEngine:
     async def list_sources(self, notebook_id: str) -> list[SourceInfo]:
         return []
 
-    async def upload_file(self, notebook_id, caminho, titulo=None, timeout=300.0) -> SourceInfo:
+    async def upload_file(self, notebook_id, caminho, titulo=None, timeout=300.0, esperar=True):
         if caminho.name in self._falhar:
             raise RuntimeError("falha simulada")
         self.enviados.append((notebook_id, caminho.name))
@@ -180,7 +185,7 @@ def test_aplicar_envia_e_registra_manifesto(tmp_path: Path) -> None:
     manifesto: dict[str, object] = {}
     caminho = tmp_path / "manifest.json"
 
-    resultados = asyncio.run(aplicar(plano, engine, manifesto, caminho))
+    resultados = asyncio.run(aplicar(plano, engine, manifesto, _persistir_em(caminho)))
 
     assert [r.ok for r in resultados] == [True]
     assert engine.enviados == [("nb1", "novo.pdf")]
@@ -197,7 +202,9 @@ def test_aplicar_substitui_apagando_antes(tmp_path: Path) -> None:
     )
     engine = FakeEngine()
 
-    resultados = asyncio.run(aplicar(plano, engine, manifesto, tmp_path / "m.json"))
+    resultados = asyncio.run(
+        aplicar(plano, engine, manifesto, _persistir_em(tmp_path / "m.json"))
+    )
 
     assert resultados[0].ok
     assert engine.apagados == [("nb1", "s1")]
@@ -213,7 +220,7 @@ def test_aplicar_continua_apos_falha(tmp_path: Path) -> None:
     )
     engine = FakeEngine(falhar=("ruim.pdf",))
 
-    resultados = asyncio.run(aplicar(plano, engine, {}, tmp_path / "m.json"))
+    resultados = asyncio.run(aplicar(plano, engine, {}, _persistir_em(tmp_path / "m.json")))
 
     assert [r.ok for r in resultados] == [False, True]
     assert "falha simulada" in resultados[0].erro

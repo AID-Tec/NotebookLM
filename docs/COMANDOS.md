@@ -77,7 +77,15 @@ $env:HUB_API_TOKEN = (Get-Content -LiteralPath dados\hub_api_token.txt -Raw).Tri
 curl.exe -s http://127.0.0.1:8799/health
 curl.exe -s -H "x-hub-token: $env:HUB_API_TOKEN" http://127.0.0.1:8799/notebooks
 curl.exe -s -H "x-hub-token: $env:HUB_API_TOKEN" http://127.0.0.1:8799/auth/check
+curl.exe -s -H "x-hub-token: $env:HUB_API_TOKEN" "http://127.0.0.1:8799/sources?destino=reforma-tributaria"
 curl.exe -s -X POST http://127.0.0.1:8799/ask -H "x-hub-token: $env:HUB_API_TOKEN" -H "Content-Type: application/json" -d '{\"pergunta\":\"...\",\"destino\":\"reforma-tributaria\"}'
+
+# ingestão por multipart (simular e enviar)
+curl.exe -s -X POST http://127.0.0.1:8799/ingest -H "x-hub-token: $env:HUB_API_TOKEN" -F "destino=reforma-tributaria" -F "simular=true" -F "arquivos=@dados\entrada\nota.pdf"
+curl.exe -s -X POST http://127.0.0.1:8799/ingest -H "x-hub-token: $env:HUB_API_TOKEN" -F "destino=reforma-tributaria" -F "arquivos=@dados\entrada\nota.pdf"
+
+# remover uma fonte enviada por engano
+curl.exe -s -X DELETE "http://127.0.0.1:8799/sources/<notebook_id>/<source_id>" -H "x-hub-token: $env:HUB_API_TOKEN"
 ```
 
 ## Ciclo de credencial (quando o vigia avisar)

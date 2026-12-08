@@ -12,6 +12,8 @@ Datas em `AAAA-MM-DD`.
   destino, sem reenviar o que já existe e respeitando o teto de 50.
 - Deduplicação por título normalizado e por SHA-256 (`dados/ingest_manifest.json`).
 - `--dry-run`, `--substituir`, `--teto`, `--timeout` e `--json` na ingestão.
+- `GET /sources` e `POST /ingest` (multipart) na API, com manifesto no Postgres.
+- `DELETE /sources/{notebook_id}/{source_id}` para remover envio errado.
 - `/auth/check` na API: valida a sessão do NotebookLM sem gastar cota de resposta.
 - Persistência da credencial rotacionada no Postgres (Neon), com restauração no boot.
 - Workflows `keepalive.yml` (10 min) e `vigia-credencial.yml` (6h) no GitHub Actions.

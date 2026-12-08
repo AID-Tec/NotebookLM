@@ -44,12 +44,13 @@ class NotebookLMEngine:
         caminho: Path,
         titulo: str | None = None,
         timeout: float = 300.0,
+        esperar: bool = True,
     ) -> SourceInfo:
         fonte = await self._client.sources.add_file(
             notebook_id,
             caminho,
             title=titulo,
-            wait=True,
+            wait=esperar,
             wait_timeout=timeout,
         )
         return SourceInfo(

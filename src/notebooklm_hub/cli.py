@@ -20,6 +20,7 @@ from .ingest import (
     coletar,
     manifesto_path,
     planejar,
+    salvar_manifesto,
     teto_padrao,
 )
 from .models import HubAnswer, NotebookEntry, NotebookInfo, SourceInfo
@@ -321,11 +322,15 @@ def ingestar(
 
     if not simular:
         manifesto = carregar_manifesto()
+        destino_manifesto = manifesto_path()
+
+        def _persistir(dados: dict[str, object]) -> None:
+            salvar_manifesto(destino_manifesto, dados)
 
         async def _aplicar():
             async with open_engine() as engine:
                 return await aplicar(
-                    plano, engine, manifesto, manifesto_path(), timeout=timeout
+                    plano, engine, manifesto, _persistir, timeout=timeout
                 )
 
         resultados = asyncio.run(_aplicar())

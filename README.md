@@ -72,6 +72,11 @@ Formatos aceitos: `.pdf .txt .md .markdown .docx .epub .csv .pptx`. Arquivos com
 o mesmo conteúdo são enviados uma vez só. Extensões fora da lista vão para o
 relatório de ignorados, sem interromper o lote.
 
+A mesma ingestão existe na API HTTP, para quando a credencial viva estiver na
+nuvem: `POST /ingest` (multipart, campos `destino` ou `notebook`, `simular`,
+`substituir`, `teto`) e `GET /sources` para conferir. O manifesto fica no
+Postgres (Neon), então a deduplicação sobrevive a reinícios.
+
 ## Exemplo real
 
 ```text

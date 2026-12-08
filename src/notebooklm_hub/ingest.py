@@ -17,7 +17,7 @@ import hashlib
 import json
 import os
 import unicodedata
-from collections.abc import Iterable, Mapping, Sequence
+from collections.abc import Callable, Iterable, Mapping, Sequence
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from pathlib import Path
@@ -85,6 +85,7 @@ class EngineIngestao(Protocol):
         caminho: Path,
         titulo: str | None = None,
         timeout: float = 300.0,
+        esperar: bool = True,
     ) -> SourceInfo: ...
 
     async def delete_source(self, notebook_id: str, source_id: str) -> None: ...
@@ -317,11 +318,12 @@ async def aplicar(
     plano: PlanoIngestao,
     engine: EngineIngestao,
     manifesto: dict[str, object],
-    caminho_manifesto: Path,
+    persistir: Callable[[dict[str, object]], None],
     *,
     timeout: float = 300.0,
+    esperar: bool = True,
 ) -> list[ResultadoIngestao]:
-    """Executa os envios do plano e atualiza o manifesto a cada sucesso.
+    """Executa os envios do plano e persiste o manifesto a cada sucesso.
 
     Falha em um arquivo não interrompe os demais: o relatório final diz o que
     passou e o que precisa de nova tentativa.
@@ -342,14 +344,18 @@ async def aplicar(
 
         try:
             fonte = await engine.upload_file(
-                acao.notebook.id, acao.arquivo.caminho, titulo=acao.arquivo.titulo, timeout=timeout
+                acao.notebook.id,
+                acao.arquivo.caminho,
+                titulo=acao.arquivo.titulo,
+                timeout=timeout,
+                esperar=esperar,
             )
         except Exception as exc:  # noqa: BLE001 - relatar e seguir
             resultados.append(ResultadoIngestao(acao, False, erro=str(exc)))
             continue
 
         _registrar(manifesto, acao.arquivo, acao.notebook.id, fonte.id)
-        _salvar_manifesto(caminho_manifesto, manifesto)
+        persistir(manifesto)
         resultados.append(ResultadoIngestao(acao, True, fonte_id=fonte.id))
 
     return resultados
@@ -372,7 +378,7 @@ def _registrar(
     }
 
 
-def _salvar_manifesto(caminho: Path, manifesto: Mapping[str, object]) -> None:
+def salvar_manifesto(caminho: Path, manifesto: Mapping[str, object]) -> None:
     caminho.parent.mkdir(parents=True, exist_ok=True)
     temporario = caminho.with_suffix(".tmp")
     conteudo = {"versao": MANIFEST_VERSION, "arquivos": dict(manifesto)}

@@ -5,21 +5,35 @@ from __future__ import annotations
 import asyncio
 import logging
 import os
+import tempfile
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
+from pathlib import Path
 
-from fastapi import FastAPI, Header, HTTPException
+from fastapi import FastAPI, File, Form, Header, HTTPException, UploadFile
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
 from . import __version__, db
 from .config import STORAGE_PATH, prepare_environment, registry_path
 from .engine import open_engine
+from .ingest import (
+    aplicar,
+    carregar_manifesto,
+    coletar,
+    manifesto_path,
+    planejar,
+    salvar_manifesto,
+    teto_padrao,
+)
 from .models import NotebookEntry
 from .registry import Registry, RegistryError
 from .router import HubRouter
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
+
+TAMANHO_MAXIMO_INGESTAO = 60 * 1024 * 1024
+MAX_ARQUIVOS_INGESTAO = 25
 
 
 @asynccontextmanager
@@ -70,6 +84,45 @@ def _check_token(token: str | None) -> None:
         raise HTTPException(status_code=503, detail="HUB_API_TOKEN não configurado")
     if token != esperado:
         raise HTTPException(status_code=401, detail="token inválido")
+
+
+def _alvos(destino: str | None, notebook: str | None) -> tuple[NotebookEntry, ...]:
+    """Alvos de um comando: um destino (todos os notebooks) ou um notebook."""
+    if bool(destino) == bool(notebook):
+        raise HTTPException(status_code=422, detail="use exatamente um: destino ou notebook")
+
+    if destino:
+        registry = _registry()
+        alvos = registry.for_destination(destino, limite=len(registry.notebooks) or 1)
+        if not alvos:
+            raise HTTPException(
+                status_code=404, detail=f"nenhum notebook mapeado para '{destino}'"
+            )
+        return alvos
+
+    assert notebook is not None
+    return (
+        NotebookEntry(
+            id=notebook,
+            titulo=notebook,
+            destinos=("avulso",),
+            papel="desconhecido",
+        ),
+    )
+
+
+def _manifesto() -> dict[str, object]:
+    """Manifesto da ingestão: no banco quando há banco, senão local."""
+    if db.ativo():
+        return db.carregar_json("ingest_manifest")
+    return carregar_manifesto()
+
+
+def _persistir_manifesto(dados: dict[str, object]) -> None:
+    if db.ativo():
+        db.salvar_json("ingest_manifest", dados)
+    else:
+        salvar_manifesto(manifesto_path(), dados)
 
 
 @app.get("/health")
@@ -124,6 +177,161 @@ async def auth_check(
             content={"status": "invalida", "erro": str(exc)[:300]},
         )
     return JSONResponse(status_code=200, content={"status": "ok", "notebooks": len(infos)})
+
+
+@app.get("/sources")
+async def sources(
+    destino: str | None = None,
+    notebook: str | None = None,
+    x_hub_token: str | None = Header(default=None),
+) -> dict[str, object]:
+    """Lista as fontes de cada notebook do destino, com vagas até o teto."""
+    _check_token(x_hub_token)
+    alvos = _alvos(destino, notebook)
+    prepare_environment()
+    async with open_engine() as engine:
+        dados = {alvo.id: await engine.list_sources(alvo.id) for alvo in alvos}
+
+    teto = teto_padrao()
+    return {
+        "teto": teto,
+        "notebooks": [
+            {
+                "id": alvo.id,
+                "titulo": alvo.titulo,
+                "total": len(dados[alvo.id]),
+                "vagas": max(0, teto - len(dados[alvo.id])),
+                "fontes": [
+                    {
+                        "id": fonte.id,
+                        "titulo": fonte.titulo,
+                        "tipo": fonte.tipo,
+                        "status": fonte.status,
+                    }
+                    for fonte in dados[alvo.id]
+                ],
+            }
+            for alvo in alvos
+        ],
+    }
+
+
+@app.post("/ingest")
+async def ingest(
+    arquivos: list[UploadFile] = File(...),  # noqa: B008 - padrão do FastAPI
+    destino: str | None = Form(default=None),
+    notebook: str | None = Form(default=None),
+    substituir: bool = Form(default=False),
+    simular: bool = Form(default=False),
+    teto: int = Form(default=0),
+    x_hub_token: str | None = Header(default=None),
+) -> JSONResponse:
+    """Envia documentos para o notebook do destino, sem duplicar.
+
+    ``simular=true`` devolve o plano sem enviar. Com ``esperar=false`` o
+    processamento continua no Google depois da resposta — necessário porque o
+    proxy do Render corta requisições longas.
+    """
+    _check_token(x_hub_token)
+    alvos = _alvos(destino, notebook)
+    if not arquivos:
+        raise HTTPException(status_code=422, detail="envie ao menos um arquivo")
+    if len(arquivos) > MAX_ARQUIVOS_INGESTAO:
+        raise HTTPException(
+            status_code=413, detail=f"máximo de {MAX_ARQUIVOS_INGESTAO} arquivos por envio"
+        )
+
+    limite = teto or teto_padrao()
+    prepare_environment()
+
+    with tempfile.TemporaryDirectory(prefix="hub-ingest-") as pasta:
+        total = 0
+        for posicao, upload in enumerate(arquivos):
+            nome = Path(upload.filename or "").name
+            if not nome:
+                continue
+            conteudo = await upload.read()
+            total += len(conteudo)
+            if total > TAMANHO_MAXIMO_INGESTAO:
+                raise HTTPException(
+                    status_code=413, detail="lote acima do limite de 60 MB"
+                )
+            subpasta = Path(pasta) / str(posicao)
+            subpasta.mkdir()
+            (subpasta / nome).write_bytes(conteudo)
+
+        locais, ignorados = coletar([Path(pasta)])
+        if not locais:
+            return JSONResponse(
+                status_code=422,
+                content={
+                    "detalhe": "nenhum arquivo com extensão suportada",
+                    "ignorados": [{"arquivo": str(c), "motivo": m} for c, m in ignorados],
+                },
+            )
+
+        manifesto = _manifesto()
+        async with open_engine() as engine:
+            fontes = {alvo.id: await engine.list_sources(alvo.id) for alvo in alvos}
+            plano = planejar(
+                locais, alvos, fontes, manifesto, teto=limite, substituir=substituir
+            )
+            resultados = (
+                []
+                if simular
+                else await aplicar(
+                    plano,
+                    engine,
+                    manifesto,
+                    _persistir_manifesto,
+                    esperar=False,
+                )
+            )
+
+    conflitos = sum(1 for acao in plano.acoes if acao.tipo == "conflito")
+    falhas = sum(1 for resultado in resultados if not resultado.ok)
+    status = 409 if conflitos else 502 if falhas else 200
+    return JSONResponse(
+        status_code=status,
+        content={
+            "simulado": simular,
+            "teto": plano.teto,
+            "acoes": [
+                {
+                    "arquivo": acao.arquivo.titulo,
+                    "notebook": acao.notebook.id,
+                    "tipo": acao.tipo,
+                    "motivo": acao.motivo,
+                    "fonte_id": acao.fonte_id,
+                }
+                for acao in plano.acoes
+            ],
+            "resultados": [
+                {
+                    "arquivo": resultado.acao.arquivo.titulo,
+                    "ok": resultado.ok,
+                    "fonte_id": resultado.fonte_id,
+                    "erro": resultado.erro,
+                }
+                for resultado in resultados
+            ],
+            "ignorados": [{"arquivo": str(c), "motivo": m} for c, m in ignorados],
+        },
+    )
+
+
+@app.delete("/sources/{notebook_id}/{source_id}")
+async def delete_source(
+    notebook_id: str,
+    source_id: str,
+    x_hub_token: str | None = Header(default=None),
+) -> dict[str, str]:
+    """Remove uma fonte (limpeza de envio errado). Ação destrutiva, exige token."""
+    _check_token(x_hub_token)
+    prepare_environment()
+    async with open_engine() as engine:
+        await engine.delete_source(notebook_id, source_id)
+    return {"removido": source_id}
 
 
 @app.post("/ask")

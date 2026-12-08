@@ -6,30 +6,43 @@ import pytest
 from fastapi.testclient import TestClient
 
 from . import api
-from .models import HubAnswer, NotebookAnswer, NotebookInfo
+from .models import HubAnswer, NotebookAnswer, NotebookInfo, SourceInfo
 
 TOKEN = "token-de-teste"
 
 
 class FakeEngine:
-    def __init__(self, falha: Exception | None = None) -> None:
+    def __init__(self, falha: Exception | None = None, fontes: dict | None = None) -> None:
         self._falha = falha
+        self.fontes = fontes or {}
+        self.enviados: list[tuple[str, str]] = []
+        self.apagados: list[tuple[str, str]] = []
 
     async def list_notebooks(self) -> list[NotebookInfo]:
         if self._falha:
             raise self._falha
         return [NotebookInfo(id="a", titulo="A")]
 
+    async def list_sources(self, notebook_id: str) -> list[SourceInfo]:
+        return list(self.fontes.get(notebook_id, ()))
+
+    async def upload_file(self, notebook_id, caminho, titulo=None, timeout=300.0, esperar=True):
+        self.enviados.append((notebook_id, caminho.name))
+        return SourceInfo(id="f1", titulo=titulo or caminho.name)
+
+    async def delete_source(self, notebook_id: str, source_id: str) -> None:
+        self.apagados.append((notebook_id, source_id))
+
 
 class FakeOpenEngine:
-    def __init__(self, falha: Exception | None = None) -> None:
-        self._falha = falha
+    def __init__(self, falha: Exception | None = None, fontes: dict | None = None) -> None:
+        self.engine = FakeEngine(falha, fontes)
 
     def __call__(self):  # devolve o context manager usado por `async with`
         return self
 
     async def __aenter__(self) -> FakeEngine:
-        return FakeEngine(self._falha)
+        return self.engine
 
     async def __aexit__(self, *_: object) -> None:
         return None
@@ -39,6 +52,8 @@ class FakeOpenEngine:
 def _token(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setenv("HUB_API_TOKEN", TOKEN)
     monkeypatch.setattr(api, "prepare_environment", lambda: None)
+    monkeypatch.setattr(api, "_manifesto", lambda: {})
+    monkeypatch.setattr(api, "_persistir_manifesto", lambda dados: None)
 
 
 def test_sem_token_recusa() -> None:
@@ -105,3 +120,94 @@ def test_ask_notebook_avulso_usa_motor(monkeypatch: pytest.MonkeyPatch) -> None:
     assert resposta.status_code == 200
     assert resposta.json()["respostas"][0]["resposta"] == "resposta"
     assert vistos == [("oi", None)]
+
+
+def test_sources_exige_token() -> None:
+    assert TestClient(api.app).get("/sources").status_code == 401
+
+
+def test_sources_lista_e_conta_vagas(monkeypatch: pytest.MonkeyPatch) -> None:
+    fontes = {"abc": [SourceInfo(id="s1", titulo="a.pdf", tipo="pdf", status="READY")]}
+    monkeypatch.setattr(api, "open_engine", FakeOpenEngine(fontes=fontes))
+
+    resposta = TestClient(api.app).get(
+        "/sources", headers={"x-hub-token": TOKEN}, params={"notebook": "abc"}
+    )
+
+    assert resposta.status_code == 200
+    corpo = resposta.json()
+    assert corpo["teto"] == 50
+    assert corpo["notebooks"][0]["total"] == 1
+    assert corpo["notebooks"][0]["vagas"] == 49
+    assert corpo["notebooks"][0]["fontes"][0]["titulo"] == "a.pdf"
+
+
+def test_ingest_simula_sem_enviar(monkeypatch: pytest.MonkeyPatch) -> None:
+    motor = FakeOpenEngine()
+    monkeypatch.setattr(api, "open_engine", motor)
+
+    resposta = TestClient(api.app).post(
+        "/ingest",
+        headers={"x-hub-token": TOKEN},
+        data={"notebook": "abc", "simular": "true"},
+        files=[("arquivos", ("nota.txt", b"conteudo", "text/plain"))],
+    )
+
+    assert resposta.status_code == 200
+    assert resposta.json()["acoes"][0]["tipo"] == "enviar"
+    assert motor.engine.enviados == []
+
+
+def test_ingest_envia_e_devolve_fonte(monkeypatch: pytest.MonkeyPatch) -> None:
+    motor = FakeOpenEngine()
+    monkeypatch.setattr(api, "open_engine", motor)
+
+    resposta = TestClient(api.app).post(
+        "/ingest",
+        headers={"x-hub-token": TOKEN},
+        data={"notebook": "abc"},
+        files=[("arquivos", ("nota.txt", b"conteudo", "text/plain"))],
+    )
+
+    assert resposta.status_code == 200
+    assert resposta.json()["resultados"][0]["fonte_id"] == "f1"
+    assert motor.engine.enviados == [("abc", "nota.txt")]
+
+
+def test_ingest_conflito_devolve_409(monkeypatch: pytest.MonkeyPatch) -> None:
+    import hashlib
+
+    antigo = hashlib.sha256(b"versao-antiga").hexdigest()
+    manifesto = {
+        antigo: {
+            "nome": "nota.txt",
+            "tamanho": 12,
+            "notebooks": {"abc": {"fonte_id": "s1", "sha256": antigo}},
+        }
+    }
+    fontes = {"abc": [SourceInfo(id="s1", titulo="nota.txt")]}
+    monkeypatch.setattr(api, "_manifesto", lambda: manifesto)
+    monkeypatch.setattr(api, "open_engine", FakeOpenEngine(fontes=fontes))
+
+    resposta = TestClient(api.app).post(
+        "/ingest",
+        headers={"x-hub-token": TOKEN},
+        data={"notebook": "abc"},
+        files=[("arquivos", ("nota.txt", b"versao-nova", "text/plain"))],
+    )
+
+    assert resposta.status_code == 409
+    assert resposta.json()["acoes"][0]["tipo"] == "conflito"
+
+
+def test_delete_source_remove(monkeypatch: pytest.MonkeyPatch) -> None:
+    motor = FakeOpenEngine()
+    monkeypatch.setattr(api, "open_engine", motor)
+
+    resposta = TestClient(api.app).delete(
+        "/sources/abc/s1", headers={"x-hub-token": TOKEN}
+    )
+
+    assert resposta.status_code == 200
+    assert resposta.json() == {"removido": "s1"}
+    assert motor.engine.apagados == [("abc", "s1")]
