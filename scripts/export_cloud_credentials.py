@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import base64
 import sys
+from datetime import UTC, datetime
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -48,6 +49,8 @@ def main() -> int:
         print(f"master:  {master} bytes -> (não envie para a nuvem)")
     else:
         print("master: ignorado (não enviar para a nuvem)")
+    versao = datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+    print(f"NOTEBOOKLM_AUTH_VERSAO={versao}  (declare no Render ao subir esta credencial)")
     return 0
 
 
