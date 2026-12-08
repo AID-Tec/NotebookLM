@@ -6,28 +6,45 @@
 
 ## Estado atual
 
-- Primeira execução concluída: `docs/PADRAO.md` gerado, `docs/DECISOES.md`,
-  `docs/COMANDOS.md`, `docs/STATUS.md` e `CLAUDE.md` criados.
-- Ambiente local instalado: `.venv` com Python 3.14.5, `notebooklm-py` 0.8.7
-  e Playwright 1.65.3. Credenciais e navegador ficam em `dados/` (fora do git).
-- Conta dedicada criada pelo dono: `notebooklmtoolagent@gmail.com`.
-- `Login.bat` criado para o login único que gera o master token.
-- Sem código de aplicação, sem testes, sem `.git` inicializado, sem remoto
-  `origin` configurado.
+- F0 verde no PC: `notebooklm list` mostrou o notebook público de teste, `hub ask`
+  devolveu resposta citada e `usage` respondeu. Conta dedicada
+  `notebooklmtoolagent@gmail.com` funcionando naquele momento.
+- Hub implementado: registro `notebooks.yaml` (destinos M:N), roteador com
+  isolamento de falhas (fan-out até 3 notebooks), adaptador `notebooklm-py`,
+  CLI `hub notebooks|ask|doctor` e API HTTP (`/health`, `/notebooks`, `/ask`).
+- Testes: 15 passando. `ruff check src` limpo.
+- Repositório publicado: `https://github.com/AID-Tec/NotebookLM` (público),
+  branch `main`, deploy key com escrita no PC.
+- Serviço no Render free criado (`notebooklm-hub`, Oregon) e no ar em
+  `https://notebooklm-hub.onrender.com`; `/health` responde 200.
 
-## Bloqueios
+## Achado que muda a arquitetura
 
-- Nenhum bloqueio técnico. Aguardando duas ações do dono para fechar o spike F0:
-  1. compartilhar o notebook de teste (`45ff153b-515d-48c1-bc2d-98776bbeeabc`)
-     com `notebooklmtoolagent@gmail.com` como **Visualizar**;
-  2. executar o `Login.bat` no PC e concluir o login nessa conta.
+A credencial do NotebookLM é **presa à origem de rede**. Evidência:
+
+1. Com o token exportado, o Render serviu `Authentication expired or invalid`
+   (`notebook.google.com` devolveu página deslogada).
+2. Pouco depois, a **mesma sessão no PC também caiu** — o Google revogou os
+   cookies ao ver o token usado de outro IP.
+3. `notebooklm auth refresh` no PC: `perform_oauth rejected the master token`.
+
+Conclusão: não dá para hospedar o motor em Render free (IP de datacenter
+compartilhado). O hub precisa rodar na mesma máquina/rede onde o login é feito.
+
+## Bloqueio
+
+- Sessão inválida: é preciso refazer o login com navegador (`Login.bat`, Edge)
+  na conta dedicada. O master token antigo morreu e não há como reemiti-lo sem
+  esse passo.
+- `AGENTS.md` ainda tem campos indefinidos (tipo, escopo, usuários, dados,
+  autonomia, rotinas) e exige commit próprio.
 
 ## Próximos passos
 
-1. F0: listar notebooks visíveis, fazer uma pergunta citada no notebook de teste
-   e ler o `usage`.
-2. Subir um container mínimo no Render free e conferir se o master token
-   funciona a partir do IP da nuvem.
-3. Preencher os campos que faltam no `AGENTS.md` (decisão do dono, commit próprio).
-4. Inicializar o repositório e configurar `origin` (`AID-Tec/NotebookLM`).
-
+1. Refazer o login no PC e confirmar `auth check --test` + `hub doctor --online`.
+2. Rodar o hub local e publicar por Tailscale Funnel (saída de rede = IP do PC),
+   em vez de Render.
+3. Rotacionar `HUB_API_TOKEN` (o valor atual apareceu em saída de terminal) e
+   limpar as credenciais mortas do Render.
+4. F1: ingestão de documentos locais nos notebooks, respeitando o teto de 50
+   fontes por notebook.

@@ -1,10 +1,67 @@
 # COMANDOS — NOTEBOOKLM
 
 > Única fonte de comandos deste projeto. Nunca chutar comando: só entra aqui o que
-> já existe e foi executado com sucesso.
+> já existe e foi executado com sucesso. Rodar sempre a partir da raiz do projeto.
 
-## Estado
+## Ambiente
 
-Nenhum comando de projeto existe ainda — não há código, dependências instaladas
-nem scripts. Este arquivo será preenchido na mesma entrega em que a stack for
-aprovada e o primeiro comando passar a funcionar.
+```powershell
+# criar/atualizar o ambiente (Python 3.14 do sistema)
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e ".[dev]"
+```
+
+## Qualidade
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest -q      # testes (ao lado dos módulos)
+.\.venv\Scripts\python.exe -m ruff check src
+```
+
+## Login e credencial
+
+```powershell
+# login único com navegador (abre o Edge; concluir na conta dedicada)
+.\Login.bat
+
+# conferir a sessão e listar as cotas
+.\.venv\Scripts\notebooklm.exe auth check --test
+.\.venv\Scripts\notebooklm.exe usage
+```
+
+> A credencial é presa à rede onde o login foi feito. Não copiar
+> `dados/notebooklm` para outro host/IP: o Google revoga a sessão.
+
+## CLI do hub
+
+```powershell
+.\.venv\Scripts\hub.exe notebooks
+.\.venv\Scripts\hub.exe notebooks --online
+.\.venv\Scripts\hub.exe ask "pergunta" --destino reforma-tributaria
+.\.venv\Scripts\hub.exe ask "pergunta" --destino reforma-tributaria --json
+.\.venv\Scripts\hub.exe doctor --online
+```
+
+## API local
+
+```powershell
+# HUB_API_TOKEN precisa estar no ambiente; /health é público
+$env:HUB_API_TOKEN = (Get-Content -LiteralPath dados\hub_api_token.txt -Raw).Trim()
+.\venv\Scripts\python.exe -m uvicorn notebooklm_hub.api:app --host 127.0.0.1 --port 8799
+
+# exemplos de chamada
+curl.exe -s http://127.0.0.1:8799/health
+curl.exe -s -H "x-hub-token: $env:HUB_API_TOKEN" http://127.0.0.1:8799/notebooks
+curl.exe -s -X POST http://127.0.0.1:8799/ask -H "x-hub-token: $env:HUB_API_TOKEN" -H "Content-Type: application/json" -d '{\"pergunta\":\"...\",\"destino\":\"reforma-tributaria\"}'
+```
+
+## Git
+
+```powershell
+$env:GIT_SSH_COMMAND='ssh -i "D:\AIDSoluções\tools\NotebookLM\dados\deploy_key" -o IdentitiesOnly=yes'
+git push origin main
+```
+
+> O Render não tem o app do GitHub neste repositório, então o auto-deploy não
+> dispara: publicar exige `RENDER_TRIGGER_DEPLOY` (via Composio) ou o botão no
+> painel.
