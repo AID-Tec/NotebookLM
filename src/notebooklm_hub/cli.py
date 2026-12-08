@@ -5,13 +5,24 @@ from __future__ import annotations
 import asyncio
 import json
 import sys
+from pathlib import Path
 
 import typer
 
 from . import __version__
 from .config import STORAGE_PATH, prepare_environment, registry_path
 from .engine import open_engine
-from .models import HubAnswer, NotebookEntry, NotebookInfo
+from .ingest import (
+    AcaoIngestao,
+    PlanoIngestao,
+    aplicar,
+    carregar_manifesto,
+    coletar,
+    manifesto_path,
+    planejar,
+    teto_padrao,
+)
+from .models import HubAnswer, NotebookEntry, NotebookInfo, SourceInfo
 from .registry import Registry, RegistryError
 from .router import HubRouter
 
@@ -49,6 +60,25 @@ def _entry_for(notebook_id: str) -> NotebookEntry:
         destinos=("avulso",),
         papel="desconhecido",
     )
+
+
+def _resolve_alvos(destino: str | None, notebook: str | None) -> tuple[NotebookEntry, ...]:
+    """Alvos de um comando: um destino (todos os notebooks) ou um notebook."""
+    if bool(destino) == bool(notebook):
+        typer.echo("Use exatamente um: --destino ou --notebook.", err=True)
+        raise typer.Exit(code=2)
+
+    if destino:
+        registry = _load_registry()
+        alvos = registry.for_destination(destino, limite=len(registry.notebooks) or 1)
+        if not alvos:
+            typer.echo(f"Nenhum notebook mapeado para o destino '{destino}'.", err=True)
+            typer.echo(f"Destinos disponíveis: {', '.join(registry.destinos())}", err=True)
+            raise typer.Exit(code=1)
+        return alvos
+
+    assert notebook is not None
+    return (_entry_for(notebook),)
 
 
 def _print_answer(answer: HubAnswer) -> None:
@@ -185,6 +215,196 @@ def ask(
 
     if resposta.falhas:
         raise typer.Exit(code=1)
+
+
+@app.command("sources")
+def sources(
+    destino: str | None = typer.Option(None, "--destino", help="Destino do roteamento."),
+    notebook: str | None = typer.Option(None, "--notebook", help="ID de um notebook específico."),
+    json_saida: bool = typer.Option(False, "--json", help="Saída em JSON."),
+) -> None:
+    """Lista as fontes já presentes e quanto resta até o teto."""
+    alvos = _resolve_alvos(destino, notebook)
+    teto = teto_padrao()
+    prepare_environment()
+
+    async def _listar() -> dict[str, list[SourceInfo]]:
+        async with open_engine() as engine:
+            return {alvo.id: await engine.list_sources(alvo.id) for alvo in alvos}
+
+    fontes = asyncio.run(_listar())
+
+    if json_saida:
+        typer.echo(
+            json.dumps(
+                {
+                    "teto": teto,
+                    "notebooks": [
+                        {
+                            "id": alvo.id,
+                            "titulo": alvo.titulo,
+                            "total": len(fontes[alvo.id]),
+                            "vagas": max(0, teto - len(fontes[alvo.id])),
+                            "fontes": [
+                                {
+                                    "id": fonte.id,
+                                    "titulo": fonte.titulo,
+                                    "tipo": fonte.tipo,
+                                    "status": fonte.status,
+                                }
+                                for fonte in fontes[alvo.id]
+                            ],
+                        }
+                        for alvo in alvos
+                    ],
+                },
+                ensure_ascii=False,
+                indent=2,
+            )
+        )
+        return
+
+    for alvo in alvos:
+        lista = fontes[alvo.id]
+        typer.echo(f"{alvo.titulo}  ({alvo.id})")
+        typer.echo(f"  fontes: {len(lista)}/{teto}  (vagas: {max(0, teto - len(lista))})")
+        for fonte in lista:
+            detalhe = f" [{fonte.tipo}]" if fonte.tipo else ""
+            typer.echo(f"  - {fonte.titulo}{detalhe}")
+        typer.echo("")
+
+
+@app.command("ingest")
+def ingestar(
+    caminhos: list[Path] = typer.Argument(  # noqa: B008 - padrão do Typer
+        ..., help="Arquivos ou pastas a enviar."
+    ),
+    destino: str | None = typer.Option(None, "--destino", help="Destino do roteamento."),
+    notebook: str | None = typer.Option(None, "--notebook", help="ID de um notebook específico."),
+    teto: int = typer.Option(0, "--teto", min=0, help="Teto de fontes por notebook (0 = padrão)."),
+    substituir: bool = typer.Option(
+        False, "--substituir", help="Troca a fonte quando o mesmo título mudou de conteúdo."
+    ),
+    simular: bool = typer.Option(False, "--dry-run", help="Mostra o plano sem enviar nada."),
+    timeout: float = typer.Option(
+        300.0, "--timeout", min=10.0, help="Espera por fonte pronta, em segundos."
+    ),
+    json_saida: bool = typer.Option(False, "--json", help="Saída em JSON."),
+) -> None:
+    """Envia documentos distribuindo entre os notebooks do destino, sem duplicar."""
+    alvos = _resolve_alvos(destino, notebook)
+    limite = teto or teto_padrao()
+    arquivos, ignorados = coletar(caminhos)
+
+    for caminho, motivo in ignorados:
+        typer.echo(f"ignorado: {caminho} — {motivo}", err=True)
+
+    if not arquivos:
+        typer.echo("Nada para enviar.", err=True)
+        raise typer.Exit(code=1)
+
+    prepare_environment()
+
+    async def _planejar() -> PlanoIngestao:
+        async with open_engine() as engine:
+            fontes = {alvo.id: await engine.list_sources(alvo.id) for alvo in alvos}
+            return planejar(
+                arquivos,
+                alvos,
+                fontes,
+                carregar_manifesto(),
+                teto=limite,
+                substituir=substituir,
+            )
+
+    plano = asyncio.run(_planejar())
+
+    if not simular:
+        manifesto = carregar_manifesto()
+
+        async def _aplicar():
+            async with open_engine() as engine:
+                return await aplicar(
+                    plano, engine, manifesto, manifesto_path(), timeout=timeout
+                )
+
+        resultados = asyncio.run(_aplicar())
+    else:
+        resultados = []
+
+    if json_saida:
+        typer.echo(
+            json.dumps(
+                {
+                    "teto": plano.teto,
+                    "simulado": simular,
+                    "acoes": [
+                        {
+                            "arquivo": str(acao.arquivo.caminho),
+                            "notebook": acao.notebook.id,
+                            "tipo": acao.tipo,
+                            "motivo": acao.motivo,
+                            "fonte_id": acao.fonte_id,
+                        }
+                        for acao in plano.acoes
+                    ],
+                    "resultados": [
+                        {
+                            "arquivo": str(r.acao.arquivo.caminho),
+                            "ok": r.ok,
+                            "fonte_id": r.fonte_id,
+                            "erro": r.erro,
+                        }
+                        for r in resultados
+                    ],
+                },
+                ensure_ascii=False,
+                indent=2,
+            )
+        )
+    else:
+        _print_plano(plano, resultados, simular=simular)
+
+    falhas = [r for r in resultados if not r.ok] if not simular else []
+    conflitos = [a for a in plano.acoes if a.tipo == "conflito"]
+    if falhas or conflitos:
+        raise typer.Exit(code=1)
+
+
+def _print_plano(plano: PlanoIngestao, resultados: list, *, simular: bool) -> None:
+    erros = {r.acao.arquivo.caminho: r.erro for r in resultados if not r.ok}
+    rotulos = {
+        "enviar": "ENVIAR    ",
+        "existente": "EXISTENTE ",
+        "substituir": "SUBSTITUIR",
+        "conflito": "CONFLITO  ",
+        "limite": "LIMITE    ",
+    }
+    typer.echo(f"Teto: {plano.teto} fontes por notebook")
+    typer.echo("")
+    for acao in plano.acoes:
+        _print_acao(acao, rotulos[acao.tipo], erros.get(acao.arquivo.caminho))
+
+    enviados = sum(1 for r in resultados if r.ok)
+    typer.echo("")
+    if simular:
+        typer.echo(
+            f"Simulação: {len(plano.envios)} envio(s) previsto(s), nada foi alterado (--dry-run)."
+        )
+    else:
+        typer.echo(f"Enviados: {enviados}/{len(plano.envios)}")
+        if len(erros) > 0:
+            typer.echo(f"Falhas: {len(erros)}", err=True)
+
+
+def _print_acao(acao: AcaoIngestao, rotulo: str, erro: str | None) -> None:
+    nome = acao.arquivo.caminho.name
+    if acao.tipo in ("enviar", "substituir"):
+        typer.echo(f"  {rotulo} {nome} -> {acao.notebook.titulo}")
+    else:
+        typer.echo(f"  {rotulo} {nome} -> {acao.motivo}")
+    if erro:
+        typer.echo(f"             FALHOU: {erro}", err=True)
 
 
 @app.command("doctor")

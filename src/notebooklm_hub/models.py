@@ -30,6 +30,16 @@ class NotebookInfo:
 
 
 @dataclass(frozen=True)
+class SourceInfo:
+    """Uma fonte já presente no notebook (visão resumida)."""
+
+    id: str
+    titulo: str
+    tipo: str = "desconhecido"
+    status: str = ""
+
+
+@dataclass(frozen=True)
 class Citation:
     """Uma citação devolvida pelo NotebookLM."""
 

@@ -1,0 +1,39 @@
+# CHANGELOG — NOTEBOOKLM
+
+Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
+Datas em `AAAA-MM-DD`.
+
+## [Não versionado]
+
+### Adicionado
+
+- `hub sources --destino|--notebook`: lista fontes já presentes e vagas até o teto.
+- `hub ingest`: envia arquivos e pastas distribuindo entre os notebooks do
+  destino, sem reenviar o que já existe e respeitando o teto de 50.
+- Deduplicação por título normalizado e por SHA-256 (`dados/ingest_manifest.json`).
+- `--dry-run`, `--substituir`, `--teto`, `--timeout` e `--json` na ingestão.
+- `/auth/check` na API: valida a sessão do NotebookLM sem gastar cota de resposta.
+- Persistência da credencial rotacionada no Postgres (Neon), com restauração no boot.
+- Workflows `keepalive.yml` (10 min) e `vigia-credencial.yml` (6h) no GitHub Actions.
+- `docs/STATUS.md`, `docs/DECISOES.md`, `docs/COMANDOS.md` e `AGENTS.md` completos.
+
+### Alterado
+
+- `Login.bat` deixou de usar `--master-token`.
+- `scripts/export_cloud_credentials.py` exporta só cookies por padrão e imprime
+  o `NOTEBOOKLM_AUTH_VERSAO` para o operador.
+- Deploy passou a ser automático pelo app do GitHub no Render.
+
+### Corrigido
+
+- `UnicodeEncodeError` no console do Windows (cp1252) ao imprimir respostas com emoji.
+- Sessão revogada ao usar o master token na nuvem: a nuvem recebe apenas cookies.
+
+## [0.1.0] — 2026-12-08
+
+### Adicionado
+
+- Registro versionado `notebooks.yaml` com destinos M:N.
+- CLI `hub notebooks|ask|doctor`, com fan-out por destino e citações.
+- API HTTP FastAPI com `x-hub-token` em `/notebooks` e `/ask`.
+- Adaptador `notebooklm-py` 0.8.7 e testes com motor falso.

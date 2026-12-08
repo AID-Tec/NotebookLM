@@ -4,10 +4,11 @@ from __future__ import annotations
 
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 from notebooklm import NotebookLMClient
 
-from .models import Citation, EngineAnswer, NotebookInfo
+from .models import Citation, EngineAnswer, NotebookInfo, SourceInfo
 
 
 class NotebookLMEngine:
@@ -24,6 +25,42 @@ class NotebookLMEngine:
             )
             for item in itens
         ]
+
+    async def list_sources(self, notebook_id: str) -> list[SourceInfo]:
+        itens = await self._client.sources.list(notebook_id)
+        return [
+            SourceInfo(
+                id=item.id,
+                titulo=item.title or "",
+                tipo=str(getattr(item, "kind", "") or "desconhecido"),
+                status=str(getattr(getattr(item, "status", None), "name", "") or ""),
+            )
+            for item in itens
+        ]
+
+    async def upload_file(
+        self,
+        notebook_id: str,
+        caminho: Path,
+        titulo: str | None = None,
+        timeout: float = 300.0,
+    ) -> SourceInfo:
+        fonte = await self._client.sources.add_file(
+            notebook_id,
+            caminho,
+            title=titulo,
+            wait=True,
+            wait_timeout=timeout,
+        )
+        return SourceInfo(
+            id=fonte.id,
+            titulo=fonte.title or titulo or "",
+            tipo=str(getattr(fonte, "kind", "") or "desconhecido"),
+            status=str(getattr(getattr(fonte, "status", None), "name", "") or ""),
+        )
+
+    async def delete_source(self, notebook_id: str, source_id: str) -> None:
+        await self._client.sources.delete(notebook_id, source_id)
 
     async def ask(self, notebook_id: str, pergunta: str) -> EngineAnswer:
         resultado = await self._client.chat.ask(notebook_id, pergunta)

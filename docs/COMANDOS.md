@@ -29,8 +29,9 @@ python -m venv .venv
 .\.venv\Scripts\notebooklm.exe usage
 ```
 
-> A credencial é presa à rede onde o login foi feito. Não copiar
-> `dados/notebooklm` para outro host/IP: o Google revoga a sessão.
+> A credencial é presa à origem onde o login foi feito. Não copiar
+> `dados/notebooklm` para outro host/IP: o Google revoga a sessão. Na nuvem, os
+> cookies rotacionados ficam no Postgres (Neon).
 
 ## CLI do hub
 
@@ -39,8 +40,31 @@ python -m venv .venv
 .\.venv\Scripts\hub.exe notebooks --online
 .\.venv\Scripts\hub.exe ask "pergunta" --destino reforma-tributaria
 .\.venv\Scripts\hub.exe ask "pergunta" --destino reforma-tributaria --json
+.\.venv\Scripts\hub.exe sources --destino reforma-tributaria
+.\.venv\Scripts\hub.exe sources --destino reforma-tributaria --json
+.\.venv\Scripts\hub.exe ingest .\dados\entrada --destino reforma-tributaria --dry-run
+.\.venv\Scripts\hub.exe ingest .\dados\entrada --destino reforma-tributaria
 .\.venv\Scripts\hub.exe doctor --online
 ```
+
+## Ingestão
+
+```powershell
+# simular o plano (lista o que seria enviado, pulado ou barrado pelo teto)
+.\.venv\Scripts\hub.exe ingest .\dados\entrada --destino reforma-tributaria --dry-run
+
+# enviar de verdade, distribuindo entre os notebooks do destino
+.\.venv\Scripts\hub.exe ingest .\dados\entrada --destino reforma-tributaria
+
+# trocar a fonte quando o mesmo nome mudou de conteúdo
+.\.venv\Scripts\hub.exe ingest .\dados\entrada\norma.pdf --destino reforma-tributaria --substituir
+
+# conferir o manifesto local (fora do git)
+Get-Content -LiteralPath dados\ingest_manifest.json -Raw
+```
+
+O teto padrão é 50; `HUB_SOURCE_LIMIT` ou `--teto N` mudam o valor. A conta
+precisa ser **Editora** no notebook que recebe documentos.
 
 ## API local
 
