@@ -6,45 +6,37 @@
 
 ## Estado atual
 
-- F0 verde no PC: `notebooklm list` mostrou o notebook público de teste, `hub ask`
-  devolveu resposta citada e `usage` respondeu. Conta dedicada
-  `notebooklmtoolagent@gmail.com` funcionando naquele momento.
-- Hub implementado: registro `notebooks.yaml` (destinos M:N), roteador com
+- **Nuvem validada.** `https://notebooklm-hub.onrender.com` respondeu duas
+  perguntas reais (HTTP 200 em 37s e 41s) com resposta e citações, usando a
+  conta dedicada `notebooklmtoolagent@gmail.com`.
+- Hub completo: registro `notebooks.yaml` (destinos M:N), roteador com
   isolamento de falhas (fan-out até 3 notebooks), adaptador `notebooklm-py`,
   CLI `hub notebooks|ask|doctor` e API HTTP (`/health`, `/notebooks`, `/ask`).
-- Testes: 15 passando. `ruff check src` limpo.
-- Repositório publicado: `https://github.com/AID-Tec/NotebookLM` (público),
-  branch `main`, deploy key com escrita no PC.
-- Serviço no Render free criado (`notebooklm-hub`, Oregon) e no ar em
-  `https://notebooklm-hub.onrender.com`; `/health` responde 200.
+- Testes: 15 passando. `ruff check src` e `ruff check scripts` limpos.
+- Repositório: `https://github.com/AID-Tec/NotebookLM` (público), branch `main`.
+- Local também funciona (validado antes do teste na nuvem).
 
-## Achado que muda a arquitetura
+## Regra que evita o erro que custou uma sessão
 
-A credencial do NotebookLM é **presa à origem de rede**. Evidência:
+O master token (`aas_et`) **não** pode ir para a nuvem: o Google rejeita a
+reemissão de cookies a partir de outro IP e revoga a sessão inteira. A nuvem
+recebe só cookies (`NOTEBOOKLM_AUTH_B64`). Não usar PC e nuvem ao mesmo tempo
+com a mesma credencial.
 
-1. Com o token exportado, o Render serviu `Authentication expired or invalid`
-   (`notebook.google.com` devolveu página deslogada).
-2. Pouco depois, a **mesma sessão no PC também caiu** — o Google revogou os
-   cookies ao ver o token usado de outro IP.
-3. `notebooklm auth refresh` no PC: `perform_oauth rejected the master token`.
+## Pendências
 
-Conclusão: não dá para hospedar o motor em Render free (IP de datacenter
-compartilhado). O hub precisa rodar na mesma máquina/rede onde o login é feito.
-
-## Bloqueio
-
-- Sessão inválida: é preciso refazer o login com navegador (`Login.bat`, Edge)
-  na conta dedicada. O master token antigo morreu e não há como reemiti-lo sem
-  esse passo.
-- `AGENTS.md` ainda tem campos indefinidos (tipo, escopo, usuários, dados,
-  autonomia, rotinas) e exige commit próprio.
+- Rotacionar `HUB_API_TOKEN` (o valor atual apareceu em saída de terminal).
+- `AGENTS.md` com campos indefinidos (tipo, escopo, usuários, dados, autonomia,
+  rotinas) — mudança exige commit próprio.
+- Auto-deploy do Render não dispara (app do GitHub não instalado no repo):
+  publicar é manual.
+- Cookies expiram um dia; refazer `Login.bat` + exportar + atualizar
+  `NOTEBOOKLM_AUTH_B64` + deploy. Sem master token.
 
 ## Próximos passos
 
-1. Refazer o login no PC e confirmar `auth check --test` + `hub doctor --online`.
-2. Rodar o hub local e publicar por Tailscale Funnel (saída de rede = IP do PC),
-   em vez de Render.
-3. Rotacionar `HUB_API_TOKEN` (o valor atual apareceu em saída de terminal) e
-   limpar as credenciais mortas do Render.
-4. F1: ingestão de documentos locais nos notebooks, respeitando o teto de 50
-   fontes por notebook.
+1. F1: ingestão de documentos locais nos notebooks, respeitando o teto de 50
+   fontes por notebook e sem re-subir o que já existe.
+2. Registro de mais notebooks e destinos em `notebooks.yaml` (começar por
+   suporte).
+3. Portal multi-tenant (F4) só depois da ingestão.

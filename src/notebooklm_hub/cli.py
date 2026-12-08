@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import sys
 
 import typer
 
@@ -13,6 +14,17 @@ from .engine import open_engine
 from .models import HubAnswer, NotebookEntry, NotebookInfo
 from .registry import Registry, RegistryError
 from .router import HubRouter
+
+
+def _utf8_console() -> None:
+    """Evita UnicodeEncodeError no console do Windows (cp1252) com emoji na resposta."""
+    for stream in (sys.stdout, sys.stderr):
+        reconfigure = getattr(stream, "reconfigure", None)
+        if reconfigure is not None:
+            reconfigure(encoding="utf-8", errors="replace")
+
+
+_utf8_console()
 
 app = typer.Typer(
     no_args_is_help=True,

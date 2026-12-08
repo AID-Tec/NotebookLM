@@ -9,11 +9,14 @@ set "NOTEBOOKLM_LOG_LEVEL=INFO"
 
 echo.
 echo Conta dedicada: notebooklmtoolagent@gmail.com
-echo Uma janela do Chromium vai abrir. Entre com a conta dedicada e conclua a verificacao.
-echo O token fica em dados\notebooklm e nunca vai para o git.
+echo Uma janela do Edge vai abrir. Entre com a conta dedicada e conclua a verificacao.
+echo A sessao fica em dados\notebooklm e nunca vai para o git.
+echo.
+echo Nao use --master-token: o Google rejeita a reemissao a partir de outro IP
+echo e revoga a sessao inteira. Aqui geramos apenas cookies.
 echo.
 
-".venv\Scripts\notebooklm.exe" login --master-token --account notebooklmtoolagent@gmail.com --fresh --browser msedge --browser-timeout 900
+".venv\Scripts\notebooklm.exe" login --browser msedge --fresh --browser-timeout 900
 set "EXITCODE=%ERRORLEVEL%"
 
 echo.

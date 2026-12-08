@@ -42,7 +42,7 @@ def _materialize_credentials() -> None:
     """
     auth_json = _env_value("NOTEBOOKLM_AUTH_JSON", "NOTEBOOKLM_AUTH_B64")
     if not auth_json:
-        logger.warning("sem NOTEBOOKLM_AUTH_JSON/B64: usando credencial já em disco")
+        logger.debug("sem NOTEBOOKLM_AUTH_JSON/B64: usando credencial já em disco")
         return
     STORAGE_PATH.parent.mkdir(parents=True, exist_ok=True)
     STORAGE_PATH.write_text(auth_json, encoding="utf-8")
