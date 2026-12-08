@@ -14,6 +14,10 @@ Datas em `AAAA-MM-DD`.
 - `--dry-run`, `--substituir`, `--teto`, `--timeout` e `--json` na ingestão.
 - `GET /sources` e `POST /ingest` (multipart) na API, com manifesto no Postgres.
 - `DELETE /sources/{notebook_id}/{source_id}` para remover envio errado.
+- Servidor MCP (`hub mcp`, `hub mcp --listar`) com as ferramentas `catalogo`,
+  `consultar`, `fontes` e `ingerir`, falando só com a API HTTP.
+- `scripts/smoke_mcp.py`: cliente MCP por stdio para teste de fumaça.
+- `.env.example` com os nomes das variáveis (sem valores).
 - `/auth/check` na API: valida a sessão do NotebookLM sem gastar cota de resposta.
 - Persistência da credencial rotacionada no Postgres (Neon), com restauração no boot.
 - Workflows `keepalive.yml` (10 min) e `vigia-credencial.yml` (6h) no GitHub Actions.

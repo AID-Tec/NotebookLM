@@ -47,6 +47,40 @@ python -m venv .venv
 .\.venv\Scripts\hub.exe doctor --online
 ```
 
+## Servidor MCP
+
+```powershell
+# listar as ferramentas sem subir o servidor
+.\.venv\Scripts\hub.exe mcp --listar
+
+# subir por stdio (é o processo que o cliente MCP executa)
+.\.venv\Scripts\hub.exe mcp
+
+# fumaça real: cliente MCP por stdio chama catalogo e fontes
+$env:HUB_API_URL = "https://notebooklm-hub.onrender.com"
+$env:HUB_API_TOKEN = (Get-Content -LiteralPath dados\hub_api_token.txt -Raw).Trim()
+.\.venv\Scripts\python.exe scripts\smoke_mcp.py
+```
+
+Ferramentas: `catalogo`, `consultar`, `fontes`, `ingerir`. O servidor fala só
+com a API HTTP: `HUB_API_URL` (padrão: Render) e `HUB_API_TOKEN` no ambiente do
+cliente. Exemplo de configuração em um cliente MCP:
+
+```json
+{
+  "mcp": {
+    "notebooklm-hub": {
+      "type": "local",
+      "command": ["D:\\AIDSoluções\\tools\\NotebookLM\\.venv\\Scripts\\hub.exe", "mcp"],
+      "environment": {
+        "HUB_API_URL": "https://notebooklm-hub.onrender.com",
+        "HUB_API_TOKEN": "<token do cofre>"
+      }
+    }
+  }
+}
+```
+
 ## Ingestão
 
 ```powershell
@@ -71,7 +105,7 @@ precisa ser **Editora** no notebook que recebe documentos.
 ```powershell
 # HUB_API_TOKEN precisa estar no ambiente; /health é público
 $env:HUB_API_TOKEN = (Get-Content -LiteralPath dados\hub_api_token.txt -Raw).Trim()
-.\venv\Scripts\python.exe -m uvicorn notebooklm_hub.api:app --host 127.0.0.1 --port 8799
+.\.venv\Scripts\python.exe -m uvicorn notebooklm_hub.api:app --host 127.0.0.1 --port 8799
 
 # exemplos de chamada
 curl.exe -s http://127.0.0.1:8799/health

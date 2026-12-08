@@ -22,6 +22,7 @@ hub doctor --online
 | --- | --- |
 | [Uso](#uso) | quais comandos existem e o que cada um faz |
 | [Exemplo real](#exemplo-real) | como é uma resposta roteada com citações |
+| [Servidor MCP](#servidor-mcp) | como um agente consome o hub |
 | [Arquitetura](#arquitetura) | onde fica cada peça e quem chama quem |
 | [Registro](#registro-notebooksyaml) | como mapear notebooks para destinos |
 | [Requisitos](#requisitos) | o que precisa estar instalado |
@@ -39,6 +40,8 @@ hub doctor --online
 | `hub ask --notebook <id> "pergunta"` | consulta um notebook específico |
 | `hub sources --destino <rótulo>` | lista as fontes e quantas vagas restam até o teto |
 | `hub ingest <arquivo\|pasta> --destino <rótulo>` | envia documentos, sem duplicar e respeitando o teto |
+| `hub mcp` | sobe o servidor MCP por stdio para agentes |
+| `hub mcp --listar` | mostra as ferramentas MCP sem subir o servidor |
 | `hub doctor` | valida registro e credencial local |
 | `hub doctor --online` | testa a conta de verdade (rede) |
 
@@ -77,6 +80,46 @@ nuvem: `POST /ingest` (multipart, campos `destino` ou `notebook`, `simular`,
 `substituir`, `teto`) e `GET /sources` para conferir. O manifesto fica no
 Postgres (Neon), então a deduplicação sobrevive a reinícios.
 
+## Servidor MCP
+
+Agentes conversam com o hub por um servidor **MCP** (`hub mcp`) que fala com a
+API HTTP — nunca com o Google. A credencial do NotebookLM continua só na nuvem.
+
+| Ferramenta | O que faz |
+| --- | --- |
+| `catalogo` | lista notebooks, papéis e destinos (mapa M:N) |
+| `consultar` | pergunta a um destino ou notebook e devolve citações |
+| `fontes` | lista o acervo e as vagas até o teto |
+| `ingerir` | envia arquivos ou pastas locais, com `simular` e `substituir` |
+
+```powershell
+# ver as ferramentas (não sobe o servidor)
+hub mcp --listar
+
+# fumaça real: cliente MCP por stdio chama catalogo e fontes
+$env:HUB_API_TOKEN = (Get-Content -LiteralPath dados\hub_api_token.txt -Raw).Trim()
+.\.venv\Scripts\python.exe scripts\smoke_mcp.py
+```
+
+O cliente MCP precisa de `HUB_API_URL` (padrão: a URL do Render) e
+`HUB_API_TOKEN` no ambiente. Exemplo de configuração, no formato de cliente
+com `type`/`command`/`environment` — ajuste ao seu:
+
+```json
+{
+  "mcp": {
+    "notebooklm-hub": {
+      "type": "local",
+      "command": ["D:\\AIDSoluções\\tools\\NotebookLM\\.venv\\Scripts\\hub.exe", "mcp"],
+      "environment": {
+        "HUB_API_URL": "https://notebooklm-hub.onrender.com",
+        "HUB_API_TOKEN": "<token do cofre>"
+      }
+    }
+  }
+}
+```
+
 ## Exemplo real
 
 ```text
@@ -108,7 +151,8 @@ demais (o comando sai com código 1 e lista as falhas).
 | `src/notebooklm_hub/engine.py` | adapta o `notebooklm-py` ao contrato do hub |
 | `src/notebooklm_hub/api.py` | API HTTP (saúde, catálogo, pergunta e vigia da sessão) |
 | `src/notebooklm_hub/db.py` | persiste a credencial rotacionada no Postgres |
-| `src/notebooklm_hub/cli.py` | comandos `notebooks`, `ask`, `sources`, `ingest`, `doctor` |
+| `src/notebooklm_hub/mcp_server.py` | ferramentas MCP (`catalogo`, `consultar`, `fontes`, `ingerir`) falando com a API |
+| `src/notebooklm_hub/cli.py` | comandos `notebooks`, `ask`, `sources`, `ingest`, `mcp`, `doctor` |
 | `notebooks.yaml` | mapa M:N entre notebooks e destinos (versionado, sem segredo) |
 
 O motor usa `NotebookLMClient.from_storage()` uma vez por execução e reaproveita

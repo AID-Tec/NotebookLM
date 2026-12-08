@@ -21,7 +21,10 @@
   (6 vagas) e `POST /ingest` enviou um arquivo de teste em **9s**, que apareceu
   como `READY`; o reenvio do mesmo arquivo voltou `existente: mesmo conteúdo já
   enviado`; o arquivo foi removido e o notebook voltou a 44/50.
-- Testes: 46 passando. `ruff check src` e `ruff check scripts` limpos.
+- **F2 concluída**: servidor MCP (`hub mcp`, stdio) expõe `catalogo`, `consultar`,
+  `fontes` e `ingerir`; fala só com a API HTTP. Validado com cliente MCP real por
+  stdio (`scripts/smoke_mcp.py`): catálogo e fontes de produção retornaram.
+- Testes: 54 passando. `ruff check src` e `ruff check scripts` limpos.
 - Repositório: `https://github.com/AID-Tec/NotebookLM` (público), branch `main`.
 - `AGENTS.md` completo, com commit próprio. Histórico do repositório limpo do
   arquivo que continha o token antigo (backup em `dados/`).
@@ -47,6 +50,7 @@
 
 ## Próximos passos
 
-1. F2: servidor MCP expondo `ask`, `sources` e `ingest` para agentes.
-2. Registrar mais notebooks/destinos em `notebooks.yaml` (começar por suporte).
+1. Registrar mais notebooks/destinos em `notebooks.yaml` (começar por suporte).
+2. Configurar o servidor MCP nos agentes do PC (OpenCode) e testar `consultar`
+   de ponta a ponta (consome uma pergunta real da conta).
 3. Portal multi-tenant (F4) depois do MCP.

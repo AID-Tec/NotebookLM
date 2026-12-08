@@ -412,6 +412,31 @@ def _print_acao(acao: AcaoIngestao, rotulo: str, erro: str | None) -> None:
         typer.echo(f"             FALHOU: {erro}", err=True)
 
 
+@app.command("mcp")
+def mcp(
+    listar: bool = typer.Option(False, "--listar", help="Lista as ferramentas e sai."),
+) -> None:
+    """Sobe o servidor MCP por stdio, para agentes consultarem o hub."""
+    from . import mcp_server
+
+    if listar:
+        ferramentas = asyncio.run(mcp_server.servidor.list_tools())
+        for ferramenta in ferramentas:
+            primeira = (ferramenta.description or "").splitlines()[0]
+            campos = ", ".join(
+                (getattr(ferramenta, "input_schema", None) or {}).get("properties", {})
+            )
+            typer.echo(f"{ferramenta.name}: {primeira}")
+            if campos:
+                typer.echo(f"  campos: {campos}")
+        return
+
+    typer.echo(
+        "MCP no ar (stdio). O cliente precisa de HUB_API_URL e HUB_API_TOKEN.", err=True
+    )
+    mcp_server.servidor.run()
+
+
 @app.command("doctor")
 def doctor(
     online: bool = typer.Option(False, "--online", help="Testa a conta de verdade (rede)."),
