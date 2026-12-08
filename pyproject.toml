@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "notebooklm-hub"
+version = "0.1.0"
+description = "Hub que roteia perguntas entre notebooks do NotebookLM e devolve respostas citadas."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "notebooklm-py[headless]>=0.8.7",
+  "typer>=0.15",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3",
+  "ruff>=0.8",
+]
+
+[project.scripts]
+hub = "notebooklm_hub.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/notebooklm_hub"]
+
+[tool.pytest.ini_options]
+testpaths = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

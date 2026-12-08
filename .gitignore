@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Segredos e dados locais
+.env
+dados/
+espelhos/
+tmp-projeto/
+
+# Logs e artefatos
+*.log
+
+# Harness local (nao versionar)
+.expx/
+.claude/
+.opencode/

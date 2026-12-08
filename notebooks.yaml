@@ -1,0 +1,19 @@
+# Registro de notebooks do hub.
+#
+# id:      trecho da URL depois de /notebook/
+# titulo:  nome legível, usado nas respostas
+# destinos: um ou mais rótulos usados em `hub ask --destino <rótulo>`
+# papel:   viewer (lê e pergunta) ou editor (também adiciona/remove fontes)
+#
+# Um notebook pode servir a vários destinos; um destino pode reunir vários
+# notebooks. O fan-out consulta até 3 por pergunta (ajuste com --limite).
+notebooks:
+  - id: 45ff153b-515d-48c1-bc2d-98776bbeeabc
+    titulo: Reforma Tributária
+    papel: viewer
+    destinos:
+      - reforma-tributaria
+    tags:
+      - tributos
+      - ibs
+      - cbs
