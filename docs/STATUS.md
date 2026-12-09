@@ -28,7 +28,7 @@
 - `GET /notebooks?online=true` lista o que a conta enxerga (inclusive notebooks
   recém-compartilhados), para descobrir o ID sem usar a credencial do PC.
 - **Notebook de suporte registrado e validado**: "Isa. Transformando sua dívida
-  em solução." (`f7be0876…`) atende o destino `suporte` como **viewer** — 34/50
+  em solução." (`f7be0876…`) atende o destino `SuporteIsa` como **viewer** — 34/50
   fontes; pergunta real via MCP voltou com **15 citações**.
 - **Interface web entregue**: página em `/` (mobile-first) com escolha de
   destino, resposta e citações; login por chave na versão hospedada e proxy
@@ -60,6 +60,6 @@
 ## Próximos passos
 
 1. Se quiser enviar documentos ao notebook de suporte, dar **Editora** à conta
-   dedicada e usar `hub ingest --destino suporte`.
+   dedicada e usar `hub ingest --destino SuporteIsa`.
 2. Configurar o MCP em outros agentes/máquinas (neste projeto já está pronto).
 3. Portal multi-tenant (F4) por último.

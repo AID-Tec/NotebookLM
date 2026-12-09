@@ -33,7 +33,7 @@ Datas em `AAAA-MM-DD`.
 ### Alterado
 
 - `notebooks.yaml` agora registra o notebook de suporte
-  ("Isa. Transformando sua dívida em solução.") no destino `suporte`.
+  ("Isa. Transformando sua dívida em solução.") no destino `SuporteIsa`.
 - `Login.bat` deixou de usar `--master-token`.
 - `scripts/export_cloud_credentials.py` exporta só cookies por padrão e imprime
   o `NOTEBOOKLM_AUTH_VERSAO` para o operador.
