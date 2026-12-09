@@ -29,6 +29,8 @@ Datas em `AAAA-MM-DD`.
 - Persistência da credencial rotacionada no Postgres (Neon), com restauração no boot.
 - Workflows `keepalive.yml` (10 min) e `vigia-credencial.yml` (6h) no GitHub Actions.
 - `docs/STATUS.md`, `docs/DECISOES.md`, `docs/COMANDOS.md` e `AGENTS.md` completos.
+- `/ask` devolve também campos planos `ok`, `resposta`, `citacoes` (texto) e
+  `erro`, para integrações que não navegam array (AppSheet).
 
 ### Alterado
 

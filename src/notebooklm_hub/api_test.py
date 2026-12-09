@@ -6,7 +6,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from . import api
-from .models import HubAnswer, NotebookAnswer, NotebookEntry, NotebookInfo, SourceInfo
+from .models import Citation, HubAnswer, NotebookAnswer, NotebookEntry, NotebookInfo, SourceInfo
 
 TOKEN = "token-de-teste"
 
@@ -155,6 +155,61 @@ def test_ask_notebook_avulso_usa_motor(monkeypatch: pytest.MonkeyPatch) -> None:
     assert resposta.status_code == 200
     assert resposta.json()["respostas"][0]["resposta"] == "resposta"
     assert vistos == [("oi", None)]
+    # Campos planos: integrações que não leem array (AppSheet) usam estes.
+    assert resposta.json()["ok"] is True
+    assert resposta.json()["resposta"] == "resposta"
+    assert resposta.json()["citacoes"] == ""
+    assert resposta.json()["erro"] == ""
+
+
+class _RegistroDois:
+    notebooks = [
+        NotebookEntry(id="a", titulo="A", destinos=("d",)),
+        NotebookEntry(id="b", titulo="B", destinos=("d",)),
+    ]
+
+    def for_destination(self, destino: str, limite: int = 3) -> list[NotebookEntry]:
+        return [n for n in self.notebooks if destino in n.destinos]
+
+
+def test_ask_resume_citacoes_e_falhas_em_texto(monkeypatch: pytest.MonkeyPatch) -> None:
+    async def fake_ask(self, pergunta, alvos, destino=None):
+        return HubAnswer(
+            pergunta=pergunta,
+            destino=destino,
+            respostas=(
+                NotebookAnswer(
+                    notebook=alvos[0],
+                    resposta="resposta ok",
+                    conversa_id="c1",
+                    citacoes=(Citation(numero=1, fonte="a.pdf", trecho="trecho " * 60),),
+                ),
+                NotebookAnswer(
+                    notebook=alvos[1],
+                    resposta="",
+                    conversa_id="",
+                    erro="sessão caiu",
+                ),
+            ),
+        )
+
+    monkeypatch.setattr(api, "_registry", lambda: _RegistroDois())
+    monkeypatch.setattr(api, "open_engine", FakeOpenEngine())
+    monkeypatch.setattr(api.HubRouter, "ask", fake_ask)
+
+    resposta = TestClient(api.app).post(
+        "/ask",
+        headers={"x-hub-token": TOKEN},
+        json={"pergunta": "oi", "destino": "d"},
+    )
+
+    assert resposta.status_code == 200
+    corpo = resposta.json()
+    assert corpo["ok"] is True
+    assert corpo["resposta"] == "resposta ok"
+    assert corpo["citacoes"].startswith("1) a.pdf — trecho")
+    assert "…" in corpo["citacoes"]
+    assert corpo["erro"] == "B: sessão caiu"
 
 
 def test_sources_exige_token() -> None:

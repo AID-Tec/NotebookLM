@@ -33,7 +33,9 @@
 - **Interface web entregue**: página em `/` (mobile-first) com escolha de
   destino, resposta e citações; login por chave na versão hospedada e proxy
   local (`scripts/ui_local.py`) para abrir no celular pela Tailscale sem chave.
-- Testes: 59 passando. `ruff check src` e `ruff check scripts` limpos.
+- `/ask` devolve também campos planos `ok`, `resposta`, `citacoes` e `erro` —
+  é o que o AppSheet consegue mapear no Return Value (ver README).
+- Testes: 60 passando. `ruff check src` e `ruff check scripts` limpos.
 - Repositório: `https://github.com/AID-Tec/NotebookLM` (público), branch `main`.
 - `AGENTS.md` completo, com commit próprio. Histórico do repositório limpo do
   arquivo que continha o token antigo (backup em `dados/`).

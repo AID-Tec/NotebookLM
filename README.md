@@ -161,6 +161,26 @@ Fontes citadas:
 Cada notebook responde no seu próprio bloco; uma falha em um não derruba os
 demais (o comando sai com código 1 e lista as falhas).
 
+## Integração por HTTP (AppSheet e afins)
+
+`POST /ask` com o header `x-hub-token` e corpo
+`{"pergunta": "...", "destino": "<rótulo>"}` (ou `"notebook": "<id>"`).
+
+Além de `respostas[]`, a resposta traz campos **planos**, para plataformas que
+não navegam array:
+
+| Campo | Conteúdo |
+| --- | --- |
+| `ok` | `true` quando ao menos um notebook respondeu |
+| `resposta` | texto da resposta (com o título do notebook quando há mais de um) |
+| `citacoes` | uma citação por linha, `N) fonte — trecho` (trecho de até 200 caracteres) |
+| `erro` | falhas no formato `título: motivo`; vazio quando tudo respondeu |
+
+No AppSheet: webhook `POST` com corpo
+`{"pergunta": <<[Pergunta]>>, "destino": "SuporteIsa"}` e o passo
+**Return Value** mapeando `resposta`, `citacoes` e `erro` como `Text`. O destino
+é comparado **exatamente** (maiúsculas contam).
+
 ## Arquitetura
 
 | Arquivo | Papel |
