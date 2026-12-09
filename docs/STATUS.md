@@ -30,7 +30,10 @@
 - **Notebook de suporte registrado e validado**: "Isa. Transformando sua dívida
   em solução." (`f7be0876…`) atende o destino `suporte` como **viewer** — 34/50
   fontes; pergunta real via MCP voltou com **15 citações**.
-- Testes: 58 passando. `ruff check src` e `ruff check scripts` limpos.
+- **Interface web entregue**: página em `/` (mobile-first) com escolha de
+  destino, resposta e citações; login por chave na versão hospedada e proxy
+  local (`scripts/ui_local.py`) para abrir no celular pela Tailscale sem chave.
+- Testes: 59 passando. `ruff check src` e `ruff check scripts` limpos.
 - Repositório: `https://github.com/AID-Tec/NotebookLM` (público), branch `main`.
 - `AGENTS.md` completo, com commit próprio. Histórico do repositório limpo do
   arquivo que continha o token antigo (backup em `dados/`).

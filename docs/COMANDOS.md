@@ -83,6 +83,18 @@ No PC, o token sai do cofre local (`dados/hub_api_token.txt`); fora do PC,
 `HUB_API_TOKEN` e `HUB_API_URL` vão no ambiente do cliente. O servidor está
 registrado em `opencode.json` deste projeto (criado com `opencode mcp add`).
 
+## Interface web
+
+```powershell
+# interface local para o celular pela Tailscale (injeta o token no repasse)
+.\.venv\Scripts\python.exe scripts\ui_local.py --bind 100.115.133.109 --port 8787
+# abrir http://100.115.133.109:8787/
+```
+
+A interface hospedada fica em `https://notebooklm-hub.onrender.com/` e pede a
+chave da API (a mesma de `dados/hub_api_token.txt`); ela fica só na aba do
+navegador.
+
 ## Ingestão
 
 ```powershell

@@ -24,6 +24,7 @@ hub doctor --online
 | [Uso](#uso) | quais comandos existem e o que cada um faz |
 | [Exemplo real](#exemplo-real) | como é uma resposta roteada com citações |
 | [Servidor MCP](#servidor-mcp) | como um agente consome o hub |
+| [Interface web](#interface-web) | como uma pessoa pergunta pelo navegador |
 | [Arquitetura](#arquitetura) | onde fica cada peça e quem chama quem |
 | [Registro](#registro-notebooksyaml) | como mapear notebooks para destinos |
 | [Requisitos](#requisitos) | o que precisa estar instalado |
@@ -121,6 +122,24 @@ Configuração equivalente:
 }
 ```
 
+
+## Interface web
+
+A mesma API serve uma página em `/` (mobile-first): escolha o destino, faça a
+pergunta e receba a resposta com as citações. Funciona em qualquer navegador.
+
+- **Hospedada**: `https://notebooklm-hub.onrender.com/` pede a chave de acesso
+  (a mesma da API, em `dados/hub_api_token.txt`). A chave fica só na aba.
+- **No celular pela Tailscale**: o PC serve a página e injeta a chave no
+  repasse, então o aparelho não guarda segredo:
+
+```powershell
+.\.venv\Scripts\python.exe scripts\ui_local.py --bind 100.115.133.109 --port 8787
+# abrir http://100.115.133.109:8787/
+```
+
+O proxy local só repassa `/notebooks`, `/sources` e `/ask` para a nuvem; nada
+do NotebookLM roda no PC.
 
 ## Exemplo real
 

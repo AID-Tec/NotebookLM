@@ -7,6 +7,10 @@ Datas em `AAAA-MM-DD`.
 
 ### Adicionado
 
+- Interface web em `/` (mobile-first): destinos, pergunta, resposta com citações
+  e aviso de fontes/vagas. Login por chave na versão hospedada.
+- `scripts/ui_local.py`: interface local com o token injetado no repasse, para
+  abrir no celular pela Tailscale sem carregar segredo no aparelho.
 - `hub sources --destino|--notebook`: lista fontes já presentes e vagas até o teto.
 - `hub ingest`: envia arquivos e pastas distribuindo entre os notebooks do
   destino, sem reenviar o que já existe e respeitando o teto de 50.

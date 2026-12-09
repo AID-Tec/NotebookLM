@@ -11,7 +11,7 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import FastAPI, File, Form, Header, HTTPException, UploadFile
-from fastapi.responses import JSONResponse
+from fastapi.responses import HTMLResponse, JSONResponse
 from pydantic import BaseModel, Field
 
 from . import __version__, db
@@ -123,6 +123,12 @@ def _persistir_manifesto(dados: dict[str, object]) -> None:
         db.salvar_json("ingest_manifest", dados)
     else:
         salvar_manifesto(manifesto_path(), dados)
+
+
+@app.get("/", response_class=HTMLResponse, include_in_schema=False)
+def interface() -> str:
+    """Serve a interface web (mesma origem da API)."""
+    return (Path(__file__).parent / "static" / "index.html").read_text(encoding="utf-8")
 
 
 @app.get("/health")

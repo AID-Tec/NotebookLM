@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NotebookLM Hub</title>
+<style>
+  :root {
+    color-scheme: light;
+    --fundo: #f4f6fb;
+    --cartao: #ffffff;
+    --texto: #17212b;
+    --suave: #5b6b7c;
+    --linha: #e3e8f0;
+    --acento: #1f6feb;
+    --acento-escuro: #1756b8;
+    --erro: #b42318;
+    --raio: 18px;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: radial-gradient(1200px 600px at 50% -10%, #e8f0ff 0%, var(--fundo) 55%);
+    color: var(--texto);
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 18px 8px;
+  }
+  .marca { display: flex; align-items: center; gap: 9px; font-weight: 700; font-size: 15px; letter-spacing: .2px; }
+  .ponto { width: 10px; height: 10px; border-radius: 50%; background: var(--acento); box-shadow: 0 0 0 5px #dbe8ff; }
+  .fantasma {
+    border: 1px solid var(--linha); background: #fff; color: var(--suave);
+    border-radius: 999px; padding: 7px 12px; font-size: 12px; cursor: pointer;
+  }
+  main { flex: 1; width: 100%; max-width: 760px; margin: 0 auto; padding: 4px 16px 0; }
+  .abertura { padding: 18px 4px 10px; }
+  .abertura h1 { margin: 0 0 6px; font-size: clamp(24px, 5vw, 32px); line-height: 1.15; letter-spacing: -.5px; }
+  .abertura p { margin: 0; color: var(--suave); font-size: 14px; line-height: 1.5; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 14px 0 6px; }
+  .chip {
+    border: 1px solid var(--linha); background: #fff; color: var(--texto);
+    padding: 9px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; cursor: pointer;
+    transition: border-color .15s, background .15s, color .15s;
+  }
+  .chip:hover { border-color: #b9c9e6; }
+  .chip.ativo { background: var(--acento); border-color: var(--acento); color: #fff; }
+  .meta { min-height: 18px; color: var(--suave); font-size: 12px; padding: 2px 4px 10px; }
+  .conversa { display: flex; flex-direction: column; gap: 12px; padding-bottom: 18px; }
+  .msg { max-width: 92%; border-radius: var(--raio); padding: 12px 14px; font-size: 14.5px; line-height: 1.55; }
+  .msg.usuario { align-self: flex-end; background: var(--acento); color: #fff; border-bottom-right-radius: 6px; white-space: pre-wrap; }
+  .msg.agente { align-self: flex-start; background: var(--cartao); border: 1px solid var(--linha); border-bottom-left-radius: 6px; box-shadow: 0 6px 24px rgba(23, 33, 43, .05); width: 100%; max-width: 100%; }
+  .msg.erro { border-color: #f3c7c2; background: #fff7f6; color: var(--erro); }
+  .titulo-msg { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; color: var(--suave); margin-bottom: 6px; text-transform: uppercase; letter-spacing: .4px; }
+  .resposta { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .resposta strong { font-weight: 700; }
+  .cite { color: var(--acento); font-weight: 700; font-size: 11px; vertical-align: super; }
+  .citacoes { margin-top: 10px; border-top: 1px dashed var(--linha); padding-top: 9px; display: grid; gap: 5px; }
+  .citacoes .rotulo { font-size: 11px; font-weight: 700; color: var(--suave); text-transform: uppercase; letter-spacing: .4px; }
+  .citacao { font-size: 12px; color: var(--suave); line-height: 1.45; overflow-wrap: anywhere; }
+  .citacao b { color: var(--texto); }
+  .digitando { display: inline-flex; gap: 4px; padding: 4px 2px; }
+  .digitando i { width: 7px; height: 7px; border-radius: 50%; background: #9fb2ca; animation: pulso 1.1s infinite; }
+  .digitando i:nth-child(2) { animation-delay: .15s; }
+  .digitando i:nth-child(3) { animation-delay: .3s; }
+  @keyframes pulso { 0%, 100% { opacity: .35; transform: translateY(0); } 50% { opacity: 1; transform: translateY(-2px); } }
+  form {
+    position: sticky; bottom: 0; width: 100%; max-width: 760px; margin: 0 auto;
+    padding: 10px 16px calc(12px + env(safe-area-inset-bottom));
+    background: linear-gradient(180deg, rgba(244, 246, 251, 0), var(--fundo) 28%);
+    display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: end;
+  }
+  textarea {
+    resize: none; border: 1px solid var(--linha); border-radius: 14px; padding: 12px 14px;
+    font: inherit; font-size: 15px; line-height: 1.4; max-height: 140px; background: #fff;
+    outline: none; box-shadow: 0 4px 16px rgba(23, 33, 43, .04);
+  }
+  textarea:focus { border-color: #a9c2ea; }
+  #enviar {
+    border: 0; border-radius: 14px; background: var(--acento); color: #fff; font: inherit;
+    font-weight: 700; font-size: 14px; padding: 13px 18px; cursor: pointer; height: 46px;
+  }
+  #enviar:hover { background: var(--acento-escuro); }
+  #enviar:disabled { opacity: .55; cursor: default; }
+  .nota { grid-column: 1 / -1; text-align: center; color: #8a99ab; font-size: 11px; margin-top: 2px; }
+  .overlay {
+    position: fixed; inset: 0; background: rgba(10, 18, 28, .45); backdrop-filter: blur(3px);
+    display: flex; align-items: center; justify-content: center; padding: 20px; z-index: 10;
+  }
+  .logincard { background: #fff; border-radius: 20px; padding: 22px; width: 100%; max-width: 380px; box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+  .logincard h2 { margin: 0 0 6px; font-size: 19px; }
+  .logincard p { margin: 0 0 14px; color: var(--suave); font-size: 13px; line-height: 1.5; }
+  .logincard input {
+    width: 100%; border: 1px solid var(--linha); border-radius: 12px; padding: 12px 14px;
+    font: inherit; font-size: 14px; margin-bottom: 10px;
+  }
+  .logincard button { width: 100%; border: 0; border-radius: 12px; background: var(--acento); color: #fff; font: inherit; font-weight: 700; padding: 12px; cursor: pointer; }
+  .logincard .dica { margin: 10px 0 0; font-size: 11.5px; color: #8a99ab; text-align: center; }
+  .logincard .falha { color: var(--erro); font-size: 12.5px; min-height: 17px; margin: 4px 0 0; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <div class="marca"><span class="ponto"></span> NotebookLM Hub</div>
+  <button id="trocar" class="fantasma" hidden>Trocar chave</button>
+</header>
+
+<main>
+  <section class="abertura">
+    <h1>Pergunte ao notebook certo.</h1>
+    <p>Escolha o destino e faça a pergunta. A resposta vem do notebook designado, com as fontes citadas.</p>
+  </section>
+
+  <div id="destinos" class="chips"></div>
+  <div id="meta" class="meta"></div>
+  <section id="conversa" class="conversa"></section>
+</main>
+
+<form id="form">
+  <textarea id="pergunta" rows="1" placeholder="Escreva sua pergunta…" autocomplete="off"></textarea>
+  <button id="enviar" type="submit">Perguntar</button>
+  <div class="nota">As respostas são geradas pelos notebooks do NotebookLM e sempre citam a fonte.</div>
+</form>
+
+<div id="login" class="overlay" hidden>
+  <div class="logincard">
+    <h2>Chave de acesso</h2>
+    <p>Esta interface usa a mesma chave da API do hub. Na sua máquina, ela está em <b>dados/hub_api_token.txt</b>.</p>
+    <input id="chave" type="password" placeholder="cole a chave aqui" autocomplete="off">
+    <button id="entrar">Entrar</button>
+    <p id="falha" class="falha"></p>
+    <p class="dica">A chave fica só nesta aba do navegador.</p>
+  </div>
+</div>
+
+<script>
+(() => {
+  const estado = {
+    token: sessionStorage.getItem("hub_token") || "",
+    destino: null,
+    destinos: [],
+    ocupado: false,
+  };
+
+  const $ = (id) => document.getElementById(id);
+  const conversa = $("conversa");
+  const chips = $("destinos");
+  const meta = $("meta");
+  const formulario = $("form");
+  const pergunta = $("pergunta");
+  const enviar = $("enviar");
+  const login = $("login");
+  const chave = $("chave");
+  const falha = $("falha");
+
+  const esc = (texto) => String(texto ?? "").replace(/[&<>"]/g, (c) => (
+    { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]
+  ));
+
+  function formatar(texto) {
+    return esc(texto)
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/\[(\d+(?:\s*[-,]\s*\d+)*)\]/g, '<span class="cite">[$1]</span>');
+  }
+
+  async function api(caminho, opcoes = {}) {
+    const cabecalhos = Object.assign({}, opcoes.headers || {});
+    if (estado.token) cabecalhos["x-hub-token"] = estado.token;
+    if (opcoes.body && !cabecalhos["Content-Type"]) cabecalhos["Content-Type"] = "application/json";
+    const resposta = await fetch(caminho, { ...opcoes, headers: cabecalhos });
+    let dados = null;
+    try { dados = await resposta.json(); } catch (_) { /* sem corpo */ }
+    return { resposta, dados };
+  }
+
+  function rolar() {
+    window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+  }
+
+  function bolha(classe, html) {
+    const div = document.createElement("div");
+    div.className = "msg " + classe;
+    div.innerHTML = html;
+    conversa.appendChild(div);
+    rolar();
+    return div;
+  }
+
+  function bolhaAgente(notebook, texto, citacoes) {
+    const itens = (citacoes || []).map((c) => {
+      const trecho = c.trecho ? " — " + esc(c.trecho) : "";
+      return `<div class="citacao"><b>[${esc(c.numero)}]</b> ${esc(c.fonte)}${trecho}</div>`;
+    }).join("");
+    const lista = itens
+      ? `<div class="citacoes"><span class="rotulo">Fontes citadas</span>${itens}</div>`
+      : "";
+    return bolha(
+      "agente",
+      `<div class="titulo-msg">${esc(notebook || "Notebook")}</div>
+       <div class="resposta">${formatar(texto)}</div>${lista}`
+    );
+  }
+
+  function erro(mensagem) {
+    bolha("agente erro", esc(mensagem));
+  }
+
+  function mostrarLogin(motivo) {
+    falha.textContent = motivo || "";
+    login.hidden = false;
+    $("trocar").hidden = true;
+    setTimeout(() => chave.focus(), 50);
+  }
+
+  function esconderLogin() {
+    login.hidden = true;
+    falha.textContent = "";
+  }
+
+  function desenharDestinos() {
+    chips.innerHTML = "";
+    for (const destino of estado.destinos) {
+      const botao = document.createElement("button");
+      botao.type = "button";
+      botao.className = "chip" + (destino === estado.destino ? " ativo" : "");
+      botao.textContent = destino;
+      botao.onclick = () => selecionar(destino);
+      chips.appendChild(botao);
+    }
+  }
+
+  async function selecionar(destino) {
+    estado.destino = destino;
+    desenharDestinos();
+    meta.textContent = "carregando o acervo…";
+    try {
+      const { resposta, dados } = await api("/sources?destino=" + encodeURIComponent(destino));
+      if (resposta.status === 401) { mostrarLogin(); return; }
+      if (!resposta.ok) { meta.textContent = ""; return; }
+      const partes = (dados.notebooks || []).map((n) => `${n.titulo}: ${n.total}/${dados.teto} fontes`);
+      meta.textContent = partes.join(" · ") || "";
+    } catch (_) {
+      meta.textContent = "";
+    }
+  }
+
+  async function carregar() {
+    try {
+      const { resposta, dados } = await api("/notebooks");
+      if (resposta.status === 401) { mostrarLogin(); return; }
+      if (resposta.status === 503) { mostrarLogin("O servidor ainda não tem a chave configurada."); return; }
+      if (!resposta.ok || !dados) { mostrarLogin("Não consegui falar com o hub."); return; }
+
+      esconderLogin();
+      $("trocar").hidden = false;
+
+      const todos = new Set();
+      for (const notebook of dados.notebooks || []) {
+        for (const destino of notebook.destinos || []) todos.add(destino);
+      }
+      estado.destinos = [...todos];
+      if (!estado.destinos.length) {
+        meta.textContent = "Nenhum destino registrado ainda.";
+        return;
+      }
+      const inicial = estado.destinos.includes(estado.destino) ? estado.destino : estado.destinos[0];
+      await selecionar(inicial);
+    } catch (_) {
+      mostrarLogin("Falha de rede ao carregar o hub.");
+    }
+  }
+
+  formulario.addEventListener("submit", async (evento) => {
+    evento.preventDefault();
+    const texto = pergunta.value.trim();
+    if (!texto || estado.ocupado || !estado.destino) return;
+
+    estado.ocupado = true;
+    enviar.disabled = true;
+    pergunta.value = "";
+    pergunta.style.height = "auto";
+    bolha("usuario", esc(texto));
+
+    const digitando = bolha("agente", '<span class="digitando"><i></i><i></i><i></i></span>');
+
+    try {
+      const { resposta, dados } = await api("/ask", {
+        method: "POST",
+        body: JSON.stringify({ pergunta: texto, destino: estado.destino }),
+      });
+      digitando.remove();
+      if (resposta.status === 401) { mostrarLogin("A chave expirou ou está incorreta."); return; }
+      if (!resposta.ok || !dados) {
+        erro("Não foi possível responder agora. Tente de novo em instantes.");
+        return;
+      }
+      for (const item of dados.respostas || []) {
+        if (item.erro) { erro(item.notebook?.titulo + ": " + item.erro); continue; }
+        bolhaAgente(item.notebook?.titulo, item.resposta, item.citacoes);
+      }
+    } catch (_) {
+      digitando.remove();
+      erro("Falha de rede. Verifique a conexão e tente de novo.");
+    } finally {
+      estado.ocupado = false;
+      enviar.disabled = false;
+      pergunta.focus();
+    }
+  });
+
+  pergunta.addEventListener("input", () => {
+    pergunta.style.height = "auto";
+    pergunta.style.height = Math.min(pergunta.scrollHeight, 140) + "px";
+  });
+
+  pergunta.addEventListener("keydown", (evento) => {
+    if (evento.key === "Enter" && !evento.shiftKey) {
+      evento.preventDefault();
+      formulario.requestSubmit();
+    }
+  });
+
+  $("entrar").onclick = async () => {
+    const valor = chave.value.trim();
+    if (!valor) { falha.textContent = "Cole a chave para continuar."; return; }
+    estado.token = valor;
+    sessionStorage.setItem("hub_token", valor);
+    await carregar();
+  };
+
+  chave.addEventListener("keydown", (evento) => {
+    if (evento.key === "Enter") { evento.preventDefault(); $("entrar").click(); }
+  });
+
+  $("trocar").onclick = () => {
+    estado.token = "";
+    sessionStorage.removeItem("hub_token");
+    conversa.innerHTML = "";
+    meta.textContent = "";
+    chips.innerHTML = "";
+    mostrarLogin();
+  };
+
+  carregar();
+})();
+</script>
+</body>
+</html>

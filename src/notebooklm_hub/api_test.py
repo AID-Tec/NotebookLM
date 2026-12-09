@@ -109,6 +109,13 @@ def test_notebooks_online_lista_o_que_a_conta_ve(monkeypatch: pytest.MonkeyPatch
     assert resposta.json()["visiveis"] == [{"id": "a", "titulo": "A"}]
 
 
+def test_raiz_serve_a_interface() -> None:
+    resposta = TestClient(api.app).get("/")
+
+    assert resposta.status_code == 200
+    assert "NotebookLM Hub" in resposta.text
+
+
 def test_ask_exige_destino_ou_notebook(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr(api, "open_engine", FakeOpenEngine())
 
