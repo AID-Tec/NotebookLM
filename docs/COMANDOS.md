@@ -112,6 +112,7 @@ $env:HUB_API_TOKEN = (Get-Content -LiteralPath dados\hub_api_token.txt -Raw).Tri
 # exemplos de chamada
 curl.exe -s http://127.0.0.1:8799/health
 curl.exe -s -H "x-hub-token: $env:HUB_API_TOKEN" http://127.0.0.1:8799/notebooks
+curl.exe -s -H "x-hub-token: $env:HUB_API_TOKEN" "http://127.0.0.1:8799/notebooks?online=true"
 curl.exe -s -H "x-hub-token: $env:HUB_API_TOKEN" http://127.0.0.1:8799/auth/check
 curl.exe -s -H "x-hub-token: $env:HUB_API_TOKEN" "http://127.0.0.1:8799/sources?destino=reforma-tributaria"
 curl.exe -s -X POST http://127.0.0.1:8799/ask -H "x-hub-token: $env:HUB_API_TOKEN" -H "Content-Type: application/json" -d '{\"pergunta\":\"...\",\"destino\":\"reforma-tributaria\"}'

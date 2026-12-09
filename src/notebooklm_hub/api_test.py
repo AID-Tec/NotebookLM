@@ -6,7 +6,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from . import api
-from .models import HubAnswer, NotebookAnswer, NotebookInfo, SourceInfo
+from .models import HubAnswer, NotebookAnswer, NotebookEntry, NotebookInfo, SourceInfo
 
 TOKEN = "token-de-teste"
 
@@ -79,6 +79,34 @@ def test_auth_check_invalida_vira_503(monkeypatch: pytest.MonkeyPatch) -> None:
     assert resposta.status_code == 503
     assert resposta.json()["status"] == "invalida"
     assert "sessão caiu" in resposta.json()["erro"]
+
+
+class FakeRegistry:
+    notebooks = [NotebookEntry(id="a", titulo="A", destinos=("d",))]
+
+    def for_destination(self, destino: str, limite: int = 3) -> list[NotebookEntry]:
+        return [n for n in self.notebooks if destino in n.destinos]
+
+
+def test_notebooks_sem_online_nao_chama_a_conta(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(api, "_registry", lambda: FakeRegistry())
+
+    resposta = TestClient(api.app).get("/notebooks", headers={"x-hub-token": TOKEN})
+
+    assert resposta.status_code == 200
+    assert resposta.json()["visiveis"] is None
+
+
+def test_notebooks_online_lista_o_que_a_conta_ve(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(api, "_registry", lambda: FakeRegistry())
+    monkeypatch.setattr(api, "open_engine", FakeOpenEngine())
+
+    resposta = TestClient(api.app).get(
+        "/notebooks", headers={"x-hub-token": TOKEN}, params={"online": "true"}
+    )
+
+    assert resposta.status_code == 200
+    assert resposta.json()["visiveis"] == [{"id": "a", "titulo": "A"}]
 
 
 def test_ask_exige_destino_ou_notebook(monkeypatch: pytest.MonkeyPatch) -> None:

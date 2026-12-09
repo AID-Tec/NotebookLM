@@ -25,7 +25,9 @@
   `fontes` e `ingerir`; fala só com a API HTTP. Registrado no `opencode.json` do
   projeto, conectado ao vivo. Validado nesta sessão pelo próprio agente:
   `catalogo` (1 notebook), `fontes` (44/50) e `consultar` com **34 citações**.
-- Testes: 56 passando. `ruff check src` e `ruff check scripts` limpos.
+- `GET /notebooks?online=true` lista o que a conta enxerga (inclusive notebooks
+  recém-compartilhados), para descobrir o ID sem usar a credencial do PC.
+- Testes: 58 passando. `ruff check src` e `ruff check scripts` limpos.
 - Repositório: `https://github.com/AID-Tec/NotebookLM` (público), branch `main`.
 - `AGENTS.md` completo, com commit próprio. Histórico do repositório limpo do
   arquivo que continha o token antigo (backup em `dados/`).

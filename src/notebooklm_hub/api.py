@@ -131,8 +131,9 @@ def health() -> dict[str, str]:
 
 
 @app.get("/notebooks")
-def notebooks(
+async def notebooks(
     destino: str | None = None,
+    online: bool = False,
     x_hub_token: str | None = Header(default=None),
 ) -> dict[str, object]:
     _check_token(x_hub_token)
@@ -142,6 +143,16 @@ def notebooks(
         if destino
         else registry.notebooks
     )
+
+    visiveis: list[dict[str, str]] | None = None
+    if online:
+        prepare_environment()
+        async with open_engine() as engine:
+            visiveis = [
+                {"id": item.id, "titulo": item.titulo}
+                for item in await engine.list_notebooks()
+            ]
+
     return {
         "destino": destino,
         "notebooks": [
@@ -154,6 +165,7 @@ def notebooks(
             }
             for n in entradas
         ],
+        "visiveis": visiveis,
     }
 
 

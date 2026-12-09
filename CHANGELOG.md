@@ -13,6 +13,7 @@ Datas em `AAAA-MM-DD`.
 - Deduplicação por título normalizado e por SHA-256 (`dados/ingest_manifest.json`).
 - `--dry-run`, `--substituir`, `--teto`, `--timeout` e `--json` na ingestão.
 - `GET /sources` e `POST /ingest` (multipart) na API, com manifesto no Postgres.
+- `GET /notebooks?online=true`: lista o que a conta do NotebookLM enxerga.
 - `DELETE /sources/{notebook_id}/{source_id}` para remover envio errado.
 - Servidor MCP (`hub mcp`, `hub mcp --listar`) com as ferramentas `catalogo`,
   `consultar`, `fontes` e `ingerir`, falando só com a API HTTP. No PC, o token
