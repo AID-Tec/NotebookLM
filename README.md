@@ -1,8 +1,9 @@
 # NOTEBOOKLM — hub de notebooks com respostas citadas
 
-Transforma vários notebooks do NotebookLM em um **agente interno único**: registra
-os notebooks existentes, mapeia quais atendem a cada destino e roteia a pergunta
-para os certos, devolvendo as citações de cada um.
+Cada notebook é um agente com uma finalidade definida pelo dono. O hub registra
+os notebooks, mapeia qual atende cada destino e roteia a pergunta para o
+designado, devolvendo a resposta com as citações — a persona e o tom vêm do
+próprio notebook, não do hub.
 
 > O teto de 50 fontes é **por notebook**, não por conta. O hub contorna o limite
 > roteando entre notebooks e consolidando lotes novos — não "furando" o servidor
