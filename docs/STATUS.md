@@ -27,6 +27,8 @@
   `catalogo` (1 notebook), `fontes` (44/50) e `consultar` com **34 citações**.
 - `GET /notebooks?online=true` lista o que a conta enxerga (inclusive notebooks
   recém-compartilhados), para descobrir o ID sem usar a credencial do PC.
+- **Notebook de suporte registrado**: "Isa. Transformando sua dívida em solução."
+  (`f7be0876…`) atende o destino `suporte` como **viewer**.
 - Testes: 58 passando. `ruff check src` e `ruff check scripts` limpos.
 - Repositório: `https://github.com/AID-Tec/NotebookLM` (público), branch `main`.
 - `AGENTS.md` completo, com commit próprio. Histórico do repositório limpo do
