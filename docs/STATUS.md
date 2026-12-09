@@ -27,8 +27,9 @@
   `catalogo` (1 notebook), `fontes` (44/50) e `consultar` com **34 citações**.
 - `GET /notebooks?online=true` lista o que a conta enxerga (inclusive notebooks
   recém-compartilhados), para descobrir o ID sem usar a credencial do PC.
-- **Notebook de suporte registrado**: "Isa. Transformando sua dívida em solução."
-  (`f7be0876…`) atende o destino `suporte` como **viewer**.
+- **Notebook de suporte registrado e validado**: "Isa. Transformando sua dívida
+  em solução." (`f7be0876…`) atende o destino `suporte` como **viewer** — 34/50
+  fontes; pergunta real via MCP voltou com **15 citações**.
 - Testes: 58 passando. `ruff check src` e `ruff check scripts` limpos.
 - Repositório: `https://github.com/AID-Tec/NotebookLM` (público), branch `main`.
 - `AGENTS.md` completo, com commit próprio. Histórico do repositório limpo do
@@ -55,7 +56,7 @@
 
 ## Próximos passos
 
-1. Registrar mais notebooks/destinos em `notebooks.yaml` (começar por suporte).
-2. Configurar o servidor MCP nos agentes do PC (OpenCode) e testar `consultar`
-   de ponta a ponta (consome uma pergunta real da conta).
-3. Portal multi-tenant (F4) depois do MCP.
+1. Se quiser enviar documentos ao notebook de suporte, dar **Editora** à conta
+   dedicada e usar `hub ingest --destino suporte`.
+2. Configurar o MCP em outros agentes/máquinas (neste projeto já está pronto).
+3. Portal multi-tenant (F4) por último.
