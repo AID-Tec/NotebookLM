@@ -173,10 +173,32 @@ SELECT id, versao, length(conteudo) AS bytes, atualizado_em FROM credencial;
 | --- | --- | --- |
 | `keepalive.yml` | a cada 10 min | bate em `/health` para o Render free não dormir |
 | `vigia-credencial.yml` | a cada 6h | chama `/auth/check`; se a sessão cair, o job falha e o GitHub avisa |
+| `cgibs-resolucoes.yml` | 08:00 e 16:00 (Brasília) | captura resoluções do CGIBS e envia/substitui o volume no notebook Reforma Tributária |
 
 O token usado pelo vigia fica no segredo `HUB_API_TOKEN` do repositório. Para
 trocar o token: gerar novo, gravar `dados/hub_api_token.txt`, atualizar a env var
 no Render e recriar o segredo do GitHub (cifrado com a chave pública do repo).
+
+### Rotina CGIBS
+
+```powershell
+# disparar pela interface do GitHub:
+#   Actions -> CGIBS Resolucoes -> Run workflow (marque "So simular" para testar)
+
+# acompanhar as execuções (conta com permissão no repo)
+gh run list -R AID-Tec/NotebookLM --workflow cgibs-resolucoes.yml -L 10
+
+# teste local, sem GitHub (não é o disparo oficial)
+.\CGIBS\rodar.bat --enviar --simular
+
+# conferir a memória do que já foi capturado
+Get-Content .\CGIBS\volumes.json -Raw
+Get-Content .\CGIBS\estado.json -Raw
+```
+
+O workflow só funciona com `HUB_API_TOKEN` no segredo do repositório. O commit
+do robô usa `[skip render]` para não disparar deploy do Render.
+
 
 ## Git
 

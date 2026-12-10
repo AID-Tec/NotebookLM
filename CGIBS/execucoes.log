@@ -1,0 +1,28 @@
+2026-12-10 12:49:16 Site lido: 24 resolucoes listadas; 0 ja capturadas.
+2026-12-10 12:49:37 CGIBS-Resolucoes-Vol01.md atualizado: 24 resolucoes, 206798 palavras (41% do limite).
+2026-12-10 12:49:38 Site lido: 24 resolucoes listadas; 24 ja capturadas.
+2026-12-10 12:49:38 Sem novidades.
+2026-12-10 12:49:39 Site lido: 24 resolucoes listadas; 23 ja capturadas.
+2026-12-10 12:49:40 CGIBS-Resolucoes-Vol01.md atualizado: 24 resolucoes, 206798 palavras (41% do limite).
+2026-12-10 12:50:18 Site lido: 24 resolucoes listadas; 24 ja capturadas.
+2026-12-10 12:50:18 Sem novidades.
+2026-12-10 12:50:24 hub ingest CGIBS-Resolucoes-Vol01.md -> codigo 0
+Teto: 50 fontes por notebook
+
+  ENVIAR     CGIBS-Resolucoes-Vol01.md -> Reforma Tributária
+
+Simulação: 1 envio(s) previsto(s), nada foi alterado (--dry-run).
+
+2026-12-10 12:55:15 Site lido: 24 resolucoes listadas; 24 ja capturadas.
+2026-12-10 12:55:15 Sem novidades.
+2026-12-10 12:55:21 hub ingest CGIBS-Resolucoes-Vol01.md -> codigo 0
+Teto: 50 fontes por notebook
+
+  ENVIAR     CGIBS-Resolucoes-Vol01.md -> Reforma Tributária
+
+Simulação: 1 envio(s) previsto(s), nada foi alterado (--dry-run).
+
+2026-12-10 16:32:20 Site lido: 24 resolucoes listadas; 24 ja capturadas.
+2026-12-10 16:32:20 Sem novidades.
+2026-12-10 16:32:31 API /ingest CGIBS-Resolucoes-Vol01.md -> HTTP 200
+{"simulado":false,"teto":50,"acoes":[{"arquivo":"CGIBS-Resolucoes-Vol01.md","notebook":"45ff153b-515d-48c1-bc2d-98776bbeeabc","tipo":"enviar","motivo":"","fonte_id":null}],"resultados":[{"arquivo":"CGIBS-Resolucoes-Vol01.md","ok":true,"fonte_id":"f7fb8402-1703-4e2e-88a4-0581ab42d9e8","erro":""}],"ignorados":[]}

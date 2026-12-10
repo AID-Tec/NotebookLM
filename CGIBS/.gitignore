@@ -1,0 +1,4 @@
+# Gerado localmente; no GitHub os PDFs nao sao guardados (CGIBS_SALVAR_PDFS=0)
+pdfs/
+__pycache__/
+*.bat

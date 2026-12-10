@@ -82,6 +82,25 @@ nuvem: `POST /ingest` (multipart, campos `destino` ou `notebook`, `simular`,
 `substituir`, `teto`) e `GET /sources` para conferir. O manifesto fica no
 Postgres (Neon), então a deduplicação sobrevive a reinícios.
 
+## Rotina CGIBS (notebook Reforma Tributária)
+
+O workflow `.github/workflows/cgibs-resolucoes.yml` roda **duas vezes por dia**
+(08:00 e 16:00 de Brasília) e também pelo botão *Run workflow*. Ele:
+
+1. lê as resoluções em `https://cgibs.gov.br/resolucoes`;
+2. baixa só o que é novo, guardando a memória em `CGIBS/estado.json`;
+3. remonta `CGIBS/volumes/CGIBS-Resolucoes-Vol01.md` (uma fonte por volume);
+4. envia ao destino `reforma-tributaria` pela API do hub com `substituir=true`;
+5. commita estado, documento e log com `[skip render]`, sem redeployar o hub.
+
+O GitHub é só o agendador: a sessão do Google fica no Render, presa ao IP. O
+segredo `HUB_API_TOKEN` do repositório é o mesmo configurado no Render.
+Detalhes e solução de problemas: `CGIBS/LEIAME.md` e `CGIBS/OPENCODE.md`.
+
+A mesma ideia será replicada, nesta ordem, para `regulamentos`, `portarias`,
+`portarias-direx`, `portarias-conjuntas`, `atos-conjuntos` e
+`atos-tecnicos-conjuntos` do CGIBS.
+
 ## Servidor MCP
 
 Agentes conversam com o hub por um servidor **MCP** (`hub mcp`) que fala com a

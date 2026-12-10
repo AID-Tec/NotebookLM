@@ -31,8 +31,25 @@ Datas em `AAAA-MM-DD`.
 - `docs/STATUS.md`, `docs/DECISOES.md`, `docs/COMANDOS.md` e `AGENTS.md` completos.
 - `/ask` devolve também campos planos `ok`, `resposta`, `citacoes` (texto) e
   `erro`, para integrações que não navegam array (AppSheet).
+- Rotina `CGIBS/` + workflow `.github/workflows/cgibs-resolucoes.yml`: captura as
+  resoluções do CGIBS, remonta um volume único e envia ao notebook Reforma
+  Tributária com `substituir=true`, duas vezes ao dia (08:00 e 16:00 de
+  Brasília), sem disparo local.
+- Primeiro envio real do `CGIBS-Resolucoes-Vol01.md` ao notebook Reforma
+  Tributária em 2026-12-10: fonte `f7fb8402-1703-4e2e-88a4-0581ab42d9e8`,
+  estado `READY`; notebook com 46/50 fontes.
+- Sessão da nuvem renovada a partir da sessão local e aplicada no Render;
+  `/auth/check` voltou a responder `status: ok`.
+- Commit do robô com `[skip render]` para não redeployar o hub a cada execução.
+- `CGIBS/execucoes.log` versionado por exceção no `.gitignore`.
 
 ### Alterado
+
+- O disparo oficial da rotina CGIBS passa a ser o GitHub Actions; a tarefa
+  local do Windows será desativada.
+- `CGIBS/LEIAME.md` e `CGIBS/OPENCODE.md` reescritos para o fluxo
+  GitHub → Render → NotebookLM e para o roadmap de regulamentos, portarias,
+  atos conjuntos e atos técnicos conjuntos.
 
 - `notebooks.yaml` agora registra o notebook de suporte
   ("Isa. Transformando sua dívida em solução.") no destino `SuporteIsa`.

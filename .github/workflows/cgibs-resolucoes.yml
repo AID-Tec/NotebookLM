@@ -1,0 +1,83 @@
+# Rotina: Resoluções do CGIBS -> documento único -> NotebookLM "Reforma Tributária".
+#
+# O GitHub é apenas o agendador. Quem fala com o NotebookLM é o hub no Render,
+# porque a sessão do Google é presa ao IP e não pode viver num runner.
+#
+# Fluxo: GitHub Actions -> POST /ingest no hub -> NotebookLM.
+# O commit usa [skip render] para não disparar deploy do hub a cada execução.
+
+name: CGIBS Resolucoes
+
+on:
+  schedule:
+    - cron: "0 11 * * *"   # 08:00 em Brasília (UTC-3)
+    - cron: "0 19 * * *"   # 16:00 em Brasília (UTC-3)
+  workflow_dispatch:        # botão "Run workflow" para rodar na mão
+    inputs:
+      simular:
+        description: "Só simular o envio ao NotebookLM?"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write           # para salvar estado.json, volumes.json e o log no repo
+
+concurrency:
+  group: cgibs-resolucoes
+  cancel-in-progress: false
+
+env:
+  CGIBS_DIR: CGIBS
+
+jobs:
+  rodar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: ${{ env.CGIBS_DIR }}/requirements.txt
+
+      - name: Instalar dependências
+        run: pip install -r "$CGIBS_DIR/requirements.txt"
+
+      - name: Conferir segredo do hub
+        env:
+          HUB_API_TOKEN: ${{ secrets.HUB_API_TOKEN }}
+        run: |
+          if [ -z "${HUB_API_TOKEN:-}" ]; then
+            echo "segredo HUB_API_TOKEN ausente no repositório" >&2
+            exit 1
+          fi
+
+      - name: Capturar e enviar
+        working-directory: ${{ env.CGIBS_DIR }}
+        env:
+          HUB_API_TOKEN: ${{ secrets.HUB_API_TOKEN }}
+          HUB_API_URL: ${{ vars.HUB_API_URL }}       # opcional; vazio = Render padrão
+          CGIBS_SALVAR_PDFS: "0"
+        run: |
+          [ -n "$HUB_API_URL" ] || unset HUB_API_URL
+          if [ "${{ inputs.simular }}" = "true" ]; then
+            python cgibs_resolucoes.py --enviar --simular
+          else
+            python cgibs_resolucoes.py --enviar
+          fi
+
+      - name: Salvar memória e documento no repositório
+        if: always() && !inputs.simular
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$CGIBS_DIR"
+          if git diff --cached --quiet; then
+            echo "sem mudanças para commitar"
+            exit 0
+          fi
+          git commit -m "CGIBS: atualiza resolucoes $(date -u +%F) [skip render]"
+          git pull --rebase origin main
+          git push
