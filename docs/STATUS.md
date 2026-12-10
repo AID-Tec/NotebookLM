@@ -47,7 +47,11 @@
   - Commit do robô com `[skip render]` para não disparar deploy do hub.
 - **Teto de fontes**: o notebook Reforma Tributária foi atualizado para o plano
   de **100 fontes**; `HUB_SOURCE_LIMIT=100` no Render e `teto=100` nas chamadas.
-  Hoje: **47/100** (53 vagas).
+  Hoje: **49/100** (51 vagas) — o dono também adiciona fontes à mão.
+- **Workflow validado em 2026-12-10**: simulação `success` (run `48633620995`) e
+  execução real `success` (run `48634860946`), rodando os dois scripts em
+  sequência; o robô commitou `3fd2222` ("CGIBS: atualiza acervo ... [skip
+  render]") na `main` e as duas fontes seguem `READY`.
 - **Segredos rotacionados** em 2026-12-10: `HUB_API_TOKEN` (Render, segredo do
   GitHub e `dados/hub_api_token.txt`) e senha do Neon (`DATABASE_URL` no Render,
   deploy refeito).
@@ -70,9 +74,6 @@
 
 ## Pendências
 
-- **Validar a rotina do acervo pelo GitHub**: push na `main`, rodar com "Só
-  simular" e depois de verdade; confirmar que o commit do robô mantém
-  `acervo/volumes.json` com `enviado: true`.
 - **Remover ou ignorar o rascunho** `CGIBS/github-actions/` (untracked); o
   workflow oficial é `.github/workflows/cgibs-resolucoes.yml`.
 - O re-login no Google continua humano por desenho; a automação cobre detecção
@@ -80,8 +81,7 @@
 
 ## Próximos passos
 
-1. Validar uma execução real do workflow (resoluções + acervo) pelo GitHub.
-2. Conferir se o CGIBS publicar uma seção nova: acrescentar em `SECOES` no
+1. Conferir se o CGIBS publicar uma seção nova: acrescentar em `SECOES` no
    `cgibs_acervo.py`.
-3. Configurar o MCP em outros agentes/máquinas (neste projeto já está pronto).
-4. Portal multi-tenant (F4) por último.
+2. Configurar o MCP em outros agentes/máquinas (neste projeto já está pronto).
+3. Portal multi-tenant (F4) por último.
