@@ -1,4 +1,4 @@
-# Rotina: Resoluções do CGIBS -> documento único -> NotebookLM "Reforma Tributária".
+# Rotina: publicações do CGIBS -> documentos consolidados -> NotebookLM "Reforma Tributária".
 #
 # O GitHub é apenas o agendador. Quem fala com o NotebookLM é o hub no Render,
 # porque a sessão do Google é presa ao IP e não pode viver num runner.
@@ -6,7 +6,7 @@
 # Fluxo: GitHub Actions -> POST /ingest no hub -> NotebookLM.
 # O commit usa [skip render] para não disparar deploy do hub a cada execução.
 
-name: CGIBS Resolucoes
+name: CGIBS Acervo
 
 on:
   schedule:
@@ -54,7 +54,7 @@ jobs:
             exit 1
           fi
 
-      - name: Capturar e enviar
+      - name: Capturar e enviar (resoluções + acervo)
         working-directory: ${{ env.CGIBS_DIR }}
         env:
           HUB_API_TOKEN: ${{ secrets.HUB_API_TOKEN }}
@@ -62,11 +62,14 @@ jobs:
           CGIBS_SALVAR_PDFS: "0"
         run: |
           [ -n "$HUB_API_URL" ] || unset HUB_API_URL
-          if [ "${{ inputs.simular }}" = "true" ]; then
-            python cgibs_resolucoes.py --enviar --simular
-          else
-            python cgibs_resolucoes.py --enviar
-          fi
+          for script in cgibs_resolucoes.py cgibs_acervo.py; do
+            echo "== $script"
+            if [ "${{ inputs.simular }}" = "true" ]; then
+              python "$script" --enviar --simular
+            else
+              python "$script" --enviar
+            fi
+          done
 
       - name: Salvar memória e documento no repositório
         if: always() && !inputs.simular
@@ -78,6 +81,6 @@ jobs:
             echo "sem mudanças para commitar"
             exit 0
           fi
-          git commit -m "CGIBS: atualiza resolucoes $(date -u +%F) [skip render]"
+          git commit -m "CGIBS: atualiza acervo $(date -u +%F) [skip render]"
           git pull --rebase origin main
           git push

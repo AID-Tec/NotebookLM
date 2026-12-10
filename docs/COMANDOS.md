@@ -111,8 +111,9 @@ navegador.
 Get-Content -LiteralPath dados\ingest_manifest.json -Raw
 ```
 
-O teto padrão é 50; `HUB_SOURCE_LIMIT` ou `--teto N` mudam o valor. A conta
-precisa ser **Editora** no notebook que recebe documentos.
+O teto padrão é 50; `HUB_SOURCE_LIMIT` ou `--teto N` mudam o valor. Na nuvem
+está **100** (plano pago do NotebookLM) e os scripts do CGIBS mandam `teto=100`.
+A conta precisa ser **Editora** no notebook que recebe documentos.
 
 ## API local
 

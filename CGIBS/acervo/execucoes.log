@@ -1,0 +1,25 @@
+2026-12-10 16:43:06 regulamentos: 4 documento(s) listado(s).
+2026-12-10 16:43:16 portarias: 14 documento(s) listado(s).
+2026-12-10 16:43:59 portarias-direx: 4 documento(s) listado(s).
+2026-12-10 16:44:03 portarias-conjuntas: 2 documento(s) listado(s).
+2026-12-10 16:44:04 atos-conjuntos: 10 documento(s) listado(s).
+2026-12-10 16:44:13 atos-tecnicos-conjuntos: 13 documento(s) listado(s).
+2026-12-10 16:44:33 CGIBS-Legislacao-Vol01.md: 47 documento(s), 195370 palavras.
+2026-12-10 16:45:54 CGIBS-Legislacao-Vol01.md: 47 documento(s), 195358 palavras.
+2026-12-10 16:48:04 regulamentos: 4 documento(s) listado(s).
+2026-12-10 16:48:05 portarias: 14 documento(s) listado(s).
+2026-12-10 16:48:06 portarias-direx: 4 documento(s) listado(s).
+2026-12-10 16:48:07 portarias-conjuntas: 2 documento(s) listado(s).
+2026-12-10 16:48:09 atos-conjuntos: 10 documento(s) listado(s).
+2026-12-10 16:48:10 atos-tecnicos-conjuntos: 13 documento(s) listado(s).
+2026-12-10 16:48:10 Sem novidades no acervo.
+2026-12-10 16:48:20 API /ingest CGIBS-Legislacao-Vol01.md -> HTTP 200
+{"simulado":false,"teto":100,"acoes":[{"arquivo":"CGIBS-Legislacao-Vol01.md","notebook":"45ff153b-515d-48c1-bc2d-98776bbeeabc","tipo":"enviar","motivo":"","fonte_id":null}],"resultados":[{"arquivo":"CGIBS-Legislacao-Vol01.md","ok":true,"fonte_id":"389e8b32-454e-4ee1-be5a-9fa47aff33c7","erro":""}],"ignorados":[]}
+2026-12-10 16:51:05 regulamentos: 4 documento(s) listado(s).
+2026-12-10 16:51:05 portarias: 14 documento(s) listado(s).
+2026-12-10 16:51:06 portarias-direx: 4 documento(s) listado(s).
+2026-12-10 16:51:07 portarias-conjuntas: 2 documento(s) listado(s).
+2026-12-10 16:51:08 atos-conjuntos: 10 documento(s) listado(s).
+2026-12-10 16:51:09 atos-tecnicos-conjuntos: 13 documento(s) listado(s).
+2026-12-10 16:51:09 Sem novidades no acervo.
+2026-12-10 16:51:09 Nada pendente para enviar ao NotebookLM.

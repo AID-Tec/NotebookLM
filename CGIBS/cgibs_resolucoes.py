@@ -23,10 +23,10 @@ import datetime as dt
 import hashlib
 import html
 import json
+import os
 import re
 import subprocess
 import sys
-import os
 import time
 import urllib.error
 import urllib.request
@@ -100,7 +100,9 @@ def ler_lista() -> list[dict]:
     itens: list[dict] = []
     vistos: set[str] = set()
     for bloco in re.split(r'class="panel-group accordion"', pagina)[1:]:
-        m = re.search(r'href="(/upload/arquivos/[^"]+\.pdf)"[^>]*>(.*?)</a>', bloco, flags=re.I | re.S)
+        m = re.search(
+            r'href="(/upload/arquivos/[^"]+\.pdf)"[^>]*>(.*?)</a>', bloco, flags=re.I | re.S
+        )
         if not m:
             continue
         link = BASE + m.group(1)
@@ -111,7 +113,9 @@ def ler_lista() -> list[dict]:
         cab = re.search(r'class="panel-title"[^>]*>(.*?)</(?:h\d|p)>', bloco, flags=re.S)
         titulo = (limpar(cab.group(1)) if cab else "") or limpar(m.group(2)) or Path(link).stem
         em = re.search(r"<strong>(.*?)</strong>", corpo, flags=re.S)
-        pub = re.search(r"Publicada e disponibilizada no site do CGIBS em\D*(\d{2}/\d{2}/\d{4})", limpar(corpo))
+        pub = re.search(
+            r"Publicada e disponibilizada no site do CGIBS em\D*(\d{2}/\d{2}/\d{4})", limpar(corpo)
+        )
         itens.append({"titulo": titulo, "ementa": limpar(em.group(1)) if em else "",
                       "publicada": pub.group(1) if pub else "", "pdf": link})
     if not itens:
@@ -200,10 +204,16 @@ def capturar() -> bool:
     for it in novos:
         do_vol = [v for v in estado.values() if v.get("volume") == atual]
         tentativa = montar_volume(atual, do_vol + [it])
-        grande = palavras(tentativa) > teto or len(tentativa.encode()) > LIMITE_MB * MARGEM * 1024 ** 2
+        grande = (
+            palavras(tentativa) > teto
+            or len(tentativa.encode()) > LIMITE_MB * MARGEM * 1024 ** 2
+        )
         if grande and do_vol:
-            log(f"Volume {atual:02d} perto do limite ({palavras(montar_volume(atual, do_vol))} palavras). "
-                f"Abrindo volume {atual + 1:02d}.")
+            log(
+                f"Volume {atual:02d} perto do limite "
+                f"({palavras(montar_volume(atual, do_vol))} palavras). "
+                f"Abrindo volume {atual + 1:02d}."
+            )
             atual += 1
         it["volume"] = atual
         estado[it["pdf"]] = it
@@ -216,8 +226,11 @@ def capturar() -> bool:
         vols[str(n)] = {"arquivo": nome_volume(n), "resolucoes": len(do_vol),
                         "palavras": palavras(conteudo), "enviado": False,
                         "atualizado_em": dt.datetime.now().isoformat(timespec="seconds")}
-        log(f"{nome_volume(n)} atualizado: {len(do_vol)} resolucoes, {vols[str(n)]['palavras']} palavras "
-            f"({vols[str(n)]['palavras'] * 100 // LIMITE_PALAVRAS}% do limite).")
+        log(
+            f"{nome_volume(n)} atualizado: {len(do_vol)} resolucoes, "
+            f"{vols[str(n)]['palavras']} palavras "
+            f"({vols[str(n)]['palavras'] * 100 // LIMITE_PALAVRAS}% do limite)."
+        )
     gravar_json(ESTADO, estado)
     gravar_json(VOLUMES, vols)
     return True
@@ -228,11 +241,24 @@ def enviar_api(arq: Path, simular: bool) -> bool:
     url = os.environ.get("HUB_API_URL", HUB_API_PADRAO).rstrip("/") + "/ingest"
     fronteira = uuid.uuid4().hex
     partes = []
-    for nome, valor in (("destino", DESTINO), ("substituir", "true"),
-                        ("simular", "true" if simular else "false")):
-        partes.append(f'--{fronteira}\r\nContent-Disposition: form-data; name="{nome}"\r\n\r\n{valor}\r\n'.encode())
-    partes.append((f'--{fronteira}\r\nContent-Disposition: form-data; name="arquivos"; '
-                   f'filename="{arq.name}"\r\nContent-Type: text/markdown\r\n\r\n').encode())
+    for nome, valor in (
+        ("destino", DESTINO),
+        ("substituir", "true"),
+        ("teto", "100"),
+        ("simular", "true" if simular else "false"),
+    ):
+        partes.append(
+            (
+                f'--{fronteira}\r\nContent-Disposition: form-data; name="{nome}"'
+                f"\r\n\r\n{valor}\r\n"
+            ).encode()
+        )
+    partes.append(
+        (
+            f'--{fronteira}\r\nContent-Disposition: form-data; name="arquivos"; '
+            f'filename="{arq.name}"\r\nContent-Type: text/markdown\r\n\r\n'
+        ).encode()
+    )
     partes.append(arq.read_bytes() + b"\r\n")
     partes.append(f"--{fronteira}--\r\n".encode())
     req = urllib.request.Request(url, data=b"".join(partes), method="POST", headers={
@@ -258,7 +284,9 @@ def enviar(simular: bool) -> None:
     Com HUB_API_TOKEN no ambiente usa a API na nuvem; senao, o hub local.
     """
     vols = ler_json(VOLUMES)
-    pendentes = [k for k, v in sorted(vols.items(), key=lambda kv: int(kv[0])) if not v.get("enviado")]
+    pendentes = [
+        k for k, v in sorted(vols.items(), key=lambda kv: int(kv[0])) if not v.get("enviado")
+    ]
     if not pendentes:
         log("Nada pendente para enviar ao NotebookLM.")
         return

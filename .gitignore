@@ -17,6 +17,7 @@ tmp-projeto/
 
 # Exceção: o log da rotina CGIBS é a memória visível no repositório
 !CGIBS/execucoes.log
+!CGIBS/acervo/execucoes.log
 
 # Harness local (nao versionar)
 .expx/

@@ -30,16 +30,27 @@
 - **Interface web** em `/` (mobile-first) com escolha de destino, resposta e
   citações; login por chave na versão hospedada e proxy local
   (`scripts/ui_local.py`) para o celular pela Tailscale.
-- **Rotina CGIBS (resoluções)**: 24 resoluções capturadas,
-  `CGIBS/volumes/CGIBS-Resolucoes-Vol01.md` com **206.798 palavras** (41% do
-  limite de 500 mil). O **primeiro envio real** foi concluído em 2026-12-10:
-  fonte `f7fb8402-1703-4e2e-88a4-0581ab42d9e8`, estado `READY`; o notebook
-  Reforma Tributária ficou com **46/50 fontes** (4 vagas).
-  - Workflow `.github/workflows/cgibs-resolucoes.yml`: 08:00 e 16:00 de
-    Brasília (11:00 e 19:00 UTC), `workflow_dispatch` com opção de simular.
+- **Rotina CGIBS (publicações)**: duas frentes, cada uma ocupando **1 fonte** no
+  notebook:
+  - **Resoluções** (`/resolucoes`): 24 capturadas,
+    `CGIBS/volumes/CGIBS-Resolucoes-Vol01.md` com **206.798 palavras** (41% do
+    limite de 500 mil). Fonte `f7fb8402-1703-4e2e-88a4-0581ab42d9e8`, `READY`.
+  - **Acervo** (`/regulamentos`, `/portarias`, `/portarias-direx`,
+    `/portarias-conjuntas`, `/atos-conjuntos`, `/atos-tecnicos-conjuntos`): 47
+    documentos em `CGIBS/acervo/volumes/CGIBS-Legislacao-Vol01.md` com **195.358
+    palavras** (39%). Fonte `389e8b32-454e-4ee1-be5a-9fa47aff33c7`, `READY`.
+  - Workflow `.github/workflows/cgibs-resolucoes.yml` (nome **CGIBS Acervo**):
+    08:00 e 16:00 de Brasília (11:00 e 19:00 UTC), `workflow_dispatch` com opção
+    de simular; roda os dois scripts em sequência.
   - Fluxo GitHub → Render (`POST /ingest`) → NotebookLM, com
-    `substituir=true`; o GitHub é só o agendador.
+    `substituir=true` e `teto=100`; o GitHub é só o agendador.
   - Commit do robô com `[skip render]` para não disparar deploy do hub.
+- **Teto de fontes**: o notebook Reforma Tributária foi atualizado para o plano
+  de **100 fontes**; `HUB_SOURCE_LIMIT=100` no Render e `teto=100` nas chamadas.
+  Hoje: **47/100** (53 vagas).
+- **Segredos rotacionados** em 2026-12-10: `HUB_API_TOKEN` (Render, segredo do
+  GitHub e `dados/hub_api_token.txt`) e senha do Neon (`DATABASE_URL` no Render,
+  deploy refeito).
 - Testes: 60 passando. `ruff check src` e `ruff check scripts` limpos.
 - Repositório: `https://github.com/AID-Tec/NotebookLM` (público), branch `main`.
 - `AGENTS.md` completo, com commit próprio. Histórico do repositório limpo do
@@ -59,24 +70,18 @@
 
 ## Pendências
 
-- **Publicar o workflow**: push na `main` e rodar primeiro com "Só simular".
-  Depois confirmar que o commit do robô mantém `volumes.json` com
-  `enviado: true`.
-- **Desativar a tarefa local** `CGIBS Resolucoes` (o primeiro envio pelo hub já
-  foi validado; falta confirmar o disparo pelo GitHub).
-- **Rotacionar segredos expostos** na consulta ao Render: `HUB_API_TOKEN`
-  (Render + segredo do GitHub + `dados/hub_api_token.txt`) e senha do Neon
-  (`DATABASE_URL` no Render).
-- **Roadmap CGIBS**: replicar a rotina para `regulamentos`, `portarias`,
-  `portarias-direx`, `portarias-conjuntas`, `atos-conjuntos` e
-  `atos-tecnicos-conjuntos`, cada uma com seu documento e `substituir=true`.
+- **Validar a rotina do acervo pelo GitHub**: push na `main`, rodar com "Só
+  simular" e depois de verdade; confirmar que o commit do robô mantém
+  `acervo/volumes.json` com `enviado: true`.
+- **Remover ou ignorar o rascunho** `CGIBS/github-actions/` (untracked); o
+  workflow oficial é `.github/workflows/cgibs-resolucoes.yml`.
 - O re-login no Google continua humano por desenho; a automação cobre detecção
   (e-mail) e continuidade da sessão (persistência + rotação).
 
 ## Próximos passos
 
-1. Publicar o workflow e validar uma execução pelo GitHub.
-2. Desativar a tarefa local e rotacionar os segredos.
-3. Implementar as cinco varreduras seguintes do CGIBS.
-4. Configurar o MCP em outros agentes/máquinas (neste projeto já está pronto).
-5. Portal multi-tenant (F4) por último.
+1. Validar uma execução real do workflow (resoluções + acervo) pelo GitHub.
+2. Conferir se o CGIBS publicar uma seção nova: acrescentar em `SECOES` no
+   `cgibs_acervo.py`.
+3. Configurar o MCP em outros agentes/máquinas (neste projeto já está pronto).
+4. Portal multi-tenant (F4) por último.

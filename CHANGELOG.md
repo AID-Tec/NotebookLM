@@ -38,18 +38,31 @@ Datas em `AAAA-MM-DD`.
 - Primeiro envio real do `CGIBS-Resolucoes-Vol01.md` ao notebook Reforma
   Tributária em 2026-12-10: fonte `f7fb8402-1703-4e2e-88a4-0581ab42d9e8`,
   estado `READY`; notebook com 46/50 fontes.
+- `CGIBS/cgibs_acervo.py`: captura as seis seções restantes do CGIBS
+  (`regulamentos`, `portarias`, `portarias-direx`, `portarias-conjuntas`,
+  `atos-conjuntos`, `atos-tecnicos-conjuntos`) e remonta um volume consolidado
+  de até 400 mil palavras, com deduplicação por SHA-256 entre seções.
+- Envio real do `CGIBS-Legislacao-Vol01.md` (47 documentos, 195.358 palavras)
+  em 2026-12-10: fonte `389e8b32-454e-4ee1-be5a-9fa47aff33c7`, `READY`.
+- O workflow CGIBS passou a rodar as duas frentes (resoluções + acervo) em
+  sequência, com `teto=100`.
 - Sessão da nuvem renovada a partir da sessão local e aplicada no Render;
   `/auth/check` voltou a responder `status: ok`.
 - Commit do robô com `[skip render]` para não redeployar o hub a cada execução.
-- `CGIBS/execucoes.log` versionado por exceção no `.gitignore`.
+- `CGIBS/execucoes.log` e `CGIBS/acervo/execucoes.log` versionados por exceção
+  no `.gitignore`.
 
 ### Alterado
 
 - O disparo oficial da rotina CGIBS passa a ser o GitHub Actions; a tarefa
   local do Windows será desativada.
-- `CGIBS/LEIAME.md` e `CGIBS/OPENCODE.md` reescritos para o fluxo
-  GitHub → Render → NotebookLM e para o roadmap de regulamentos, portarias,
-  atos conjuntos e atos técnicos conjuntos.
+- `CGIBS/LEIAME.md` e `CGIBS/OPENCODE.md` reescritos para as duas frentes
+  (resoluções + acervo), o teto de 100 fontes e a cobertura de todas as seções.
+- `HUB_SOURCE_LIMIT=100` no Render e `teto=100` nas chamadas de ingestão.
+- `CGIBS/cgibs_resolucoes.py` e `CGIBS/cgibs_acervo.py` limpos para o `ruff`
+  (`E501`, `F841`, `I001`).
+- `HUB_API_TOKEN` e senha do Neon rotacionados; `DATABASE_URL` atualizada no
+  Render.
 
 - `notebooks.yaml` agora registra o notebook de suporte
   ("Isa. Transformando sua dívida em solução.") no destino `SuporteIsa`.

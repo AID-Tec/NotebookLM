@@ -111,7 +111,7 @@ def fontes(
     destino: str | None = None,
     notebook: str | None = None,
 ) -> dict[str, object]:
-    """Lista as fontes já presentes e quantas vagas restam até o teto de 50."""
+    """Lista as fontes já presentes e quantas vagas restam até o teto configurado."""
     if bool(destino) == bool(notebook):
         return {"ok": False, "erro": "use exatamente um: destino ou notebook"}
     parametros = {"destino": destino} if destino else {"notebook": notebook}
