@@ -48,7 +48,6 @@ consolidada, com `substituir=true`. Não crie uma fonte por documento do site.
 | `.gitignore` | sim | ignora `pdfs/`, `*.bat`, `__pycache__/` |
 | `LEIAME.md`, `OPENCODE.md` | sim | documentação |
 | `pdfs/`, `acervo/pdfs/`, `rodar.bat` | não | só para uso local no Windows |
-| `github-actions/` | não | rascunho antigo; o workflow oficial é `.github/workflows/cgibs-resolucoes.yml` |
 
 O workflow fica em `.github/workflows/cgibs-resolucoes.yml`, na raiz do repo.
 

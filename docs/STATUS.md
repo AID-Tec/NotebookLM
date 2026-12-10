@@ -74,8 +74,6 @@
 
 ## Pendências
 
-- **Remover ou ignorar o rascunho** `CGIBS/github-actions/` (untracked); o
-  workflow oficial é `.github/workflows/cgibs-resolucoes.yml`.
 - O re-login no Google continua humano por desenho; a automação cobre detecção
   (e-mail) e continuidade da sessão (persistência + rotação).
 

@@ -76,6 +76,11 @@ Datas em `AAAA-MM-DD`.
 - `UnicodeEncodeError` no console do Windows (cp1252) ao imprimir respostas com emoji.
 - Sessão revogada ao usar o master token na nuvem: a nuvem recebe apenas cookies.
 
+### Removido
+
+- Rascunho `CGIBS/github-actions/cgibs-resolucoes.yml` (untracked); o workflow
+  oficial é `.github/workflows/cgibs-resolucoes.yml`.
+
 ## [0.1.0] — 2026-12-08
 
 ### Adicionado
