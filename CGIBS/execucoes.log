@@ -26,3 +26,6 @@ Simulação: 1 envio(s) previsto(s), nada foi alterado (--dry-run).
 2026-12-10 16:32:20 Sem novidades.
 2026-12-10 16:32:31 API /ingest CGIBS-Resolucoes-Vol01.md -> HTTP 200
 {"simulado":false,"teto":50,"acoes":[{"arquivo":"CGIBS-Resolucoes-Vol01.md","notebook":"45ff153b-515d-48c1-bc2d-98776bbeeabc","tipo":"enviar","motivo":"","fonte_id":null}],"resultados":[{"arquivo":"CGIBS-Resolucoes-Vol01.md","ok":true,"fonte_id":"f7fb8402-1703-4e2e-88a4-0581ab42d9e8","erro":""}],"ignorados":[]}
+2026-12-10 19:36:17 Site lido: 24 resolucoes listadas; 24 ja capturadas.
+2026-12-10 19:36:17 Sem novidades.
+2026-12-10 19:36:17 Nada pendente para enviar ao NotebookLM.
