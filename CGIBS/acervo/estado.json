@@ -422,5 +422,14 @@
     "secao": "atos-tecnicos-conjuntos",
     "sha256": "6f7ebcf4344d872028ff6d7be106c4296a09ad076fc2aa9dce912aee15978802",
     "capturado_em": "2026-12-10"
+  },
+  "atos-tecnicos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/11072359-ato-tecnico-conjunto-n-15-nfse-vf.pdf": {
+    "titulo": "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 15, DE 9 DE DEZEMBRO DE 2026",
+    "ementa": "Dispõe sobre a aprovação pela Secretaria Especial da Receita Federal do Brasil – RFB e pelo Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS da documentação técnica da Nota Fiscal de Serviço Eletrônica - NFS-e.",
+    "publicada": "01/08/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/11072359-ato-tecnico-conjunto-n-15-nfse-vf.pdf",
+    "secao": "atos-tecnicos-conjuntos",
+    "sha256": "c3d03773236c51f98947ea8deb2677826b0ef3895f0dce605a384edd02284a01",
+    "capturado_em": "2026-12-12"
   }
 }
