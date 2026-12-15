@@ -72,3 +72,12 @@
 2026-12-15 08:10:32 portarias-conjuntas: 2 documento(s) listado(s).
 2026-12-15 08:10:34 atos-conjuntos: 12 documento(s) listado(s).
 2026-12-15 08:11:52 ERRO na captura: URLError(ConnectionRefusedError(111, 'Connection refused'))
+2026-12-15 14:30:58 regulamentos: 4 documento(s) listado(s).
+2026-12-15 14:31:01 portarias: 14 documento(s) listado(s).
+2026-12-15 14:31:03 portarias-direx: 4 documento(s) listado(s).
+2026-12-15 14:31:06 portarias-conjuntas: 2 documento(s) listado(s).
+2026-12-15 14:31:08 atos-conjuntos: 13 documento(s) listado(s).
+2026-12-15 14:31:37 atos-tecnicos-conjuntos: 14 documento(s) listado(s).
+2026-12-15 14:31:37 CGIBS-Legislacao-Vol01.md: 51 documento(s), 232168 palavras.
+2026-12-15 14:32:18 API /ingest CGIBS-Legislacao-Vol01.md -> HTTP 200
+{"simulado":false,"teto":100,"acoes":[{"arquivo":"CGIBS-Legislacao-Vol01.md","notebook":"45ff153b-515d-48c1-bc2d-98776bbeeabc","tipo":"substituir","motivo":"conteúdo mudou; a fonte antiga será trocada","fonte_id":"389e8b32-454e-4ee1-be5a-9fa47aff33c7"}],"resultados":[{"arquivo":"CGIBS-Legislacao-Vol01.md","ok":true,"fonte_id":"b46c0843-e120-4f46-9e5d-e70a19819fcd","erro":""}],"ignorados":[]}

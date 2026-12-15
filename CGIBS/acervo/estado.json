@@ -431,5 +431,32 @@
     "secao": "atos-tecnicos-conjuntos",
     "sha256": "c3d03773236c51f98947ea8deb2677826b0ef3895f0dce605a384edd02284a01",
     "capturado_em": "2026-12-12"
+  },
+  "atos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/11072133-ato-conjunto-rfb-cgibs-11-09-12-2026-dou-1.pdf": {
+    "titulo": "ATO CONJUNTO RFB/CGIBS Nº 11, DE 9 DE DEZEMBRO DE 2026",
+    "ementa": "Dispõe sobre o procedimento específico para estimar o valor de mercado do bem imóvel na hipótese prevista nos arts. 375, § 2º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.",
+    "publicada": "14/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/11072133-ato-conjunto-rfb-cgibs-11-09-12-2026-dou-1.pdf",
+    "secao": "atos-conjuntos",
+    "sha256": "b40da0e9e653606afee5984ccc6a38aff9a9a0c9003b8d24e04973652d549ec9",
+    "capturado_em": "2026-12-15"
+  },
+  "atos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf": {
+    "titulo": "ATO CONJUNTO RFB/CGIBS Nº 12, DE 9 DE DEZEMBRO DE 2026",
+    "ementa": "Dispõe sobre a emissão dos documentos fiscais eletrônicos recepcionados e instituídos pelos arts. 113, caput, incisos I a XV, e 114, caput, incisos I a III, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, conforme especifica.",
+    "publicada": "14/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf",
+    "secao": "atos-conjuntos",
+    "sha256": "8592ea31275d4a19d4a4f16a07b7fa21374081c7a800a58c370106f75e433d59",
+    "capturado_em": "2026-12-15"
+  },
+  "atos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf": {
+    "titulo": "ATO CONJUNTO RFB/CGIBS Nº 13, DE 14 DE DEZEMBRO DE 2026",
+    "ementa": "Dispõe sobre a aplicação do Índice Nacional de Preços ao Consumidor Amplo na atualização monetária dos valores previstos nos regulamentos da Contribuição Social sobre Bens e Serviços e do Imposto sobre Bens e Serviços, e sobre a divulgação dos valores atualizados.",
+    "publicada": "15/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf",
+    "secao": "atos-conjuntos",
+    "sha256": "4efdf8eaa84fa76f47dbf711ebb65aabbae8240c41b5eb6ed9417be01f88195f",
+    "capturado_em": "2026-12-15"
   }
 }
