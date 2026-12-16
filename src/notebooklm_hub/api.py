@@ -10,8 +10,9 @@ from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from pathlib import Path
 
-from fastapi import FastAPI, File, Form, Header, HTTPException, UploadFile
+from fastapi import FastAPI, File, Form, Header, HTTPException, Request, UploadFile
 from fastapi.responses import HTMLResponse, JSONResponse
+from notebooklm.exceptions import AuthError
 from pydantic import BaseModel, Field
 
 from . import __version__, db
@@ -50,6 +51,15 @@ async def _lifespan(_: FastAPI) -> AsyncIterator[None]:
 
 
 app = FastAPI(title="NotebookLM Hub", version=__version__, lifespan=_lifespan)
+
+
+@app.exception_handler(AuthError)
+async def _sessao_invalida(_: Request, exc: AuthError) -> JSONResponse:
+    """Sessão do Google caiu: 503 (e não 500) para o vigia e as rotinas verem."""
+    return JSONResponse(
+        status_code=503,
+        content={"status": "invalida", "erro": str(exc)[:300]},
+    )
 
 
 @app.middleware("http")

@@ -24,6 +24,8 @@ class FakeEngine:
         return [NotebookInfo(id="a", titulo="A")]
 
     async def list_sources(self, notebook_id: str) -> list[SourceInfo]:
+        if self._falha:
+            raise self._falha
         return list(self.fontes.get(notebook_id, ()))
 
     async def upload_file(self, notebook_id, caminho, titulo=None, timeout=300.0, esperar=True):
@@ -230,6 +232,25 @@ def test_sources_lista_e_conta_vagas(monkeypatch: pytest.MonkeyPatch) -> None:
     assert corpo["notebooks"][0]["total"] == 1
     assert corpo["notebooks"][0]["vagas"] == 49
     assert corpo["notebooks"][0]["fontes"][0]["titulo"] == "a.pdf"
+
+
+def test_ingest_sessao_invalida_vira_503(monkeypatch: pytest.MonkeyPatch) -> None:
+    from notebooklm.exceptions import AuthError
+
+    monkeypatch.setattr(
+        api, "open_engine", FakeOpenEngine(AuthError("Authentication expired or invalid."))
+    )
+
+    resposta = TestClient(api.app).post(
+        "/ingest",
+        headers={"x-hub-token": TOKEN},
+        data={"notebook": "abc"},
+        files=[("arquivos", ("nota.txt", b"conteudo", "text/plain"))],
+    )
+
+    assert resposta.status_code == 503
+    assert resposta.json()["status"] == "invalida"
+    assert "Authentication expired" in resposta.json()["erro"]
 
 
 def test_ingest_simula_sem_enviar(monkeypatch: pytest.MonkeyPatch) -> None:
