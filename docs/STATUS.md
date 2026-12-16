@@ -8,8 +8,9 @@
 
 - **Produção**: `https://notebooklm-hub.onrender.com` responde `/health`. A sessão
   da conta dedicada `notebooklmtoolagent@gmail.com` foi **renovada** a partir da
-  sessão local válida e aplicada no Render em 2026-12-10; `/auth/check` responde
-  `status: ok` com 2 notebooks.
+  sessão local válida e aplicada no Render em 2026-12-10, e de novo em
+  2026-12-16 (`NOTEBOOKLM_AUTH_VERSAO=2026-12-16T20:28:42Z`); `/auth/check`
+  responde `status: ok` com 2 notebooks.
 - **Deploy automático**: app do GitHub instalado em `AID-Tec`; push na `main`
   gera deploy (`trigger=new_commit`).
 - **Keep-alive**: `keepalive.yml` a cada 10 min em `/health`. O agendador do
@@ -36,9 +37,9 @@
     `CGIBS/volumes/CGIBS-Resolucoes-Vol01.md` com **206.798 palavras** (41% do
     limite de 500 mil). Fonte `f7fb8402-1703-4e2e-88a4-0581ab42d9e8`, `READY`.
   - **Acervo** (`/regulamentos`, `/portarias`, `/portarias-direx`,
-    `/portarias-conjuntas`, `/atos-conjuntos`, `/atos-tecnicos-conjuntos`): 47
-    documentos em `CGIBS/acervo/volumes/CGIBS-Legislacao-Vol01.md` com **195.358
-    palavras** (39%). Fonte `389e8b32-454e-4ee1-be5a-9fa47aff33c7`, `READY`.
+    `/portarias-conjuntas`, `/atos-conjuntos`, `/atos-tecnicos-conjuntos`): 53
+    documentos em `CGIBS/acervo/volumes/CGIBS-Legislacao-Vol01.md` com **234.135
+    palavras** (47%). Fonte `26e81b93-ea99-4a86-9a64-461b2d499c82`, `READY`.
   - Workflow `.github/workflows/cgibs-resolucoes.yml` (nome **CGIBS Acervo**):
     08:00 e 16:00 de Brasília (11:00 e 19:00 UTC), `workflow_dispatch` com opção
     de simular; roda os dois scripts em sequência.
@@ -47,7 +48,14 @@
   - Commit do robô com `[skip render]` para não disparar deploy do hub.
 - **Teto de fontes**: o notebook Reforma Tributária foi atualizado para o plano
   de **100 fontes**; `HUB_SOURCE_LIMIT=100` no Render e `teto=100` nas chamadas.
-  Hoje: **49/100** (51 vagas) — o dono também adiciona fontes à mão.
+  Hoje: **53/100** (47 vagas) — o dono também adiciona fontes à mão.
+- **Incidente de 2026-12-16**: a sessão do Google na nuvem expirou e o run
+  agendado `49892791402` falhou (`/auth/check` 503; `/ingest` 500). A sessão
+  local ainda valia: cookies exportados, `NOTEBOOKLM_AUTH_B64` e
+  `NOTEBOOKLM_AUTH_VERSAO=2026-12-16T20:28:42Z` aplicados no Render e deploy
+  feito. O run `49898805412` substituiu o volume com sucesso (53 documentos) e
+  a fonte antiga `389e8b32…` virou `26e81b93…`. `/ingest` agora devolve **503**
+  para sessão inválida (`AuthError`), não 500.
 - **Workflow validado em 2026-12-10**: simulação `success` (run `48633620995`) e
   execução real `success` (run `48634860946`), rodando os dois scripts em
   sequência; o robô commitou `3fd2222` ("CGIBS: atualiza acervo ... [skip
@@ -55,7 +63,7 @@
 - **Segredos rotacionados** em 2026-12-10: `HUB_API_TOKEN` (Render, segredo do
   GitHub e `dados/hub_api_token.txt`) e senha do Neon (`DATABASE_URL` no Render,
   deploy refeito).
-- Testes: 60 passando. `ruff check src` e `ruff check scripts` limpos.
+- Testes: 61 passando. `ruff check src` e `ruff check scripts` limpos.
 - Repositório: `https://github.com/AID-Tec/NotebookLM` (público), branch `main`.
 - `AGENTS.md` completo, com commit próprio. Histórico do repositório limpo do
   arquivo que continha o token antigo (backup em `dados/`).

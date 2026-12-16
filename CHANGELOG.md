@@ -75,6 +75,12 @@ Datas em `AAAA-MM-DD`.
 
 - `UnicodeEncodeError` no console do Windows (cp1252) ao imprimir respostas com emoji.
 - Sessão revogada ao usar o master token na nuvem: a nuvem recebe apenas cookies.
+- `AuthError` do `notebooklm-py` agora tem handler global na API e vira HTTP
+  **503** com `status: invalida` em qualquer rota; antes o `/ingest` devolvia
+  `500 Internal Server Error` sem detalhe quando a sessão expirava.
+- Credencial da nuvem renovada em 2026-12-16 a partir da sessão local
+  (`NOTEBOOKLM_AUTH_VERSAO=2026-12-16T20:28:42Z`) e volume do acervo
+  substituído com 53 documentos.
 
 ### Removido
 
