@@ -106,3 +106,12 @@
 2026-12-16 20:10:12 CGIBS-Legislacao-Vol01.md: 53 documento(s), 234135 palavras.
 2026-12-16 20:10:42 API /ingest CGIBS-Legislacao-Vol01.md -> HTTP 500
 Internal Server Error
+2026-12-16 20:36:15 regulamentos: 4 documento(s) listado(s).
+2026-12-16 20:36:17 portarias: 14 documento(s) listado(s).
+2026-12-16 20:36:18 portarias-direx: 4 documento(s) listado(s).
+2026-12-16 20:36:19 portarias-conjuntas: 2 documento(s) listado(s).
+2026-12-16 20:36:20 atos-conjuntos: 15 documento(s) listado(s).
+2026-12-16 20:36:47 atos-tecnicos-conjuntos: 14 documento(s) listado(s).
+2026-12-16 20:36:47 Sem novidades no acervo.
+2026-12-16 20:36:59 API /ingest CGIBS-Legislacao-Vol01.md -> HTTP 200
+{"simulado":false,"teto":100,"acoes":[{"arquivo":"CGIBS-Legislacao-Vol01.md","notebook":"45ff153b-515d-48c1-bc2d-98776bbeeabc","tipo":"substituir","motivo":"conteúdo mudou; a fonte antiga será trocada","fonte_id":"b46c0843-e120-4f46-9e5d-e70a19819fcd"}],"resultados":[{"arquivo":"CGIBS-Legislacao-Vol01.md","ok":true,"fonte_id":"26e81b93-ea99-4a86-9a64-461b2d499c82","erro":""}],"ignorados":[]}
