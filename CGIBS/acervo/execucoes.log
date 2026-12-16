@@ -97,3 +97,12 @@
 2026-12-16 08:52:21 atos-tecnicos-conjuntos: 14 documento(s) listado(s).
 2026-12-16 08:52:21 Sem novidades no acervo.
 2026-12-16 08:52:21 Nada pendente para enviar ao NotebookLM.
+2026-12-16 20:07:09 regulamentos: 4 documento(s) listado(s).
+2026-12-16 20:07:11 portarias: 14 documento(s) listado(s).
+2026-12-16 20:07:12 portarias-direx: 4 documento(s) listado(s).
+2026-12-16 20:07:13 portarias-conjuntas: 2 documento(s) listado(s).
+2026-12-16 20:07:14 atos-conjuntos: 15 documento(s) listado(s).
+2026-12-16 20:10:11 ERRO ao ler atos-tecnicos-conjuntos: URLError(ConnectionRefusedError(111, 'Connection refused'))
+2026-12-16 20:10:12 CGIBS-Legislacao-Vol01.md: 53 documento(s), 234135 palavras.
+2026-12-16 20:10:42 API /ingest CGIBS-Legislacao-Vol01.md -> HTTP 500
+Internal Server Error

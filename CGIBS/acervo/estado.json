@@ -458,5 +458,23 @@
     "secao": "atos-conjuntos",
     "sha256": "4efdf8eaa84fa76f47dbf711ebb65aabbae8240c41b5eb6ed9417be01f88195f",
     "capturado_em": "2026-12-15"
+  },
+  "atos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/16081726-ato-conjunto-rfb-cgibs-14.pdf": {
+    "titulo": "ATO CONJUNTO RFB/CGIBS Nº 14, DE 14 DE DEZEMBRO DE 2026",
+    "ementa": "Fixa os fatores de redução e as margens presumidas aplicáveis à base de cálculo da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS na importação de serviços financeiros remunerados por margem.",
+    "publicada": "16/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/16081726-ato-conjunto-rfb-cgibs-14.pdf",
+    "secao": "atos-conjuntos",
+    "sha256": "da1f040471e152b862bc53d426ca8c7dd8fa4538e150fd6a7a66e71a4a034763",
+    "capturado_em": "2026-12-16"
+  },
+  "atos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf": {
+    "titulo": "ATO CONJUNTO RFB/CGIBS Nº 15, DE 14 DE DEZEMBRO DE 2026",
+    "ementa": "Dispõe sobre regime transitório de recolhimento da Contribuição Social sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) aplicável aos períodos de apuração de janeiro a outubro de 2027.",
+    "publicada": "16/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf",
+    "secao": "atos-conjuntos",
+    "sha256": "895e7d53e4ee9b3ef7c87b517f088a587deda0cbc97404441487211637259217",
+    "capturado_em": "2026-12-16"
   }
 }

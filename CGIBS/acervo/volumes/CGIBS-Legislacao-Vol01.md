@@ -1,7 +1,7 @@
 # Legislação do CGIBS — Volume 01
 
 Fonte: https://cgibs.gov.br
-Atualizado em 15/12/2026 14:31. Contém 51 documento(s), sem repetição.
+Atualizado em 16/12/2026 20:10. Contém 53 documento(s), sem repetição.
 
 ## Índice
 
@@ -51,6 +51,8 @@ Atualizado em 15/12/2026 14:31. Contém 51 documento(s), sem repetição.
 - ATO CONJUNTO RFB/CGIBS Nº 11, DE 9 DE DEZEMBRO DE 2026 (publicado em 14/12/2026)
 - ATO CONJUNTO RFB/CGIBS Nº 12, DE 9 DE DEZEMBRO DE 2026 (publicado em 14/12/2026)
 - ATO CONJUNTO RFB/CGIBS Nº 13, DE 14 DE DEZEMBRO DE 2026 (publicado em 15/12/2026)
+- ATO CONJUNTO RFB/CGIBS Nº 14, DE 14 DE DEZEMBRO DE 2026 (publicado em 16/12/2026)
+- ATO CONJUNTO RFB/CGIBS Nº 15, DE 14 DE DEZEMBRO DE 2026 (publicado em 16/12/2026)
 - ATO CONJUNTO RFB/CGIBS Nº 8, DE 13 DE NOVEMBRO DE 2026 (publicado em 18/11/2026)
 - ATO CONJUNTO RFB/CGIBS Nº 3, DE 19 DE JUNHO DE 2026 (publicado em 22/06/2026)
 - ATO CONJUNTO RFB/CGIBS Nº 1, DE 22 DE DEZEMBRO DE 2025 (publicado em 23/12/2025)
@@ -25595,6 +25597,220 @@ MENDES DE
 OLIVEIRA:39055043168
 Dados: 2026.12.14
 14:37:11 -04'00'
+
+---
+
+## ATO CONJUNTO RFB/CGIBS Nº 14, DE 14 DE DEZEMBRO DE 2026
+
+- **Seção:** Atos Conjuntos
+- **Ementa:** Fixa os fatores de redução e as margens presumidas aplicáveis à base de cálculo da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS na importação de serviços financeiros remunerados por margem.
+- **Publicado no site em:** 16/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/16081726-ato-conjunto-rfb-cgibs-14.pdf
+
+### Texto integral
+
+1 de 2
+
+ATO CONJUNTO RFB/CGIBS Nº 14, DE 14 DE DEZEMBRO DE 2026
+Fixa os fatores de redução e as margens presumidas
+aplicáveis à base de cálculo da Contribuição Social
+sobre Bens e Serviços – CBS e do Imposto sobre Bens
+e Serviços – IBS na importação de serviços
+financeiros remunerados por margem.
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ
+GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem,
+respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita
+Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento
+Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS, aprovado pela
+Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto nos arts. 328, § 1º, inciso I, e §§
+5º e 6º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026,
+e considerando a aprovação deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto
+sobre Bens e Serviços em sua 22ª Reunião Extraordinária, realizada em 11 de dezembro de 2026, nos
+termos do disposto no art. 11, caput, inciso V, da Lei Complementar nº 227, de 13 de janeiro de 2026,
+RESOLVEM:
+Art. 1º Ficam fixados os seguintes fatores de redução e as respectivas margens presumidas,
+aplicáveis sobre o valor da receita auferida pelo fornecedor residente ou domiciliado no exterior nas
+importações de serviços financeiros remunerados por margem:
+Modalidade de Serviço Financeiro Importado
+Fator de
+Redução
+Margem
+Presumida
+Crédito, Títulos e Valores Mobiliários
+85%
+15%
+Arrendamento Mercantil Financeiro
+35%
+65%
+Securitização e Faturização
+60%
+40%
+Seguros Privados
+58%
+42%
+Previdência Privada e Seguro de Vida com Cobertura por
+Sobrevivência
+79%
+21%
+Capitalização
+63%
+37%
+
+2 de 2
+Parágrafo único.  O período pretérito de referência a que se referem os arts. 328, § 5º, do
+Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, para a
+determinação dos fatores de redução de que trata o caput deste artigo é o ano-calendário de 2025.
+Art. 2º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da
+União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços, produzindo efeitos a partir
+de 1º de janeiro de 2027.
+
+Assinatura digital
+ ROBINSON SAKIYAMA BARREIRINHAS
+Secretário Especial da Receita Federal do Brasil
+
+Assinatura digital
+ FLÁVIO CÉSAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do Imposto sobre
+Bens e Serviços
+
+FLAVIO CESAR
+MENDES DE
+OLIVEIRA:390
+55043168
+Assinado de forma
+digital por FLAVIO
+CESAR MENDES DE
+OLIVEIRA:39055043168
+Dados: 2026.12.14
+16:26:32 -04'00'
+
+---
+
+## ATO CONJUNTO RFB/CGIBS Nº 15, DE 14 DE DEZEMBRO DE 2026
+
+- **Seção:** Atos Conjuntos
+- **Ementa:** Dispõe sobre regime transitório de recolhimento da Contribuição Social sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) aplicável aos períodos de apuração de janeiro a outubro de 2027.
+- **Publicado no site em:** 16/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf
+
+### Texto integral
+
+1 de 3
+ATO CONJUNTO RFB/CGIBS Nº 15, DE 14 DE DEZEMBRO DE 2026
+Dispõe sobre regime transitório de recolhimento da
+Contribuição Social sobre Bens e Serviços (CBS) e do
+Imposto sobre Bens e Serviços (IBS) aplicável aos
+períodos de apuração de janeiro a outubro de 2027.
+
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ
+GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem,
+respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita
+Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento
+Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS, aprovado pela
+Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto nos arts. 44 e 46 do Decreto nº
+12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a
+aprovação deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços
+em sua 22ª Reunião Extraordinária, realizada em 11 de dezembro de 2026, nos termos do disposto no art.
+11, caput, inciso V, da Lei Complementar nº 227, de 13 de janeiro de 2026,
+RESOLVEM:
+Art. 1º Este Ato Conjunto disciplina, em caráter excepcional e transitório, o recolhimento
+da Contribuição Social sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) referente aos
+períodos de apuração de janeiro a outubro de 2027.
+Art. 2º O saldo a recolher do IBS apurado nos termos dos arts. 44 e 46 da Resolução CGIBS
+nº 6, de 30 de abril de 2026, referente aos períodos de apuração de janeiro a março de 2027, deverá ser
+pago até o último dia útil do mês de abril de 2027.
+Art. 3º O saldo a recolher da CBS e do IBS apurado nos termos dos arts. 44 e 46 do Decreto
+nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, referente aos
+períodos de apuração a seguir indicados, deverá ser pago até:
+I - para os períodos de apuração de janeiro a maio de 2027, para fins de CBS, e de abril e
+maio de 2027, para fins de IBS, o último dia útil do segundo mês subsequente ao do respectivo período
+de apuração;
+II - para os períodos de apuração de junho a outubro de 2027, o dia 15 (quinze) do segundo
+mês subsequente ao do respectivo período de apuração.
+Parágrafo único. O disposto neste artigo aplica-se também aos débitos de que tratam os
+arts. 312-A do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de
+2026.
+Art. 4º Para cada período de apuração de que trata o art. 3º, o sujeito passivo deverá
+recolher, até o último dia útil do mês subsequente ao do período de apuração, a CBS e o IBS em valor
+
+2 de 3
+correspondente ao saldo estimado do referido período, calculados na forma do § 1º e do § 2º,
+respectivamente.
+§ 1º Para fins de CBS, considera-se saldo estimado do período de apuração a diferença, se
+positiva, entre:
+I - o montante dos débitos da CBS incidentes sobre as operações com bens ou serviços,
+inclusive os ajustes a débito efetuados pelo contribuinte no período de apuração; e
+II - o montante:
+a) dos créditos da CBS decorrentes das operações que gerem direito a crédito nas
+aquisições de bens ou serviços, inclusive os ajustes a crédito; e
+b)  dos demais créditos para os quais o Decreto nº 12.955, de 29 de abril de 2026, autorize
+compensação com débito da CBS.
+§ 2º Para fins de IBS, considera-se saldo estimado do período de apuração a diferença, se
+positiva, entre:
+I - o montante dos débitos do IBS incidentes sobre as operações com bens ou serviços,
+inclusive os ajustes a débito efetuados pelo contribuinte no período de apuração; e
+II - o montante dos créditos do IBS decorrentes das operações que gerem direito a crédito
+nas aquisições de bens ou serviços, inclusive os ajustes a crédito.
+§ 3º No cálculo do saldo estimado do período de apuração, não serão computados, nos
+montantes de que tratam o inciso I do § 1º e o inciso I do § 2º, os débitos que tenham sido extintos pelas
+modalidades previstas nos incisos II a V do caput dos arts. 26 do Decreto nº 12.955, de 29 de abril de 2026,
+e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+§ 4º O disposto na alínea “a” do inciso II do § 1º e no inciso II do § 2º aplica-se, inclusive, ao
+montante de crédito presumido apropriado pelo contribuinte na forma da legislação.
+§ 5º A apuração do saldo estimado de que tratam os §§ 1º e 2º, para cada período de
+apuração de que trata o art. 3º, deverá ser efetuada pelo sujeito passivo até o último dia útil do mês
+subsequente ao período de apuração.
+§ 6º A Secretaria Especial da Receita Federal do Brasil, do Ministério da Fazenda (RFB), para
+fins de CBS, e o Comitê Gestor do IBS - CGIBS, para fins de IBS, poderão disponibilizar ao sujeito passivo
+apuração assistida do saldo estimado do período de apuração, que será de uso obrigatório pelo
+contribuinte.
+§ 7º O recolhimento do valor correspondente ao saldo estimado do período de apuração
+será considerado modalidade de extinção de débito nos termos do inciso II do caput dos arts. 26 do
+Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, observada
+a ordem cronológica prevista no inciso I do § 1º dos referidos artigos.
+§ 8º Fica dispensado do cálculo e do recolhimento do saldo estimado da CBS ou do IBS o
+sujeito passivo que efetuar o pagamento integral do saldo a recolher ou do débito do respectivo tributo
+de que trata o art. 3 º relativo ao mesmo período de apuração:
+I – nas datas de vencimento estabelecidas nos arts. 312-A do Decreto nº 12.955, de 29 de
+abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, no caso dos débitos relativos aos
+fornecimentos de serviços de arranjos de pagamento de que trata o parágrafo único do art. 3º; ou
+II - até o último dia útil do mês subsequente ao do período de apuração, no caso do saldo
+a recolher de que trata o caput do art. 3º.
+
+3 de 3
+
+Art. 5º Nas apurações dos períodos de que trata o art. 1º, o crédito apropriado de CBS ou
+de IBS poderá ser utilizado para compensação com débito do mesmo tributo ainda não vencido relativo a
+período de apuração anterior.
+Art. 6º Caso as datas previstas neste Ato Conjunto não sejam dias úteis, o pagamento deverá
+ser efetuado até o dia útil imediatamente anterior.
+Parágrafo único. Aplica-se a definição de dia útil estabelecida no parágrafo único dos arts.
+45 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+Art. 7º As disposições deste Ato Conjunto:
+I - aplicam-se exclusivamente aos períodos de apuração de que trata o art. 1º; e
+II - não se aplicam aos débitos de CBS e de IBS incidentes sobre a importação de bens
+materiais.
+Art. 8º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da
+União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços — CGIBS.
+
+Assinatura digital
+ ROBINSON SAKIYAMA BARREIRINHAS
+Secretário Especial da Receita Federal do Brasil
+
+Assinatura digital
+ FLÁVIO CÉSAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do Imposto sobre
+Bens e Serviços
+
+FLAVIO CESAR
+MENDES DE
+OLIVEIRA:3905504316
+8
+Assinado de forma digital
+por FLAVIO CESAR MENDES
+DE OLIVEIRA:39055043168
+Dados: 2026.12.15 08:39:28
+-04'00'
 
 ---
 
