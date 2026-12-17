@@ -123,3 +123,11 @@ Internal Server Error
 2026-12-17 00:41:48 atos-tecnicos-conjuntos: 14 documento(s) listado(s).
 2026-12-17 00:41:48 Sem novidades no acervo.
 2026-12-17 00:41:48 Nada pendente para enviar ao NotebookLM.
+2026-12-17 17:01:41 regulamentos: 4 documento(s) listado(s).
+2026-12-17 17:01:43 portarias: 14 documento(s) listado(s).
+2026-12-17 17:01:44 portarias-direx: 4 documento(s) listado(s).
+2026-12-17 17:01:46 portarias-conjuntas: 2 documento(s) listado(s).
+2026-12-17 17:01:47 atos-conjuntos: 15 documento(s) listado(s).
+2026-12-17 17:03:13 ERRO ao ler atos-tecnicos-conjuntos: URLError(ConnectionRefusedError(111, 'Connection refused'))
+2026-12-17 17:03:13 Sem novidades no acervo.
+2026-12-17 17:03:13 Nada pendente para enviar ao NotebookLM.
