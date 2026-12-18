@@ -146,3 +146,11 @@ Internal Server Error
 2026-12-18 16:35:42 CGIBS-Legislacao-Vol01.md: 57 documento(s), 279510 palavras.
 2026-12-18 16:36:22 API /ingest CGIBS-Legislacao-Vol01.md -> HTTP 200
 {"simulado":false,"teto":100,"acoes":[{"arquivo":"CGIBS-Legislacao-Vol01.md","notebook":"45ff153b-515d-48c1-bc2d-98776bbeeabc","tipo":"substituir","motivo":"conteúdo mudou; a fonte antiga será trocada","fonte_id":"26e81b93-ea99-4a86-9a64-461b2d499c82"}],"resultados":[{"arquivo":"CGIBS-Legislacao-Vol01.md","ok":true,"fonte_id":"d55102f9-dbe1-43bc-a596-5e3d18d34380","erro":""}],"ignorados":[]}
+2026-12-18 22:32:41 regulamentos: 4 documento(s) listado(s).
+2026-12-18 22:32:43 portarias: 14 documento(s) listado(s).
+2026-12-18 22:32:45 portarias-direx: 4 documento(s) listado(s).
+2026-12-18 22:32:47 portarias-conjuntas: 2 documento(s) listado(s).
+2026-12-18 22:32:49 atos-conjuntos: 18 documento(s) listado(s).
+2026-12-18 22:32:51 atos-tecnicos-conjuntos: 15 documento(s) listado(s).
+2026-12-18 22:32:51 Sem novidades no acervo.
+2026-12-18 22:32:51 Nada pendente para enviar ao NotebookLM.
