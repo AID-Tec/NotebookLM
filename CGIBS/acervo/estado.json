@@ -512,5 +512,14 @@
     "secao": "atos-tecnicos-conjuntos",
     "sha256": "d1d27d4679bf997662fa563a8e79422fcca96476f9a8f25deb358d1e3086e6cf",
     "capturado_em": "2026-12-18"
+  },
+  "atos-tecnicos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/21073949-ato-tecnico-conjunto-atc-17-assinado-assinado-assinado-assinado.pdf": {
+    "titulo": "ATO TÉCNICO CONJUNTO RFB/SUARA/CGIBS/DIRETORIA-EXECUTIVA Nº 17 DE 17 DE DEZEMBRO DE 2026",
+    "ementa": "Dispõe sobre a aprovação, pela Secretaria Especial da Receita Federal do Brasil – RFB e pelo Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS, da documentação técnica que especifica, referente a procedimentos e padrões operacionais aplicáveis à Plataforma Pública do Split Payment.",
+    "publicada": "21/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/21073949-ato-tecnico-conjunto-atc-17-assinado-assinado-assinado-assinado.pdf",
+    "secao": "atos-tecnicos-conjuntos",
+    "sha256": "f79a933f601490fc920c9ad5301c71c28e023d57470ba910070bddc0f72b4879",
+    "capturado_em": "2026-12-22"
   }
 }

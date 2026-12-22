@@ -194,3 +194,12 @@ Internal Server Error
 2026-12-21 20:02:43 ERRO ao ler atos-tecnicos-conjuntos: URLError(ConnectionRefusedError(111, 'Connection refused'))
 2026-12-21 20:02:43 Sem novidades no acervo.
 2026-12-21 20:02:43 Nada pendente para enviar ao NotebookLM.
+2026-12-22 01:04:31 regulamentos: 4 documento(s) listado(s).
+2026-12-22 01:04:33 portarias: 14 documento(s) listado(s).
+2026-12-22 01:04:35 portarias-direx: 4 documento(s) listado(s).
+2026-12-22 01:05:12 portarias-conjuntas: 2 documento(s) listado(s).
+2026-12-22 01:05:14 atos-conjuntos: 18 documento(s) listado(s).
+2026-12-22 01:08:45 atos-tecnicos-conjuntos: 16 documento(s) listado(s).
+2026-12-22 01:08:50 CGIBS-Legislacao-Vol01.md: 58 documento(s), 280143 palavras.
+2026-12-22 01:09:30 API /ingest CGIBS-Legislacao-Vol01.md -> HTTP 200
+{"simulado":false,"teto":100,"acoes":[{"arquivo":"CGIBS-Legislacao-Vol01.md","notebook":"45ff153b-515d-48c1-bc2d-98776bbeeabc","tipo":"substituir","motivo":"conteúdo mudou; a fonte antiga será trocada","fonte_id":"d55102f9-dbe1-43bc-a596-5e3d18d34380"}],"resultados":[{"arquivo":"CGIBS-Legislacao-Vol01.md","ok":true,"fonte_id":"f11243c3-52c6-4ee2-bbc2-d92f5a1f9a63","erro":""}],"ignorados":[]}

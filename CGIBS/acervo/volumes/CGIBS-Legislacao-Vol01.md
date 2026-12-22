@@ -1,7 +1,7 @@
 # Legislação do CGIBS — Volume 01
 
 Fonte: https://cgibs.gov.br
-Atualizado em 18/12/2026 16:35. Contém 57 documento(s), sem repetição.
+Atualizado em 22/12/2026 01:08. Contém 58 documento(s), sem repetição.
 
 ## Índice
 
@@ -76,6 +76,7 @@ Atualizado em 18/12/2026 16:35. Contém 57 documento(s), sem repetição.
 - ATO TÉCNICO CONJUNTO RFB/CGIBS Nº 4, DE 28 DE AGOSTO DE 2026 (publicado em 08/09/2026)
 - ATO TÉCNICO CONJUNTO RFB/SUANA/CGIBS/DIRETORIA-EXECUTIVA Nº 11, DE 10 DE NOVEMBRO DE 2026 (publicado em 12/11/2026)
 - ATO TÉCNICO CONJUNTO RFB/SUANA/CGIBS/DIRETORIA-EXECUTIVA Nº 12, DE 10 DE NOVEMBRO DE 2026 (publicado em 12/11/2026)
+- ATO TÉCNICO CONJUNTO RFB/SUARA/CGIBS/DIRETORIA-EXECUTIVA Nº 17 DE 17 DE DEZEMBRO DE 2026 (publicado em 21/12/2026)
 - ATO TÉCNICO CONJUNTO RFB/CGIBS Nº 2, DE 21 DE AGOSTO DE 2026 (publicado em 24/08/2026)
 - ATO TÉCNICO CONJUNTO RFB/CGIBS Nº 5, DE 22 DE SETEMBRO DE 2026 (publicado em 24/09/2026)
 - ATO TÉCNICO CONJUNTO RFB/CGIBS Nº 9, DE 20 DE OUTUBRO DE 2026 (publicado em 26/10/2026)
@@ -36624,6 +36625,86 @@ LUIZ DIAS DE ALENCAR NETO
 Auditor-Fiscal de Tributos Estaduais do Amazonas
 Diretor de Informações Econômico-Fiscais do
 CGIBS
+
+---
+
+## ATO TÉCNICO CONJUNTO RFB/SUARA/CGIBS/DIRETORIA-EXECUTIVA Nº 17 DE 17 DE DEZEMBRO DE 2026
+
+- **Seção:** Atos Técnicos Conjuntos
+- **Ementa:** Dispõe sobre a aprovação, pela Secretaria Especial da Receita Federal do Brasil – RFB e pelo Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS, da documentação técnica que especifica, referente a procedimentos e padrões operacionais aplicáveis à Plataforma Pública do Split Payment.
+- **Publicado no site em:** 21/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/21073949-ato-tecnico-conjunto-atc-17-assinado-assinado-assinado-assinado.pdf
+
+### Texto integral
+
+1 de 2
+ATO TÉCNICO CONJUNTO RFB/SUARA/CGIBS/DIRETORIA-EXECUTIVA Nº 17 DE 17 DE DEZEMBRO DE 2026
+Dispõe sobre a aprovação, pela Secretaria Especial da
+Receita Federal do Brasil – RFB e pelo Comitê Gestor
+do Imposto sobre Bens e Serviços – CGIBS, da
+documentação técnica que especifica, referente a
+procedimentos e padrões operacionais aplicáveis à
+Plataforma Pública do Split Payment.
+O SUBSECRETÁRIO DE ARRECADAÇÃO, CADASTROS E ATENDIMENTO DA RECEITA
+FEDERAL DO BRASIL, o COORDENADOR-GERAL DE ARRECADAÇÃO E DIREITO CREDITÓRIO DA RECEITA
+FEDERAL DO BRASIL, o DIRETOR-EXECUTIVO DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS
+e o DIRETOR DE ARRECADAÇÃO E COBRANÇA DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E
+SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, os arts. 357, caput, inciso III, e
+358, caput, inciso II, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado
+pela Portaria ME nº 284, de 27 de julho de 2020, e a Resolução CGIBS nº 17, de 30 de julho de 2026, com
+fundamento no disposto nos arts. 33, § 3º, do Decreto nº 12.955, de 29 de abril de 2026 e da Resolução
+CGIBS nº 6, de 30 de abril de 2026,
+
+RESOLVEM:
+Art. 1º  Fica aprovada a documentação técnica a seguir indicada, cujas especificações se
+aplicam à Contribuição Social sobre Bens e Serviços – CBS e ao Imposto sobre Bens e Serviços – IBS,
+referente a procedimentos e padrões operacionais aplicáveis à Plataforma Pública do Split Payment:
+I - Guia Introdutório – versão 1.0.0;
+II - Manual de Integração – versão 1.2.0;
+III - Documento OpenAPI – versão 1.2.0;
+IV - Manual de Operações – versão 1.1.0;
+V - Manual de Segurança – versão 1.1.0; e
+VI - Manual de Tempos – versão 1.1.0.
+Parágrafo único. A documentação técnica a que se refere o caput será disponibilizada nos
+sítios eletrônicos https://consumo.tributos.gov.br e https://www.cgibs.gov.br.
+Art. 2º Fica autorizada a publicação de versões sequenciais para atualização da
+documentação técnica de que trata este Ato Técnico Conjunto, exclusivamente para:
+I - correção de erros materiais; e
+II - ajustes de natureza redacional ou de formatação.
+
+2 de 2
+§ 1º As atualizações de que trata o caput deste artigo serão identificadas por numeração
+sequencial de versão e serão publicadas nos sítios eletrônicos de que trata o parágrafo único do art. 1º.
+§ 2º A numeração das versões observará a convenção X.Y.Z, segundo a qual a atualização
+do terceiro componente (Z) destinar-se-á exclusivamente às alterações admitidas no caput deste artigo,
+vedada sua utilização para introduzir criação, alteração ou supressão de requisitos, obrigações,
+procedimentos, regras ou funcionalidades.
+Art. 3º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de sua publicação
+no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS.
+
+Assinatura digital
+GUSTAVO ANDRADE MANRIQUE
+Auditor-Fiscal da Receita Federal do Brasil
+Subsecretário de Arrecadação, Cadastros e
+Atendimento da RFB
+
+Assinatura digital
+MIQUEAS LIBÓRIO DE JESUS
+Auditor-Fiscal de Tributos do Município de
+Joinville/SC
+Diretor-Executivo do CGIBS
+
+Assinatura digital
+ERITON LIMA DE OLIVEIRA
+Auditor-Fiscal da Receita Federal do Brasil
+Coordenador-Geral de Arrecadação e Direito
+Creditório da RFB
+
+Assinatura digital
+WELLINGTON ALVES DA SILVA SOBRINHO
+Auditor-Fiscal do Tesouro do Município de
+Marabá/PA
+Diretor de Arrecadação e Cobrança do CGIBS
 
 ---
 
