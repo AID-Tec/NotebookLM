@@ -521,5 +521,59 @@
     "secao": "atos-tecnicos-conjuntos",
     "sha256": "f79a933f601490fc920c9ad5301c71c28e023d57470ba910070bddc0f72b4879",
     "capturado_em": "2026-12-22"
+  },
+  "portarias|https://cgibs.gov.br/upload/arquivos/202612/22091120-portaria-15-2026-cgibs-comissao-de-etica.pdf": {
+    "titulo": "PORTARIA CGIBS Nº 15/2026",
+    "ementa": "Designa os membros da Comissão de Ética do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), convoca a reunião de instalação e trata da implementação da Secretaria Técnica.",
+    "publicada": "22/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/22091120-portaria-15-2026-cgibs-comissao-de-etica.pdf",
+    "secao": "portarias",
+    "sha256": "018496ce2c4b182236139929a0bc6b23d6f11c5dfd2c523bc0b253a80a0efb2a",
+    "capturado_em": "2026-12-22"
+  },
+  "atos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/22064506-ato-conjunto-rfb-cgibs-19-18-12-dou-1.pdf": {
+    "titulo": "ATO CONJUNTO RFB/CGIBS Nº 19, DE 18 DE DEZEMBRO DE 2026",
+    "ementa": "Especifica componentes da base de cálculo da Contribuição Social sobre Bens e Serviços e do Imposto sobre Bens e Serviços incidentes na importação de bens materiais, para fins dos arts. 80, caput, inciso XIII, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.",
+    "publicada": "22/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/22064506-ato-conjunto-rfb-cgibs-19-18-12-dou-1.pdf",
+    "secao": "atos-conjuntos",
+    "sha256": "39818c4b5d3a2c0576e79c3dfa3308b27ea5538d72bf6a63ec57ee28a392fe11",
+    "capturado_em": "2026-12-22"
+  },
+  "atos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-20-18-12-dou-1.pdf": {
+    "titulo": "ATO CONJUNTO RFB/CGIBS Nº 20, DE 18 DE DEZEMBRO DE 2026",
+    "ementa": "Dispõe sobre a alocação de créditos da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS no âmbito da incorporação imobiliária e do parcelamento do solo, bem como sobre a vedação de apropriação de créditos relativos às contrapartidas que integram o redutor de ajuste.",
+    "publicada": "22/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-20-18-12-dou-1.pdf",
+    "secao": "atos-conjuntos",
+    "sha256": "0150501d71a671494e121705f5a695bb5ea5e5b410103306d28d485ad1acd97d",
+    "capturado_em": "2026-12-22"
+  },
+  "atos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-21-18-12-dou-1.pdf": {
+    "titulo": "ATO CONJUNTO RFB/CGIBS Nº 21, DE 18 DE DEZEMBRO DE 2026",
+    "ementa": "Dispõe sobre o procedimento de recálculo da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS incidentes sobre as alienações de unidades imobiliárias resultantes de incorporação imobiliária ou de parcelamento do solo, nas hipóteses em que tenha sido utilizado valor estimado para compor o redutor de ajuste no início das vendas.",
+    "publicada": "22/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-21-18-12-dou-1.pdf",
+    "secao": "atos-conjuntos",
+    "sha256": "86e549db8a06cea2dca29a0ea1b18696aaaafe2f0fa81fb5d58d429a33b3c29b",
+    "capturado_em": "2026-12-22"
+  },
+  "atos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/22064509-ato-conjunto-rfb-cgibs-22-18-12-dou-1.pdf": {
+    "titulo": "ATO CONJUNTO RFB/CGIBS Nº 22, DE 18 DE DEZEMBRO DE 2026",
+    "ementa": "Dispõe sobre o laudo de avaliação para comprovação da deficiência e da condição de pessoa com transtorno do espectro autista e sobre o reconhecimento do direito às reduções a zero das alíquotas da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS na aquisição de automóveis.",
+    "publicada": "22/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/22064509-ato-conjunto-rfb-cgibs-22-18-12-dou-1.pdf",
+    "secao": "atos-conjuntos",
+    "sha256": "5c9672beb85b7d6b2f8fe94f1ac051f2a89370fa9675b2c3bacd046f887761b8",
+    "capturado_em": "2026-12-22"
+  },
+  "atos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/22064510-ato-conjunto-rfb-cgibs-23-18-12-dou-1.pdf": {
+    "titulo": "ATO CONJUNTO RFB/CGIBS Nº 23, DE 18 DE DEZEMBRO DE 2026",
+    "ementa": "Dispõe sobre os critérios para determinação da base de cálculo da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS, nas operações de seguros de ramos elementares e de pessoas sem cobertura por sobrevivência, na hipótese prevista nos arts. 319, § 5º, inciso I, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.",
+    "publicada": "22/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/22064510-ato-conjunto-rfb-cgibs-23-18-12-dou-1.pdf",
+    "secao": "atos-conjuntos",
+    "sha256": "46473bbcac29bb902ee3f5fef70b1d134cf938bf0cffd0ed335b000a03cc544c",
+    "capturado_em": "2026-12-22"
   }
 }

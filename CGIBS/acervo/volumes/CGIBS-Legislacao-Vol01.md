@@ -1,7 +1,7 @@
 # Legislação do CGIBS — Volume 01
 
 Fonte: https://cgibs.gov.br
-Atualizado em 22/12/2026 01:08. Contém 58 documento(s), sem repetição.
+Atualizado em 22/12/2026 17:52. Contém 64 documento(s), sem repetição.
 
 ## Índice
 
@@ -25,6 +25,7 @@ Atualizado em 22/12/2026 01:08. Contém 58 documento(s), sem repetição.
 - PORTARIA Nº 08/2026 (publicado em 17/08/2026)
 - PORTARIA Nº 09/2026 (publicado em 17/08/2026)
 - PORTARIA Nº 01/2026 (publicado em 18/05/2026)
+- PORTARIA CGIBS Nº 15/2026 (publicado em 22/12/2026)
 - Portaria CGIBS nº 13 2026 (publicado em 23/11/2026)
 - PORTARIA Nº 04/2026 (publicado em 28/08/2026)
 - PORTARIA Nº 10/2026 (publicado em 28/08/2026)
@@ -58,6 +59,11 @@ Atualizado em 22/12/2026 01:08. Contém 58 documento(s), sem repetição.
 - ATO CONJUNTO RFB/CGIBS Nº 18, DE 15 DE DEZEMBRO DE 2026 (publicado em 17/12/2026)
 - ATO CONJUNTO RFB/CGIBS Nº 8, DE 13 DE NOVEMBRO DE 2026 (publicado em 18/11/2026)
 - ATO CONJUNTO RFB/CGIBS Nº 3, DE 19 DE JUNHO DE 2026 (publicado em 22/06/2026)
+- ATO CONJUNTO RFB/CGIBS Nº 19, DE 18 DE DEZEMBRO DE 2026 (publicado em 22/12/2026)
+- ATO CONJUNTO RFB/CGIBS Nº 20, DE 18 DE DEZEMBRO DE 2026 (publicado em 22/12/2026)
+- ATO CONJUNTO RFB/CGIBS Nº 21, DE 18 DE DEZEMBRO DE 2026 (publicado em 22/12/2026)
+- ATO CONJUNTO RFB/CGIBS Nº 22, DE 18 DE DEZEMBRO DE 2026 (publicado em 22/12/2026)
+- ATO CONJUNTO RFB/CGIBS Nº 23, DE 18 DE DEZEMBRO DE 2026 (publicado em 22/12/2026)
 - ATO CONJUNTO RFB/CGIBS Nº 1, DE 22 DE DEZEMBRO DE 2025 (publicado em 23/12/2025)
 - ATO CONJUNTO RFB/CGIBS Nº 6, DE 28 DE AGOSTO DE 2026 (publicado em 28/08/2026)
 - ATO CONJUNTO RFB/CGIBS Nº 4, DE 30 DE JULHO DE 2026 (publicado em 31/07/2026)
@@ -19396,6 +19402,179 @@ Presidente do Comitê Gestor do IBS
 
 ---
 
+## PORTARIA CGIBS Nº 15/2026
+
+- **Seção:** Portarias
+- **Ementa:** Designa os membros da Comissão de Ética do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), convoca a reunião de instalação e trata da implementação da Secretaria Técnica.
+- **Publicado no site em:** 22/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/22091120-portaria-15-2026-cgibs-comissao-de-etica.pdf
+
+### Texto integral
+
+1
+
+PORTARIA CGIBS Nº 15/2026, DE 22 DE DEZEMBRO DE 2026
+Designa os membros da Comissão de ÉƟca
+do Comitê Gestor do Imposto sobre Bens e
+Serviços (CGIBS), convoca a reunião de
+instalação e trata da implementação da
+Secretaria Técnica.
+O PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso
+das atribuições que lhe confere a Lei Complementar nº 227, de 13 de janeiro de 2026, e
+tendo em vista o disposto nos §§ 1º e 4º do art. 4º da Resolução CGIBS nº 20, de 17 de
+novembro de 2026, e na Resolução CGIBS nº 21, de 30 de novembro de 2026,
+CONSIDERANDO a insƟtuição da Comissão de ÉƟca do CGIBS pela Resolução CGIBS
+nº 21, de 30 de novembro de 2026, disponibilizada no síƟo eletrônico do CGIBS na mesma
+data;
+CONSIDERANDO as indicações encaminhadas pelas representações dos Estados e
+do Distrito Federal e dos Municípios e do Distrito Federal, nos termos do art. 5º da
+Resolução CGIBS nº 21, de 30 de novembro de 2026;
+CONSIDERANDO os requisitos e as declarações previstos no art. 6º, § 1º, da
+Resolução CGIBS nº 21, de 30 de novembro de 2026; e
+CONSIDERANDO a aprovação das indicações pelo Conselho Superior do CGIBS na
+24ª Reunião Extraordinária, realizada em 18 de dezembro de 2026,
+
+RESOLVE:
+Art. 1º Ficam designados, para compor a Comissão de ÉƟca do Comitê Gestor do
+Imposto sobre Bens e Serviços (CGIBS), os membros Ɵtulares e suplentes relacionados no
+Anexo Único desta Portaria, com mandato até 31 de março de 2027, nos termos do art. 7º,
+§ 1º, da Resolução CGIBS nº 21, de 30 de novembro de 2026.
+Art. 2º Os suplentes subsƟtuirão os respecƟvos Ɵtulares em suas ausências,
+afastamentos, impedimentos e suspeições e os sucederão, em caso de vacância, pelo
+restante do mandato, nos termos do art. 5º, § 3º, da Resolução CGIBS nº 21, de 30 de
+novembro de 2026.
+
+2
+Art. 3º A designação dos membros suplentes da Comissão de ÉƟca cujas vagas ainda
+não tenham sido preenchidas será formalizada por ato próprio da Presidência do CGIBS,
+observados os requisitos e procedimentos previstos no art. 6º da Resolução CGIBS nº 21,
+de 30 de novembro de 2026, com mandato até 31 de março de 2027.
+Art. 4º A organização administraƟva da Secretaria Técnica da Comissão de ÉƟca,
+insƟtuída pelo art. 13 da Resolução CGIBS nº 21, de 30 de novembro de 2026, será
+formalizada mediante Portaria própria do Corregedor-Geral, nos termos do art. 4º, § 4º, da
+Resolução CGIBS nº 20, de 17 de novembro de 2026, consideradas as necessidades de
+apoio técnico-administraƟvo e as diretrizes funcionais deﬁnidas pela Comissão de ÉƟca,
+ouvido tecnicamente o Corregedor-Geral.
+Parágrafo único. Até a conclusão da organização da Secretaria Técnica, o apoio
+necessário ao exercício das competências da Comissão de ÉƟca será assegurado pela
+Corregedoria, observadas as disposições dos arts. 13 e 14 da Resolução CGIBS nº 21, de 30
+de novembro de 2026.
+Art. 5º Fica convocada a reunião de instalação da Comissão de ÉƟca, a realizar-se
+em 22 de dezembro de 2026, das 15h30 às 17h30, por videoconferência, com link a ser
+encaminhado pela Secretaria-Geral do CGIBS.
+§ 1º A reunião será aberta e presidida pelo membro de maior idade até a eleição do
+Presidente da Comissão, observados os procedimentos previstos no art. 8º da Resolução
+CGIBS nº 21, de 30 de novembro de 2026.
+§ 2º O Ɵtular impossibilitado de comparecer deverá comunicar o fato, com
+antecedência, à Corregedoria e ao respecƟvo suplente, para ﬁns de subsƟtuição.
+§ 3º O Corregedor-Geral parƟcipará da reunião de instalação na condição de
+colaborador técnico, com direito a voz e sem direito a voto, nos termos do art. 14 da
+Resolução CGIBS nº 21, de 30 de novembro de 2026.
+Art. 6º Esta Portaria entra em vigor na data de sua disponibilização no síƟo
+eletrônico do CGIBS.
+Brasília, 22 de dezembro de 2026.
+
+FLÁVIO CÉSAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do IBS
+FLAVIO CESAR
+MENDES DE
+OLIVEIRA:39055043
+168
+Assinado de forma digital
+por FLAVIO CESAR MENDES
+DE OLIVEIRA:39055043168
+Dados: 2026.12.22 07:51:52
+-04'00'
+
+3
+ANEXO ÚNICO
+MEMBROS DA COMISSÃO DE ÉTICA DO CGIBS
+ (mandato até 31 de março de 2027)
+I – Conselheiros
+Condição
+Titular
+Suplente
+Conselheiro (a)
+art. 5º, I
+Anderson Borges Roepke
+(DF)
+Jeová Francisco dos Santos
+(SE)
+Conselheiro (a)
+art. 5º, III
+Carlos Frederico Pinto e NeƩo
+(Contagem/MG)
+A designar (art. 3º)
+Conselheiro (a)
+art. 5º, III
+Eduardo Filice Chayb
+(Uberlândia/MG)
+A designar (art. 3º)
+Conselheiro (a)
+art. 5º, II
+Fabiana Raquel Oliveira Keller
+(Venâncio Aires/RS)
+Ingrid Soraya de Oliveira Sá
+(Sobral/CE)
+Conselheiro (a)
+art. 5º, I
+Fabio Rocha Verbicário
+(RJ)
+Ramon Santos de Medeiros
+(SC)
+Conselheiro (a)
+art. 5º, II
+Marcio Henrique Liberali
+(Itaquiraí/MS)
+Adinalva Maria da Silva Prates
+(Vila Velha/ES)
+Conselheiro (a)
+art. 5º, I
+Marcone SanƟago Nabor de
+Arruda
+(AP)
+Rodrigo Otávio da Cunha
+(RN)
+Conselheiro (a)
+art. 5º, I
+Miguel Abrão Dib Neto
+(RO)
+Clóvis Monteiro Gomes
+(AC)
+
+II – Servidores
+Condição
+Titular
+Suplente
+Servidor (a)
+art. 5º, VI
+Bianca CrisƟna Duarte e Silva
+(Uberlândia/MG)
+Wilson José das Chagas Sena
+Leite
+(Rio Branco/AC)
+Servidor (a)
+art. 5º, IV
+Bruno Carvalho de Paula
+(PI)
+Luiz Carlos Lessa
+(ES)
+Servidor (a)
+art. 5º, V
+Enio José Vichroski
+(Campo Erê/SC)
+Vanderlei Leal de Souza
+(Santo Afonso/MT)
+Servidor (a)
+art. 5º, IV
+Simone Cruz Nobre
+(PA)
+Tarsila Camargo Nardelli do
+Valle
+(PR)
+
+---
+
 ## Portaria CGIBS nº 13 2026
 
 - **Seção:** Portarias
@@ -26208,6 +26387,622 @@ MENDES DE
 OLIVEIRA:39055043168
 Dados: 2026.06.18
 11:16:49 -04'00'
+
+---
+
+## ATO CONJUNTO RFB/CGIBS Nº 19, DE 18 DE DEZEMBRO DE 2026
+
+- **Seção:** Atos Conjuntos
+- **Ementa:** Especifica componentes da base de cálculo da Contribuição Social sobre Bens e Serviços e do Imposto sobre Bens e Serviços incidentes na importação de bens materiais, para fins dos arts. 80, caput, inciso XIII, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+- **Publicado no site em:** 22/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/22064506-ato-conjunto-rfb-cgibs-19-18-12-dou-1.pdf
+
+### Texto integral
+
+1 de 2
+ATO CONJUNTO RFB/CGIBS Nº 19, DE 18 DE DEZEMBRO DE 2026
+Especifica componentes da base de cálculo da
+Contribuição Social sobre Bens e Serviços e do
+Imposto sobre Bens e Serviços incidentes na
+importação de bens materiais, para fins dos arts. 80,
+caput, inciso XIII, do Decreto nº 12.955, de 29 de abril
+de 2026, e da Resolução CGIBS nº 6, de 30 de abril de
+2026.
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ
+GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem,
+respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita
+Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento
+Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução
+CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto no art. 69, caput, inciso IX, da Lei
+Complementar nº 214, de 16 de janeiro de 2025, e nos arts. 80, caput, inciso XIII, e § 4º, do Decreto nº
+12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a
+aprovação deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços
+em sua 23ª Reunião Extraordinária, realizada em 15 de dezembro de 2026, nos termos do inciso V do art.
+11 da Lei Complementar nº 227, de 13 de janeiro de 2026,
+RESOLVEM:
+Art. 1º Este Ato Conjunto especifica os impostos, as taxas, as contribuições e os direitos
+incidentes sobre os bens materiais importados até a sua liberação que integram a base de cálculo da
+Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS, de que tratam
+os arts. 80, caput, inciso XIII, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de
+30 de abril de 2026.
+Art. 2º Para fins do disposto nos arts. 80, caput, inciso XIII, do Decreto nº 12.955, de 2026,
+e da Resolução CGIBS nº 6, de 2026, também integram a base de cálculo da CBS e do IBS na importação
+de bens materiais, quando incidentes até a sua liberação:
+I - a Taxa de Avaliação da Conformidade e a Taxa de Serviços Metrológicos, instituídas pelos
+arts. 3º-A e 11 da Lei nº 9.933, de 20 de dezembro de 1999;
+II - a Taxa de Fiscalização dos Produtos Controlados pelo Exército – TFPC, de que trata a Lei
+nº 10.834, de 29 de dezembro de 2003;
+III - a Taxa de Controle de Incentivos Fiscais – TCIF e a Taxa de Serviços – TS, instituídas pela
+Lei nº 13.451, de 16 de junho de 2017; e
+
+2 de 2
+IV - as taxas de fiscalização, classificação e inspeção de produtos vegetais e de outros
+produtos de interesse agropecuário, instituídas pelo art. 1º do Decreto-Lei nº 1.899, de 21 de dezembro
+de 1981.
+Parágrafo único.  Na impossibilidade de individualização, por item da declaração de
+importação, do valor dos componentes acrescidos à base de cálculo previstos nos incisos do caput, o
+referido valor será calculado na forma disciplinada nos arts. 80, § 3º, do Decreto nº 12.955, de 29 de abril
+de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+Art. 3º O valor dos componentes de que trata o art. 2º será informado na Declaração Única
+de Importação – DUIMP ou na Declaração de Importação de Remessa – DIR, em campo próprio destinado
+à indicação dos outros componentes da base de cálculo, até que seu reconhecimento e rateio sejam
+realizados automaticamente pelo sistema responsável pelo processamento da respectiva declaração.
+Parágrafo único.  Na hipótese de licença ou autorização que ampare mais de uma
+declaração de importação, o valor dos componentes de que trata o art. 2º será integralmente apropriado
+como componente da base de cálculo da primeira operação de importação por ela abrangida.
+Art. 4º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da
+União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços.
+
+Assinatura digital
+ROBINSON SAKIYAMA BARREIRINHAS
+Secretário Especial da Receita Federal do Brasil
+
+Assinatura digital
+FLAVIO CESAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do Imposto sobre
+Bens e Serviços
+
+FLAVIO CESAR
+MENDES DE
+OLIVEIRA:39055
+043168
+Assinado de forma
+digital por FLAVIO
+CESAR MENDES DE
+OLIVEIRA:39055043168
+Dados: 2026.12.18
+15:51:29 -04'00'
+
+---
+
+## ATO CONJUNTO RFB/CGIBS Nº 20, DE 18 DE DEZEMBRO DE 2026
+
+- **Seção:** Atos Conjuntos
+- **Ementa:** Dispõe sobre a alocação de créditos da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS no âmbito da incorporação imobiliária e do parcelamento do solo, bem como sobre a vedação de apropriação de créditos relativos às contrapartidas que integram o redutor de ajuste.
+- **Publicado no site em:** 22/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-20-18-12-dou-1.pdf
+
+### Texto integral
+
+1 de 3
+ATO CONJUNTO RFB/CGIBS Nº 20, DE 18 DE DEZEMBRO DE 2026
+Dispõe sobre a alocação de créditos da Contribuição
+Social sobre Bens e Serviços – CBS e do Imposto sobre
+Bens e Serviços – IBS no âmbito da incorporação
+imobiliária e do parcelamento do solo, bem como
+sobre a vedação de apropriação de créditos relativos
+às contrapartidas que integram o redutor de ajuste.
+
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ
+GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem,
+respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita
+Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento
+Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução
+CGIBS nº 4, de 8 de abril de 2026, tendo em vista o disposto nos arts. 365, § 1º, 375, 380, §§ 4º a 6º, 389
+e 390 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e
+considerando a aprovação deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre
+Bens e Serviços em sua 24ª Reunião Extraordinária, realizada em 18 de dezembro de 2026, nos termos do
+art. 11, caput, inciso V, da Lei Complementar nº 227, de 13 de janeiro de 2026,
+
+RESOLVEM:
+
+CAPÍTULO I
+DISPOSIÇÕES PRELIMINARES
+Art. 1º Este Ato Conjunto disciplina, no âmbito da incorporação imobiliária e do
+parcelamento do solo, o procedimento de alocação de créditos da Contribuição Social sobre Bens e
+Serviços – CBS e do Imposto sobre Bens e Serviços – IBS e a vedação de apropriação de créditos relativos
+às contrapartidas que integram o redutor de ajuste.
+Parágrafo único. Até que seja editado ato específico sobre a alocação de créditos em
+empreendimentos de construção civil, aplicam-se a esses empreendimentos as diretrizes estabelecidas
+neste Ato Conjunto, considerada cada obra de construção civil um centro de custo distinto.
+Art. 2º Para fins deste Ato Conjunto, considera-se empreendimento imobiliário a
+incorporação imobiliária ou o parcelamento do solo, individualmente considerado para fins de apuração
+da CBS e do IBS, independentemente de sua finalidade ou destinação.
+Art. 3º Cada empreendimento imobiliário deverá receber identificação cadastral específica
+no Cadastro Imobiliário Brasileiro – CIB, integrante do Sistema Nacional de Gestão de Informações
+
+2 de 3
+Territoriais – Sinter, denominada CIB-Obra, observado o disposto no § 2º, nos termos dos arts. 389 do
+Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+§ 1º A obrigatoriedade de vinculação ao CIB-Obra aplica-se às incorporadoras imobiliárias
+e às loteadoras, para fins de alocação de créditos vinculados ao centro de custo e de identificação de
+contrapartidas que integrem o redutor de ajuste, nos termos dos arts. 375 e 380, §§ 4º a 6º, do Decreto
+nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+§ 2º Até a entrada em efetiva operação do CIB-Obra, o Cadastro Nacional de Obras – CNO
+será utilizado para fins de identificação dos empreendimentos imobiliários no âmbito da incorporação
+imobiliária e do parcelamento do solo.
+
+CAPÍTULO II
+DA ALOCAÇÃO DOS CRÉDITOS EM CENTROS DE CUSTO
+Art. 4º Relativamente aos bens e serviços aplicados de forma direta ou indireta em
+empreendimentos imobiliários, as incorporadoras e as loteadoras deverão emitir a Nota Fiscal Eletrônica
+de Alienação de Bens Imóveis – NF-e ABI, modelo 77, do tipo Alocação de Créditos, nos termos do Ato
+Conjunto RFB/CGIBS nº 12, de 9 de dezembro de 2026.
+§ 1º Para cada centro de custo, deverá ser indicado o respectivo CIB-Obra,
+independentemente do número do cadastro da obra apontado no documento fiscal de aquisição de bens
+ou serviços.
+§ 2º Os créditos decorrentes das aquisições de bens e serviços não abrangidas pelo disposto
+no caput deste artigo deverão ser alocados em centro de custo único, distinto daqueles vinculados a cada
+empreendimento imobiliário, vedada, nesta hipótese, a indicação do CIB-Obra, aplicando-se as regras
+gerais de apuração e apropriação de créditos.
+§ 3º A distribuição, em cada mês, dos custos e das despesas indiretos, por meio do
+documento fiscal de alocação de créditos a que se refere o caput deste artigo, deverá ocorrer na mesma
+proporção representada pelos custos diretos próprios do empreendimento imobiliário, em relação ao
+custo direto total da incorporadora ou loteadora, assim entendido como a soma de todos os custos diretos
+de todas as atividades exercidas pelo contribuinte.
+§ 4º A soma dos créditos alocados aos centros de custo não poderá exceder o valor total
+dos créditos decorrentes das respectivas aquisições de bens e serviços.
+
+CAPÍTULO III
+DA VEDAÇÃO DE CRÉDITOS RELATIVOS ÀS CONTRAPARTIDAS DO REDUTOR DE AJUSTE
+Art. 5º Em cumprimento ao disposto nos arts. 375, § 8º, do Decreto nº 12.955, de 29 de
+abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, é vedada a apropriação de créditos de
+CBS e de IBS sobre os bens e serviços adquiridos pelo contribuinte para a realização das contrapartidas
+que integrem o redutor de ajuste da base de cálculo das operações de alienação de bem imóvel.
+§ 1º Os créditos decorrentes da aquisição de bens ou de serviços destinados às
+contrapartidas que integrem o redutor de ajuste deverão ser alocados em um centro de custo, com
+indicação do CIB-Obra, mediante emissão do documento fiscal de alocação de créditos a que se refere o
+caput do art. 4º.
+§ 2º Os créditos alocados na forma do § 1º não poderão ser utilizados para compensar
+débitos e, caso tenham sido utilizados, deverão ser estornados.
+
+3 de 3
+
+CAPÍTULO IV
+DISPOSIÇÕES FINAIS
+Art. 6º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da
+União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços.
+
+Assinatura digital
+ROBINSON SAKIYAMA BARREIRINHAS
+Secretário Especial da Receita Federal do Brasil
+
+Assinatura digital
+FLAVIO CESAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do Imposto sobre
+Bens e Serviços
+
+FLAVIO CESAR
+MENDES DE
+OLIVEIRA:3905
+5043168
+Assinado de forma
+digital por FLAVIO
+CESAR MENDES DE
+OLIVEIRA:39055043168
+Dados: 2026.12.18
+15:52:05 -04'00'
+
+---
+
+## ATO CONJUNTO RFB/CGIBS Nº 21, DE 18 DE DEZEMBRO DE 2026
+
+- **Seção:** Atos Conjuntos
+- **Ementa:** Dispõe sobre o procedimento de recálculo da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS incidentes sobre as alienações de unidades imobiliárias resultantes de incorporação imobiliária ou de parcelamento do solo, nas hipóteses em que tenha sido utilizado valor estimado para compor o redutor de ajuste no início das vendas.
+- **Publicado no site em:** 22/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-21-18-12-dou-1.pdf
+
+### Texto integral
+
+1 de 5
+
+ATO CONJUNTO RFB/CGIBS Nº 21, DE 18 DE DEZEMBRO DE 2026
+Dispõe sobre o procedimento de recálculo da
+Contribuição Social sobre Bens e Serviços – CBS e do
+Imposto sobre Bens e Serviços – IBS incidentes sobre
+as alienações de unidades imobiliárias resultantes de
+incorporação imobiliária ou de parcelamento do
+solo, nas hipóteses em que tenha sido utilizado valor
+estimado para compor o redutor de ajuste no início
+das vendas.
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ
+GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem,
+respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita
+Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento
+Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução
+CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto nos arts. 375 e 375-A do Decreto nº 12.955,
+de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a aprovação
+deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços em sua
+24ª Reunião Extraordinária, realizada em 18 de dezembro de 2026, nos termos do art. 11, caput, inciso V,
+da Lei Complementar nº 227, de 13 de janeiro de 2026,
+RESOLVEM:
+CAPÍTULO I
+DAS DISPOSIÇÕES PRELIMINARES
+Art. 1º Este Ato Conjunto disciplina o procedimento para o recálculo da Contribuição Social
+sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS incidentes sobre as alienações de
+unidades imobiliárias resultantes de incorporação imobiliária ou de parcelamento do solo, nas hipóteses
+em que tenha sido utilizado valor estimado para compor o redutor de ajuste no início das vendas,
+relativamente:
+I - às contrapartidas de ordem urbanística e ambiental:
+a) com previsão de entrega em data futura; ou
+b) cujo pagamento ainda não tiver ocorrido; e
+II - ao valor de aquisição do imóvel sobre o qual está sendo realizado o empreendimento
+imobiliário, quando correspondente a percentual do valor de venda das unidades imobiliárias resultantes
+do processo de incorporação imobiliária ou de parcelamento do solo.
+
+2 de 5
+Parágrafo único. O recálculo relativo à estimativa prevista no inciso II do caput deste artigo
+aplica-se às aquisições de imóveis realizadas por contribuinte sujeito ao regime regular da CBS e do IBS:
+I - até 31 de dezembro de 2026, independentemente de o alienante estar sujeito a esse
+regime, quando o valor de aquisição utilizado para compor o redutor de ajuste ainda não estiver
+definitivamente determinado nessa data por depender das vendas ou dos recebimentos futuros relativos
+às unidades imobiliárias resultantes do empreendimento; e
+II - a partir de 1º de janeiro de 2027, de alienante que não seja contribuinte sujeito a esse
+regime.
+Art. 2º O recálculo da CBS e do IBS de que trata este Ato Conjunto será realizado pelo
+contribuinte nas seguintes ocasiões:
+I - até o último dia útil do mês seguinte ao da conclusão da obra, caracterizada pela emissão
+do “habite-se”, do termo de verificação de obra ou de documento equivalente, com relação às estimativas
+previstas no art. 1º, caput, incisos I e II; e
+II - anualmente, até o último dia útil do mês de dezembro de cada exercício, a partir do ano
+seguinte ao do recálculo previsto no inciso I do caput deste artigo, com relação à estimativa prevista no
+art. 1º, caput, inciso II.
+Parágrafo único.  Nas hipóteses dos incisos I e II do caput deste artigo, o valor estimado do
+imóvel sobre o qual está sendo realizado o empreendimento imobiliário será proporcionalizado ao valor
+das parcelas recebidas até as respectivas datas.
+Art. 3º O recálculo da CBS e do IBS de que trata o art. 2º não altera o valor do redutor de
+ajuste já atribuído às unidades imobiliárias resultantes do empreendimento.
+Parágrafo único. As diferenças de CBS e de IBS apuradas no recálculo serão objeto de
+recolhimento complementar, de apropriação como crédito ou de restituição, conforme o caso, na forma
+dos arts. 4º e 6º.
+CAPÍTULO II
+DO RECÁLCULO NA CONCLUSÃO DA OBRA
+Art. 4º No recálculo relativo à conclusão da obra previsto no art. 2º, caput, inciso I:
+I - a diferença de tributo deverá ser recolhida até o último dia útil do mês seguinte ao do
+recálculo:
+a) caso os valores estimados sejam superiores aos efetivamente incorridos, com relação às
+contrapartidas de ordem urbanística e ambiental; ou
+b) caso o valor estimado do imóvel sobre o qual está sendo realizado o empreendimento
+imobiliário, aproveitado no redutor de ajuste das parcelas pagas até a conclusão da obra, seja superior ao
+decorrente da aplicação do percentual de que trata o art. 1º, caput, inciso II, sobre essas parcelas; e
+II - os valores recolhidos a maior poderão ser apropriados como crédito de CBS e de IBS ou
+restituídos:
+a) caso o valor estimado seja inferior ao efetivamente incorrido, com relação às
+contrapartidas de ordem urbanística e ambiental; ou
+
+3 de 5
+b) caso o valor estimado do imóvel sobre o qual está sendo realizado o empreendimento
+imobiliário, aproveitado no redutor de ajuste das parcelas pagas até a conclusão da obra, seja inferior ao
+decorrente da aplicação do percentual de que trata o art. 1º, caput, inciso II, sobre essas parcelas.
+§ 1º Para fins do recálculo das contrapartidas de que trata o art. 1º, caput, inciso I,
+consideram-se valores efetivamente incorridos com contrapartidas aqueles que tenham sido pagos ou
+cuja obrigação de pagamento tenha sido assumida perante os fornecedores até a data de expedição dos
+documentos previstos no art. 2º, caput, inciso I, observado o § 2º.
+§ 2º Caso a contrapartida tenha sido substituída ou convertida em outra obrigação
+urbanística ou ambiental, devidamente formalizada perante o órgão público competente, os valores
+efetivamente incorridos com a execução da obrigação substituta até a conclusão da obra serão
+considerados no recálculo.
+Art. 5º O recálculo relativo à conclusão da obra será realizado somente por ocasião da
+entrega final do empreendimento de incorporação ou parcelamento do solo, não se aplicando à hipótese
+de emissão de “habite-se”, de termo de verificação de obra ou de documento equivalente relativos à
+entrega parcial.
+CAPÍTULO III
+DO RECÁLCULO ANUAL
+Art. 6º O recálculo previsto no art. 2º, caput, inciso II, aplica-se à CBS e ao IBS incidentes
+sobre as parcelas da alienação das unidades imobiliárias pagas após a data de conclusão da obra, até a
+apuração do valor efetivamente incorrido na aquisição do imóvel de que trata o art. 1º, caput, inciso II,
+observando-se o seguinte:
+I - caso o valor estimado do imóvel sobre o qual está sendo realizado o empreendimento
+imobiliário, aproveitado no redutor de ajuste das parcelas pagas no ano, seja superior ao decorrente da
+aplicação do percentual de que trata o art. 1º, caput, inciso II, sobre essas parcelas, a diferença de tributo
+deverá ser recolhida até o último dia útil de janeiro do ano seguinte ao do recálculo anual; ou
+II - caso o valor estimado do imóvel sobre o qual está sendo realizado o empreendimento
+imobiliário, aproveitado no redutor de ajuste das parcelas pagas no ano, seja inferior ao decorrente da
+aplicação do percentual de que trata o art. 1º, caput, inciso II, sobre essas parcelas, o valor recolhido a
+maior poderá ser apropriado como crédito de CBS e de IBS ou restituído.
+CAPÍTULO IV
+DA ATUALIZAÇÃO E DOS ACRÉSCIMOS MORATÓRIOS
+Art. 7º Para fins do disposto nos arts. 4º e 6º, deverão ser atualizados pelo Índice Nacional
+de Preços ao Consumidor Amplo – IPCA até o mês anterior ao do recálculo:
+I - os valores das estimativas previstas no art. 1º, caput, incisos I e II, a partir do mês
+seguinte ao da formação do redutor de ajuste do qual fazem parte;
+II - os gastos com bens e serviços incorridos na execução das contrapartidas, a partir do
+mês subsequente ao da realização do gasto; e
+
+4 de 5
+III - os valores decorrentes da aplicação dos percentuais do valor de venda das unidades
+imobiliárias, a partir do mês subsequente ao da alienação de cada unidade.
+Art. 8º O pagamento das diferenças de tributo previstas no art. 4º, caput, inciso I, e no art.
+6º, caput, inciso I, após a data do vencimento, será efetuado com os acréscimos de que tratam os arts.
+27, § 2º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+CAPÍTULO V
+DA OPERACIONALIZAÇÃO E COMPROVAÇÃO DOS AJUSTES
+Art. 9º Para fins do disposto nos arts. 4º e 6º, observados os prazos previstos no art. 2º, o
+contribuinte deverá emitir os documentos fiscais nos termos do art. 195 do Ato Conjunto RFB/CGIBS nº
+12, de 9 de dezembro de 2026.
+Parágrafo único. Os documentos fiscais de que trata o caput deste artigo produzirão efeitos
+na apuração da CBS e do IBS do empreendimento.
+Art. 10. Os gastos incorridos com bens e serviços adquiridos para a realização das
+contrapartidas urbanísticas e ambientais e para a quitação da aquisição do terreno deverão ser objeto de
+segregação contábil e fiscal específica vinculada ao empreendimento.
+Art. 11.  O contribuinte deverá conservar, até que ocorra a prescrição dos débitos ou dos
+créditos decorrentes da apuração a que se refiram:
+I - a memória de cálculo das contrapartidas estimadas e dos respectivos valores reais;
+II - a escrituração contábil;
+III - a documentação comprobatória dos gastos com bens e serviços adquiridos para a
+execução das contrapartidas;
+IV - a documentação relativa à exigência das contrapartidas urbanísticas e ambientais
+estimadas, expedida por órgão ou entidade pública que as exigiu para a execução do empreendimento
+imobiliário;
+V - a documentação relativa à aquisição do imóvel sobre o qual está sendo realizado o
+empreendimento imobiliário pago por percentual do valor de venda das unidades imobiliárias resultantes
+do processo de incorporação ou parcelamento do solo; e
+VI - outra documentação idônea correspondente.
+CAPÍTULO VI
+DAS DISPOSIÇÕES GERAIS E FINAIS
+Art. 12.  A produção de efeitos do disposto no art. 4º, caput, inciso II, e no art. 6º, caput,
+inciso II, fica condicionada ao cumprimento do requisito estabelecido nos arts. 38, caput, inciso II, do
+Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, cuja
+verificação pelas administrações tributárias poderá ocorrer em momento posterior.
+Art. 13.  É vedada a apropriação de créditos de CBS e de IBS sobre os bens e serviços
+adquiridos para a realização das contrapartidas de que trata o art. 1º, caput, inciso I, que tenham sido
+incluídas no valor inicial do redutor de ajuste.
+
+5 de 5
+Parágrafo único. O disposto no caput não se aplica aos gastos incorridos com bens e
+serviços adquiridos para a realização das contrapartidas após o recálculo de que trata o art. 2º, caput,
+inciso I, com relação aos quais ficam asseguradas a apropriação e a utilização dos créditos
+correspondentes de CBS e de IBS, nos termos dos arts. 375-A, § 6º, do Decreto nº 12.955, de 29 de abril
+de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+Art. 14.  Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da
+União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços.
+
+Assinatura digital
+ROBINSON SAKIYAMA BARREIRINHAS
+Secretário Especial da Receita Federal do Brasil
+
+Assinatura digital
+FLAVIO CESAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do Imposto sobre
+Bens e Serviços
+
+FLAVIO CESAR
+MENDES DE
+OLIVEIRA:39055
+043168
+Assinado de forma
+digital por FLAVIO
+CESAR MENDES DE
+OLIVEIRA:39055043168
+Dados: 2026.12.18
+15:52:46 -04'00'
+
+---
+
+## ATO CONJUNTO RFB/CGIBS Nº 22, DE 18 DE DEZEMBRO DE 2026
+
+- **Seção:** Atos Conjuntos
+- **Ementa:** Dispõe sobre o laudo de avaliação para comprovação da deficiência e da condição de pessoa com transtorno do espectro autista e sobre o reconhecimento do direito às reduções a zero das alíquotas da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS na aquisição de automóveis.
+- **Publicado no site em:** 22/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/22064509-ato-conjunto-rfb-cgibs-22-18-12-dou-1.pdf
+
+### Texto integral
+
+1 de 3
+ATO CONJUNTO RFB/CGIBS Nº 22, DE 18 DE DEZEMBRO DE 2026
+Dispõe sobre o laudo de avaliação para comprovação
+da deficiência e da condição de pessoa com
+transtorno
+do
+espectro
+autista
+e
+sobre
+o
+reconhecimento do direito às reduções a zero das
+alíquotas da Contribuição Social sobre Bens e
+Serviços – CBS e do Imposto sobre Bens e Serviços –
+IBS na aquisição de automóveis.
+
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ
+GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem,
+respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita
+Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento
+Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução
+CGIBS nº 4, de 8 de abril de 2026, tendo em vista o disposto nos arts. 151, § 1º, e 153 da Lei Complementar
+nº 214, de 16 de janeiro de 2025, nos arts. 227, § 1º, e 229 do Decreto nº 12.955, de 29 de abril de 2026,
+e nos arts. 227, § 1º, e 229 da Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a aprovação
+deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços em sua
+24ª Reunião Extraordinária, realizada em 18 de dezembro de 2026, nos termos do art. 11, caput, inciso V,
+da Lei Complementar nº 227, de 13 de janeiro de 2026,
+
+RESOLVEM:
+
+Art. 1º Este Ato Conjunto disciplina:
+I - o modelo e os requisitos do laudo de avaliação para comprovação da deficiência e da
+condição de pessoa com transtorno do espectro autista, de que tratam os arts. 227, § 1º, do Decreto nº
+12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026; e
+II - os procedimentos para requerimento e reconhecimento do direito às reduções de
+alíquotas da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS na
+aquisição de automóveis de passageiros, de que tratam os arts. 229 do Decreto nº 12.955, de 29 de abril
+de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+Art. 2º A comprovação da deficiência física, visual, auditiva ou mental, ou da condição de
+pessoa com transtorno do espectro autista, será realizada mediante apresentação de laudo de avaliação
+emitido conforme os modelos disponibilizados no sítio eletrônico do Comitê Gestor do Imposto sobre Bens
+e Serviços — CGIBS e da Secretaria Especial da Receita Federal do Brasil — RFB.
+§ 1º O laudo de avaliação de que trata o caput deverá ser emitido:
+
+2 de 3
+I - por fornecedor de serviço público de saúde;
+II - por fornecedor de serviço privado de saúde, contratado ou conveniado, que integre o
+Sistema Único de Saúde – SUS; ou
+III - pelo Departamento de Trânsito – Detran ou por suas clínicas credenciadas.
+§ 2º Os modelos de laudo de avaliação de que trata o caput contemplarão,
+obrigatoriamente, campos para o preenchimento das seguintes informações:
+I - nome completo e número de inscrição no Cadastro de Pessoas Físicas – CPF do
+interessado;
+II - identificação do estabelecimento emissor mediante inscrição no Cadastro Nacional da
+Pessoa Jurídica – CNPJ e, quando se tratar de estabelecimento de saúde, no Cadastro Nacional de
+Estabelecimentos de Saúde – CNES;
+III - descrição clínica da deficiência ou condição e a classificação diagnóstica
+correspondente, inclusive códigos da Classificação Internacional de Doenças – CID-10 ou CID-11, quando
+aplicáveis;
+IV - indicação expressa quanto ao caráter permanente ou temporário da deficiência; e
+V - nome, CPF, número de registro no respectivo conselho profissional e assinatura dos
+responsáveis pela avaliação.
+§ 3º Os laudos de avaliação de que trata o caput, quando emitidos para deficiência:
+I - com caráter permanente, terão prazo indeterminado de validade; e
+II - com caráter temporário, deverão conter a data de validade.
+§ 4º A utilização de modelos distintos dos referidos no caput deste artigo será aceita desde
+que presentes as informações necessárias à análise.
+Art. 3º O requerimento para reconhecimento do direito às reduções de alíquotas da CBS e
+do IBS será formalizado pelo interessado por meio de sistema eletrônico, que atenderá à administração
+tributária estadual ou distrital de domicílio do requerente e à Secretaria Especial da Receita Federal do
+Brasil, instruído:
+I - com documentação comprobatória do atendimento aos requisitos previstos nos arts.
+225, caput, inciso I, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de
+abril de 2026; ou
+II - com o laudo de avaliação de que trata o art. 2º e demais documentos comprobatórios
+do atendimento aos requisitos, nas hipóteses previstas nos arts. 225, caput, inciso II, do Decreto nº 12.955,
+de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+§ 1º O sistema eletrônico de que trata o caput garantirá compartilhamento das informações
+e dos documentos entre o Comitê Gestor do Imposto sobre Bens e Serviços, a administração tributária
+estadual ou distrital de domicílio do requerente e a Secretaria Especial da Receita Federal do Brasil.
+§ 2º O compartilhamento de que trata o § 1º ocorrerá de forma imediata e contínua,
+incluindo as informações relativas aos requerimentos, às decisões e às autorizações emitidas.
+Art. 4º Reconhecido o direito, a administração tributária estadual ou distrital de domicílio
+do requerente e a Secretaria Especial da Receita Federal do Brasil emitirão autorização eletrônica para
+aquisição do veículo.
+
+3 de 3
+§ 1º Na ausência de manifestação expressa, o reconhecimento do direito pela
+administração tributária estadual ou distrital do domicílio do requerente será efetivado tacitamente, em
+relação ao IBS, no prazo de dez dias úteis contados da decisão favorável em relação à CBS.
+§ 2º A autorização eletrônica terá validade de duzentos e setenta dias contados da data de
+sua emissão.
+§ 3º Em caso de indeferimento do pedido, o requerente poderá apresentar recurso
+administrativo, no prazo de dez dias úteis contados da ciência, nos termos de resolução do CGIBS, em
+relação ao IBS, e dos arts. 56 e 59 da Lei nº 9.784, de 29 de janeiro de 1999, em relação à CBS.
+§ 4º Na hipótese de que trata o § 1º, a autorização de que trata o caput será emitida pela
+RFB com a menção do reconhecimento tácito.
+Art. 5º A Secretaria Especial da Receita Federal do Brasil e o Comitê Gestor do Imposto
+sobre Bens e Serviços, no âmbito de suas competências, poderão editar atos complementares necessários
+à execução deste Ato Conjunto.
+Art. 6º Os requerimentos admitidos para reconhecimento do direito à isenção do Imposto
+sobre Produtos Industrializados – IPI, pendentes de análise em 31 de dezembro de 2026, serão convertidos
+em requerimento para reconhecimento do direito às reduções de alíquotas da CBS e do IBS.
+Art. 7º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da
+União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços — CGIBS, produzindo
+efeitos até 31 de dezembro de 2027.
+
+Assinatura digital
+ROBINSON SAKIYAMA BARREIRINHAS
+Secretário Especial da Receita Federal do Brasil
+
+Assinatura digital
+FLÁVIO CESAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do Imposto sobre
+Bens e Serviços
+
+FLAVIO CESAR
+MENDES DE
+OLIVEIRA:3905
+5043168
+Assinado de forma
+digital por FLAVIO
+CESAR MENDES DE
+OLIVEIRA:39055043168
+Dados: 2026.12.18
+15:53:32 -04'00'
+
+---
+
+## ATO CONJUNTO RFB/CGIBS Nº 23, DE 18 DE DEZEMBRO DE 2026
+
+- **Seção:** Atos Conjuntos
+- **Ementa:** Dispõe sobre os critérios para determinação da base de cálculo da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS, nas operações de seguros de ramos elementares e de pessoas sem cobertura por sobrevivência, na hipótese prevista nos arts. 319, § 5º, inciso I, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+- **Publicado no site em:** 22/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/22064510-ato-conjunto-rfb-cgibs-23-18-12-dou-1.pdf
+
+### Texto integral
+
+1 de 2
+ATO CONJUNTO RFB/CGIBS Nº 23, DE 18 DE DEZEMBRO DE 2026
+Dispõe sobre os critérios para determinação da base
+de cálculo da Contribuição Social sobre Bens e
+Serviços – CBS e do Imposto sobre Bens e Serviços –
+IBS, nas operações de seguros de ramos elementares
+e de pessoas sem cobertura por sobrevivência, na
+hipótese prevista nos arts. 319, § 5º, inciso I, do
+Decreto nº 12.955, de 29 de abril de 2026, e da
+Resolução CGIBS nº 6, de 30 de abril de 2026.
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ
+GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem,
+respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita
+Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento
+Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução
+CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto nos arts. 319, § 5º, inciso I do Decreto nº
+12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a
+aprovação deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços
+em sua 24ª Reunião Extraordinária, realizada em 18 de dezembro de 2026, nos termos do art. 11, caput,
+inciso V da Lei Complementar nº 227, de 13 de janeiro de 2026,
+RESOLVEM:
+Art. 1º  Este Ato Conjunto estabelece os critérios para determinação da base de cálculo da
+Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS, nas operações
+de seguros de ramos elementares e de pessoas sem cobertura por sobrevivência, na hipótese prevista nos
+arts. 319, § 5º, inciso I, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de
+abril de 2026.
+Art. 2º O valor total das receitas financeiras auferidas em períodos em que os
+correspondentes ativos financeiros ficaram registrados como garantidores de provisões técnicas será
+considerado na proporção dos períodos em que o ativo permanecer nessa condição, em relação ao total
+de períodos de sua detenção pela entidade, a partir de 1º de janeiro de 2027.
+§ 1º O valor de que trata o caput será indicado na Declaração de Regimes Específicos – DeRE
+em evento específico.
+§ 2º O contribuinte deverá indicar o valor de ativos financeiros que seja suficiente para
+suprir a necessidade de cobertura das provisões técnicas relativas aos seguros de ramos elementares e de
+pessoas sem cobertura por sobrevivência, de acordo com a legislação regulatória vigente.
+§ 3º Os valores dos ativos financeiros redutores da necessidade de cobertura das provisões
+técnicas que não possam ser diretamente imputados a determinados ramos de seguros serão atribuídos
+
+2 de 2
+aos seguros de ramos elementares e aos de pessoas sem cobertura por sobrevivência, na proporção em
+que a necessidade de cobertura de suas provisões técnicas, antes da aplicação dos redutores, representar
+na necessidade total de cobertura das provisões técnicas, apurada pelo mesmo critério.
+Art. 3º  O ativo financeiro a que se refere o art. 2º deverá permanecer informado na DeRE
+até a sua liquidação ou resgate, ainda que deixe de ser indicado como garantidor de provisões técnicas
+em determinado período, hipótese em que esse período não será considerado para fins de tributação, nos
+termos do art. 2º.
+Art. 4º  Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da
+União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços — CGIBS.
+
+Assinatura digital
+ROBINSON SAKIYAMA BARREIRINHAS
+Secretário Especial da Receita Federal do Brasil
+
+Assinatura digital
+FLAVIO CESAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do Imposto sobre
+Bens e Serviços
+
+FLAVIO CESAR
+MENDES DE
+OLIVEIRA:3905504
+3168
+Assinado de forma digital
+por FLAVIO CESAR MENDES
+DE OLIVEIRA:39055043168
+Dados: 2026.12.18 15:54:43
+-04'00'
 
 ---
 
