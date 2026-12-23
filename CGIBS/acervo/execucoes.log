@@ -221,3 +221,12 @@ Internal Server Error
 2026-12-22 23:37:55 Sem novidades no acervo.
 2026-12-22 23:38:25 API /ingest CGIBS-Legislacao-Vol01.md -> HTTP 503
 {"status":"invalida","erro":"Authentication expired or invalid. https://notebook.google.com/ served a signed-out page, and its sign-in check redirected to https://accounts.google.com/<redacted>\nRun 'notebooklm login' to re-authenticate."}
+2026-12-23 17:41:23 regulamentos: 4 documento(s) listado(s).
+2026-12-23 17:41:25 portarias: 15 documento(s) listado(s).
+2026-12-23 17:41:27 portarias-direx: 4 documento(s) listado(s).
+2026-12-23 17:41:28 portarias-conjuntas: 2 documento(s) listado(s).
+2026-12-23 17:41:30 atos-conjuntos: 23 documento(s) listado(s).
+2026-12-23 17:41:32 atos-tecnicos-conjuntos: 16 documento(s) listado(s).
+2026-12-23 17:41:32 Sem novidades no acervo.
+2026-12-23 17:42:02 API /ingest CGIBS-Legislacao-Vol01.md -> HTTP 503
+{"status":"invalida","erro":"Authentication expired or invalid. https://notebook.google.com/ served a signed-out page, and its sign-in check redirected to https://accounts.google.com/<redacted>\nRun 'notebooklm login' to re-authenticate."}
