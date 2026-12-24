@@ -1,7 +1,7 @@
 # Legislação do CGIBS — Volume 01
 
 Fonte: https://cgibs.gov.br
-Atualizado em 22/12/2026 17:52. Contém 64 documento(s), sem repetição.
+Atualizado em 24/12/2026 17:30. Contém 68 documento(s), sem repetição.
 
 ## Índice
 
@@ -65,6 +65,10 @@ Atualizado em 22/12/2026 17:52. Contém 64 documento(s), sem repetição.
 - ATO CONJUNTO RFB/CGIBS Nº 22, DE 18 DE DEZEMBRO DE 2026 (publicado em 22/12/2026)
 - ATO CONJUNTO RFB/CGIBS Nº 23, DE 18 DE DEZEMBRO DE 2026 (publicado em 22/12/2026)
 - ATO CONJUNTO RFB/CGIBS Nº 1, DE 22 DE DEZEMBRO DE 2025 (publicado em 23/12/2025)
+- ATO CONJUNTO RFB/CGIBS Nº 24, DE 22 DE DEZEMBRO DE 2026 (publicado em 23/12/2026)
+- ATO CONJUNTO RFB/CGIBS Nº 25, DE 22 DE DEZEMBRO DE 2026 (publicado em 23/12/2026)
+- ATO CONJUNTO RFB/CGIBS Nº 26, DE 22 DE DEZEMBRO DE 2026 (publicado em 23/12/2026)
+- ATO CONJUNTO RFB/CGIBS Nº 27, DE 22 DE DEZEMBRO DE 2026 (publicado em 23/12/2026)
 - ATO CONJUNTO RFB/CGIBS Nº 6, DE 28 DE AGOSTO DE 2026 (publicado em 28/08/2026)
 - ATO CONJUNTO RFB/CGIBS Nº 4, DE 30 DE JULHO DE 2026 (publicado em 31/07/2026)
 
@@ -27084,6 +27088,634 @@ Este conteúdo não substitui o publicado na versão certificada.
 ATO CONJUNTO RFB/CGIBS Nº 1, DE 22 DE DEZEMBRO DE 2025 - ATO CONJUNTO RFB/CGIBS Nº 1, DE 22 DE DEZEMBRO DE 2025 - DOU - Imprensa Nacional
 https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-1-de-22-de-dezembro-de-2025-677624586
 2/2
+
+---
+
+## ATO CONJUNTO RFB/CGIBS Nº 24, DE 22 DE DEZEMBRO DE 2026
+
+- **Seção:** Atos Conjuntos
+- **Ementa:** Estabelece os procedimentos de habilitação para fins de suspensão do pagamento da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS no fornecimento de bens materiais com o fim específico de exportação a empresa comercial exportadora e no fornecimento de produtos agropecuários in natura para contribuinte do regime regular que promova industrialização destinada à exportação para o exterior, bem como os procedimentos de cancelamento dessas habilitações.
+- **Publicado no site em:** 23/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf
+
+### Texto integral
+
+1 de 4
+ATO CONJUNTO RFB/CGIBS Nº 24, DE 22 DE DEZEMBRO DE 2026
+Estabelece os procedimentos de habilitação para fins
+de suspensão do pagamento da Contribuição Social
+sobre Bens e Serviços – CBS e do Imposto sobre Bens
+e Serviços – IBS no fornecimento de bens materiais
+com o fim específico de exportação a empresa
+comercial exportadora e no fornecimento de
+produtos agropecuários in natura para contribuinte
+do regime regular que promova industrialização
+destinada à exportação para o exterior, bem como os
+procedimentos
+de
+cancelamento
+dessas
+habilitações.
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ
+GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem,
+respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita
+Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento
+Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução
+CGIBS nº 4, de 8 de abril de 2026, tendo em vista o disposto no art. 100 do Decreto nº 12.955, de 29 de
+abril de 2026, e no art. 100 da Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a aprovação
+deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços em sua
+25ª Reunião Extraordinária, realizada em 22 de dezembro de 2026, nos termos do art. 11, caput, inciso V,
+da Lei Complementar nº 227, de 13 de janeiro de 2026,
+RESOLVEM:
+Art. 1º  Este Ato Conjunto estabelece os procedimentos de habilitação para fins de
+suspensão do pagamento da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e
+Serviços – IBS no fornecimento de bens materiais com o fim específico de exportação a empresa comercial
+exportadora e no fornecimento de produtos agropecuários in natura para contribuinte do regime regular
+que promova industrialização destinada à exportação para o exterior, bem como os procedimentos de
+cancelamento dessas habilitações.
+Art. 2º  Serão habilitadas mediante expedição de ato conjunto da Secretaria Especial da
+Receita Federal do Brasil – RFB e do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS:
+I - as empresas comerciais exportadoras que atendam cumulativamente aos requisitos
+estabelecidos nos arts. 97, caput, incisos I a V, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução
+CGIBS nº 6, de 30 de abril de 2026; e
+II - as empresas contribuintes do regime regular adquirentes de produtos agropecuários in
+natura que promovam industrialização destinada à exportação para o exterior e que atendam
+
+2 de 4
+cumulativamente aos requisitos estabelecidos nos arts. 99 do Decreto nº 12.955, de 29 de abril de 2026,
+e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+Art. 3º  A responsabilidade pela verificação dos requisitos a que se refere o art. 2º será
+distribuída entre a RFB e o CGIBS da seguinte forma:
+I - a RFB verificará:
+a) a certificação no Programa Brasileiro de Operador Econômico Autorizado – Programa
+OEA, no caso do art. 2º, caput, inciso I, deste Ato Conjunto;
+b) a regularidade do Domicílio Tributário Eletrônico – DTE perante a RFB;
+c) a manutenção da escrituração contábil em meio digital na forma da legislação;
+d) a regularidade fiscal perante a administração tributária federal; e
+e) a existência de patrimônio líquido mínimo da empresa de R$ 1.000.000,00 (um milhão
+de reais); e
+II - o CGIBS verificará:
+a) a anuência das administrações tributárias estadual e municipal de domicílio da empresa
+à certificação a que se refere o inciso I, alínea “a”, do caput deste artigo;
+b) a proporção da receita bruta decorrente de exportação para o exterior, prevista no art.
+82, § 11, inciso I, da Lei Complementar nº 214, de 16 de janeiro de 2025, no caso do art. 2º, caput, inciso
+II, deste Ato Conjunto;
+c) a regularidade perante o DTE unificado do IBS de que trata o art. 59, § 5º, da Lei
+Complementar nº 214, de 16 de janeiro de 2025; e
+d) a regularidade fiscal perante as administrações tributárias estaduais, distrital e
+municipais em que estejam localizados os estabelecimentos das empresas a que se refere o art. 2º, caput,
+incisos I e II.
+§ 1º  Para efeitos de concessão da habilitação, a verificação do requisito previsto nos arts.
+97, caput, inciso II, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril
+de 2026, relativo ao patrimônio líquido mínimo da empresa, ficará restrita ao disposto na alínea “a”
+daquele inciso.
+§ 2º  O CGIBS notificará as administrações tributárias estadual e municipal de domicílio da
+empresa para que se manifestem acerca da anuência prevista no inciso II, alínea “a”, do caput.
+§ 3º  Considera-se tacitamente anuente a administração tributária que não se manifestar
+no prazo de dez dias úteis, contado da data da notificação prevista no § 2º.
+Art. 4º  O pedido de habilitação será protocolado perante a RFB, por meio de processo
+administrativo eletrônico, compartilhado com o CGIBS.
+§ 1º  O ato conjunto específico para a habilitação concedida será publicado no Diário Oficial
+da União e no sítio eletrônico do CGIBS.
+§ 2º  No caso de o contribuinte solicitar de forma cumulativa as habilitações a que se refere
+o art. 2º, caput, incisos I e II, em um único requerimento, serão publicados atos conjuntos específicos e
+individuais.
+§ 3º  A fruição dos efeitos suspensivos se dará a partir da publicação do ato conjunto.
+
+3 de 4
+§ 4º  Os requisitos referidos no art. 3º serão verificados por meio de procedimento de ofício
+conduzido pela RFB e pelo CGIBS, dispensada a apresentação de documentos comprobatórios, observado
+o disposto no art. 6º.
+§ 5º  Em caso de constatação do não atendimento a qualquer dos requisitos, a RFB
+comunicará ao requerente o indeferimento da habilitação, realizado pela RFB ou pelo CGIBS, indicando os
+requisitos não conformes.
+§ 6º  Em caso de posterior cumprimento do requisito faltante, o requerente poderá
+apresentar novo pedido de habilitação, vedada a reutilização do processo anterior.
+Art. 5º Em caso de indeferimento do pedido, o requerente poderá apresentar recurso
+administrativo, no prazo de dez dias úteis contado da ciência, nos termos de Resolução do CGIBS, em
+relação ao IBS, e dos arts. 56 e 59 da Lei nº 9.784, de 29 de janeiro de 1999, em relação à CBS.
+Parágrafo único.  O recurso será protocolado perante a RFB, nos autos do processo
+administrativo eletrônico em que foi denegada a habilitação.
+Art. 6º  A RFB e o CGIBS instruirão o processo administrativo eletrônico referido no art. 4º,
+caput, com manifestação relativa ao cumprimento ou descumprimento dos requisitos de sua alçada, por
+ocasião da apreciação do pedido inicial ou de eventual recurso.
+§ 1º  A manifestação de que trata o caput deverá:
+I - ser expressa e motivada quanto ao atendimento de cada requisito;
+II - incluir os documentos que comprovem o atendimento de cada requisito; e
+III - ser conclusiva.
+§ 2º  Fica vedada a inserção de intimações no processo administrativo eletrônico.
+Art. 7º  O cancelamento das habilitações a que se refere o art. 2º, caput, incisos I e II, deste
+Ato Conjunto seguirá os procedimentos previstos nos arts. 101 do Decreto nº 12.955, de 29 de abril de
+2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+§ 1º  Para efeitos de cancelamento da habilitação, a verificação do requisito previsto nos
+arts. 97, caput, inciso II, alínea “b”, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº
+6, de 30 de abril de 2026, relativo ao patrimônio líquido mínimo da empresa, será realizada de forma
+conjunta pela RFB e pelo CGIBS, considerando o somatório dos valores de CBS e IBS com pagamento
+suspenso em razão da habilitação a que se refere este Ato Conjunto.
+§ 2º  O cancelamento será formalizado por ato conjunto da RFB e do CGIBS, específico para
+cada habilitação, publicado no Diário Oficial da União e no sítio eletrônico do CGIBS, depois de concluídos
+os procedimentos referidos no caput deste artigo.
+Art. 8º  Ficam habilitadas por este Ato Conjunto, no período de 1º de janeiro a 31 de março
+de 2027, para fins da fruição dos efeitos suspensivos da CBS e do IBS, as empresas comerciais exportadoras
+certificadas no Programa OEA, sob condição resolutória de verificação posterior do atendimento aos
+demais requisitos estabelecidos nos arts. 97, caput, incisos I a V, do Decreto nº 12.955, de 29 de abril de
+2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+§ 1º  A habilitação de que trata o caput deste artigo:
+I - é concedida diretamente por este Ato Conjunto, dispensada a expedição do ato conjunto
+específico referido no § 1º do art. 4º;
+II - não dispensa o atendimento, pela empresa, dos demais requisitos referidos no caput
+durante todo o período nele previsto; e
+
+4 de 4
+III - extingue-se em 31 de março de 2027, independentemente de manifestação da RFB ou
+do CGIBS.
+§ 2º  As administrações tributárias federal, estaduais, distrital e municipais verificarão,
+posteriormente, se os requisitos considerados para a habilitação de que trata o caput deste artigo estavam
+atendidos no período de 1º de janeiro a 31 de março de 2027.
+§ 3º  Constatado o não atendimento de qualquer dos requisitos, a habilitação considera-se
+cancelada desde a data do descumprimento, sujeitando-se a empresa à exigência da CBS e do IBS cujo
+pagamento tenha sido suspenso, com os acréscimos legais.
+§ 4º  A partir de 1º de abril de 2027, a fruição dos efeitos suspensivos da CBS e do IBS
+dependerá de habilitação concedida nos termos dos arts. 2º a 6º.
+Art. 9º  Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da
+União e no sítio eletrônico do CGIBS, produzindo efeitos até 31 de dezembro de 2027.
+
+Assinatura digital
+ROBINSON SAKIYAMA BARREIRINHAS
+Secretário Especial da Receita Federal do Brasil
+
+Assinatura digital
+FLAVIO CESAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do Imposto sobre
+Bens e Serviços
+
+---
+
+## ATO CONJUNTO RFB/CGIBS Nº 25, DE 22 DE DEZEMBRO DE 2026
+
+- **Seção:** Atos Conjuntos
+- **Ementa:** Dispõe sobre os limites percentuais mínimos e máximos e os parâmetros percentuais aplicáveis sobre o valor de referência dos bens imóveis para fins de determinação do valor de mercado como base de cálculo da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS, nas operações não onerosas ou a valor inferior ao de mercado de locação, cessão e arrendamento de bens imóveis, bem como de constituição, transmissão ou cessão de direitos reais sobre bens imóveis.
+- **Publicado no site em:** 23/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf
+
+### Texto integral
+
+ATO CONJUNTO RFB/CGIBS Nº 25, DE 22 DE DEZEMBRO DE 2026
+Dispõe sobre os limites percentuais mínimos e máximos
+e os parâmetros percentuais aplicáveis sobre o valor de
+referência dos bens imóveis para fins de determinação
+do valor de mercado como base de cálculo da
+Contribuição Social sobre Bens e Serviços – CBS e do
+Imposto sobre Bens e Serviços – IBS, nas operações não
+onerosas ou a valor inferior ao de mercado de locação,
+cessão e arrendamento de bens imóveis, bem como de
+constituição, transmissão ou cessão de direitos reais
+sobre bens imóveis.
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO
+COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem,
+respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita
+Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento
+Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução
+CGIBS nº 4, de 8 de abril de 2026, tendo em vista o disposto nos arts. 364, § 8º, incisos II, alínea “b”,
+e III, alínea “b”, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de
+abril de 2026, e considerando a aprovação deste Ato Conjunto pelo Conselho Superior do Comitê
+Gestor do Imposto sobre Bens e Serviços em sua 25ª Reunião Extraordinária, realizada em 22 de
+dezembro de 2026, nos termos do art. 11, caput, inciso V da Lei Complementar nº 227, de 13 de
+janeiro de 2026,
+RESOLVEM:
+CAPÍTULO I
+DISPOSIÇÕES PRELIMINARES
+Art. 1º Este Ato Conjunto fixa os limites e parâmetros percentuais aplicáveis sobre o
+valor de referência do bem imóvel para fins de determinação do valor de mercado como base de
+cálculo da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS,
+nas hipóteses previstas nos arts. 364, § 8º, incisos II, alínea “b”, e III, alínea “b”, do Decreto nº 12.955,
+de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+Art. 2º O disposto neste Ato Conjunto aplica-se às operações de que tratam os arts.
+360, caput, incisos II e III, e § 2º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS
+nº 6, de 30 de abril de 2026, quando, cumulativamente:
+
+I - forem realizadas de forma não onerosa ou a valor inferior ao de mercado, nos
+termos dos arts. 364, § 7º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6,
+de 30 de abril de 2026; e
+II - não for possível determinar o valor de mercado pelo critério previsto nos arts. 364,
+§ 8º, incisos II, alínea “a”, e III, alínea “a”, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução
+CGIBS nº 6, de 30 de abril de 2026.
+CAPÍTULO II
+DOS LIMITES MÍNIMOS E MÁXIMOS DOS PERCENTUAIS
+Art. 3º Os limites mínimos e máximos dos percentuais de que tratam os arts. 364, § 8º,
+inciso II, alínea “b”, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30
+de abril de 2026, são os estabelecidos a seguir:
+I - para os imóveis de uso residencial: mínimo de 0,35% (trinta e cinco centésimos por
+cento) e máximo de 0,80% (oitenta centésimos por cento), por mês; e
+II - para os imóveis de uso não residencial: mínimo de 0,45% (quarenta e cinco
+centésimos por cento) e máximo de 1,00% (um por cento), por mês.
+Parágrafo único.  Para imóveis rurais objeto de arrendamento ou parceria tributável, o
+percentual mínimo mensal será de 0,30% (trinta centésimos por cento) e o máximo de 0,65%
+(sessenta e cinco centésimos por cento) sobre o valor de referência rural divulgado no Cadastro
+Imobiliário Brasileiro – CIB.
+CAPÍTULO III
+DO VALOR DE MERCADO DAS OPERAÇÕES DE LOCAÇÃO, ARRENDAMENTO E CESSÃO ONEROSA
+Art. 4º Nas operações de locação, arrendamento ou cessão onerosa de bem imóvel
+enquadradas nos arts. 364, § 8º, inciso II, alínea “b”, do Decreto nº 12.955, de 29 de abril de 2026, e
+da Resolução CGIBS nº 6, de 30 de abril de 2026, o valor de mercado mensal será apurado mediante
+a aplicação de percentual situado entre os limites mínimo e máximo fixados no art. 3º sobre o valor
+de referência vigente do imóvel no CIB, conforme o tipo de uso.
+§ 1º O valor de mercado anual corresponderá ao valor mensal apurado na forma do
+caput multiplicado por 12 (doze).
+§ 2º A adoção de percentual pelo sujeito passivo dentro dos limites fixados no art. 3º
+não impede a autoridade fiscal de desconsiderá-lo e arbitrar outro percentual situado na mesma
+
+faixa, mediante decisão fundamentada que demonstre a incompatibilidade do percentual utilizado
+com o valor de mercado do imóvel.
+CAPÍTULO IV
+DOS PERCENTUAIS APLICÁVEIS ÀS OPERAÇÕES COM DIREITOS REAIS SOBRE BENS IMÓVEIS
+Art. 5º  Nas operações com direitos reais sobre bens imóveis de que tratam os arts.
+364, § 8º, inciso III, alínea “b”, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº
+6, de 30 de abril de 2026, o valor de mercado será apurado com base nos seguintes percentuais,
+observada a natureza temporária ou vitalícia do direito:
+I - direito de superfície e concessão de uso: 50% (cinquenta por cento) sobre o valor de
+referência;
+II - usufruto temporário: 33% (trinta e três por cento) sobre o valor de referência;
+III - usufruto vitalício:
+a)  titular com até 40 anos: 50% (cinquenta por cento) sobre o valor de referência;
+b)  titular entre 41 e 65 anos: 40% (quarenta por cento) sobre o valor de referência;
+c)  titular acima de 65 anos: 33% (trinta e três por cento) sobre o valor de
+referência;
+IV - direito real de laje e servidões prediais:
+a) 40% (quarenta por cento) ou 85% (oitenta e cinco por cento) do valor proporcional
+da unidade autônoma equivalente, conforme disposto no inciso II do § 4º; ou
+b) 100% (cem por cento) sobre o valor de referência, quando a unidade de laje já
+possuir matrícula própria;
+V - nua propriedade: 100% (cem por cento) sobre o valor de referência do imóvel,
+deduzido o percentual fixado para o usufruto na forma dos incisos II e III ou dos §§ 3º e 5º;
+VI - domínio útil: 83% (oitenta e três por cento) sobre o valor de referência do terreno,
+acrescido de 100% (cem por cento) do valor de referência das benfeitorias e acessões, quando
+houver;
+VII - domínio direto: 17% (dezessete por cento) sobre o valor de referência do terreno;
+VIII - demais direitos reais sobre coisa alheia não previstos nos incisos I a VII: 40%
+(quarenta por cento) sobre o valor de referência do imóvel.
+§ 1º Considera-se de natureza temporária o direito real constituído, instituído ou
+cedido por prazo determinado.
+
+§ 2º Os percentuais fixados nos incisos I a VIII definem o valor de mercado dos direitos
+reais de natureza não temporária e o limite máximo do valor de mercado dos direitos reais de
+natureza temporária.
+§ 3º Tratando-se de direito real de natureza temporária, tais como direito de
+superfície, concessão de uso especial para fins de moradia, concessão de direito real de uso, usufruto,
+uso ou habitação, o valor de mercado será apurado na forma deste parágrafo, respeitados o limite
+máximo de que trata o § 2º e o valor de referência do imóvel, observado o seguinte:
+I - o valor anual equivalente do direito real corresponderá a um percentual situado
+entre 80% (oitenta por cento) e 100% (cem por cento) dos limites mínimo e máximo de locação
+previstos no art. 3º para o respectivo tipo de uso, observado o disposto no art. 4º; e
+II - o valor total da operação corresponderá ao somatório dos fluxos anuais previstos
+para o prazo contratual, computadas proporcionalmente as frações de ano, trazidos a valor presente,
+mediante aplicação da taxa real anual equivalente, assim entendida a taxa referencial do Sistema
+Especial de Liquidação e de Custódia – Selic deduzida da variação do Índice Nacional de Preços ao
+Consumidor Amplo – IPCA, vigente na data do fato gerador.
+§ 4º Quando o direito real recair sobre parte determinada ou fração ideal do bem
+imóvel, a incidência dos percentuais previstos no caput observará o seguinte:
+I - nas hipóteses dos incisos I a III e V a VIII, o percentual incidirá proporcionalmente
+sobre a área afetada ou a respectiva fração ideal do valor de referência do imóvel-base; e
+II - na hipótese da alínea “a” do inciso IV, incidirão os seguintes percentuais sobre o
+valor proporcional da unidade autônoma equivalente:
+a) 40% (quarenta por cento), quando recair sobre superfície não construída;
+b) 85% (oitenta e cinco por cento), quando recair sobre unidade já construída sem
+matrícula própria.
+§ 5º Na hipótese de usufruto, uso ou habitação de natureza vitalícia instituído
+simultaneamente em favor de dois ou mais titulares:
+I - havendo estipulação expressa de direito de acrescer entre os titulares, aplica-se
+sobre a totalidade do bem o percentual correspondente à faixa etária do titular mais jovem;
+II - inexistindo estipulação de direito de acrescer, o percentual previsto no inciso III do
+caput será apurado proporcionalmente à fração ideal cabível a cada titular, considerada a respectiva
+faixa etária.
+
+§ 6º O disposto nos incisos VI e VII do caput aplica-se às operações com bens imóveis
+submetidos ao regime de enfiteuse ou aforamento, inclusive terrenos de marinha e seus acrescidos,
+observando o seguinte:
+I - a repartição percentual entre o domínio útil e o domínio direto incide
+exclusivamente sobre o valor de referência do terreno, computando-se integralmente o valor das
+benfeitorias e acessões apenas na base de cálculo do domínio útil;
+II – o inciso VII aplica-se tanto à cessão onerosa do domínio direto a terceiros quanto
+à sua transmissão ao titular do domínio útil mediante remição ou resgate para consolidação da
+propriedade plena.
+§ 7º O disposto neste artigo não se aplica à cessão do direito real do promitente
+comprador nem à cessão do direito real de aquisição do fiduciante, as quais se sujeitam às regras
+gerais de apuração aplicáveis à alienação de bens imóveis previstas no Decreto nº 12.955, de 29 de
+abril de 2026, e na Resolução CGIBS nº 6, de 30 de abril de 2026.
+
+CAPÍTULO V
+DISPOSIÇÕES FINAIS
+
+Art. 6º Caso o valor de referência do imóvel não esteja disponível no momento da
+ocorrência do fato gerador, o contribuinte deverá calculá-lo com base em estimativa de valor de
+mercado do bem imóvel realizada por meio do procedimento específico de que trata o Ato Conjunto
+RFB/CGIBS nº 11, de 9 de dezembro de 2026.
+
+Art. 7º Para fins do disposto nos arts. 364, § 9º, do Decreto nº 12.955, de 29 de abril
+de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, os percentuais constantes deste Ato
+Conjunto serão revisados anualmente pela RFB e pelo CGIBS.
+
+Art. 8º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial
+da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços.
+
+Assinatura digital
+ROBINSON SAKIYAMA BARREIRINHAS
+Secretário Especial da Receita Federal do Brasil
+
+Assinatura digital
+FLAVIO CESAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do Imposto sobre
+Bens e Serviços
+
+---
+
+## ATO CONJUNTO RFB/CGIBS Nº 26, DE 22 DE DEZEMBRO DE 2026
+
+- **Seção:** Atos Conjuntos
+- **Ementa:** —
+- **Publicado no site em:** 23/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/23212129-minuta-ato-conjunto-rfb-cgibs-26-2212-pdf-261223-212037.pdf
+
+### Texto integral
+
+ATO CONJUNTO RFB/CGIBS Nº 26, DE 22 DE DEZEMBRO DE 2026
+Dispõe sobre as hipóteses, os critérios e as condições
+de suspensão da Contribuição Social sobre Bens e
+Serviços – CBS e do Imposto sobre Bens e Serviços –
+IBS nas operações com hidrocarbonetos líquidos
+derivados de petróleo não combustíveis ou de gás
+natural, inclusive nafta, adquiridos por centrais
+petroquímicas para utilização como insumo pela
+indústria petroquímica.
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ
+GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem,
+respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita
+Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento
+Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução
+CGIBS nº 4, de 8 de abril de 2026, tendo em vista o disposto nos arts. 259, §§ 2º e 3º, do Decreto nº 12.955,
+de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a aprovação
+deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços em sua
+25ª Reunião Extraordinária, realizada em 22 de dezembro de 2026, nos termos do disposto no art. 11,
+caput, inciso V, da Lei Complementar nº 227, de 13 de janeiro de 2026,
+RESOLVEM:
+CAPÍTULO I
+DISPOSIÇÕES PRELIMINARES
+Art. 1º  Este Ato Conjunto dispõe sobre as hipóteses, os critérios e as condições de
+suspensão da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS
+nas operações com hidrocarbonetos líquidos derivados de petróleo não combustíveis ou de gás natural,
+inclusive nafta, adquiridos por centrais petroquímicas para utilização como insumo pela indústria
+petroquímica de que tratam os arts. 259, § 3º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução
+CGIBS nº 6, de 30 de abril de 2026.
+Art.  2º  Para fins deste Ato Conjunto, consideram-se:
+I - hidrocarbonetos abrangidos por este Ato Conjunto: os hidrocarbonetos líquidos
+derivados de petróleo ou de gás natural, inclusive nafta e condensado, que não sejam destinados à
+produção ou à formulação de gasolina ou de óleo diesel e que, em razão de sua destinação ao processo
+industrial petroquímico, não se enquadrem como combustíveis ou como correntes, nos termos dos arts.
+259, caput e § 2º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril
+de 2026;
+
+II - central petroquímica: o estabelecimento autorizado pela Agência Nacional do Petróleo,
+Gás Natural e Biocombustíveis – ANP ao exercício da atividade de central petroquímica ou de central de
+matéria-prima petroquímica, habilitado nos termos do Capítulo II deste Ato Conjunto;
+III - utilização como insumo pela indústria petroquímica: o consumo dos hidrocarbonetos
+abrangidos em processo industrial de transformação química, tal como craqueamento, reforma ou
+pirólise, de que resultem produtos petroquímicos básicos;
+IV - coprodutos combustíveis: os combustíveis e as correntes resultantes do processo
+industrial petroquímico, cujas saídas estão sujeitas à incidência única de que tratam os arts. 259, caput,
+do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026; e
+V - desvio de finalidade: qualquer destinação dos hidrocarbonetos abrangidos, quando
+adquiridos com suspensão, que não corresponda à sua utilização como insumo pela indústria
+petroquímica, inclusive a revenda, o emprego em mistura mecânica para a produção de gasolina ou de
+óleo diesel e o consumo para outros fins.
+Parágrafo único.  A qualificação do hidrocarboneto como não combustível, para fins deste
+Ato Conjunto, decorre de sua destinação ao processo industrial petroquímico, de modo que o mesmo
+produto, quando destinado à mistura mecânica para a produção de gasolina ou de óleo diesel, constitui
+corrente sujeita à incidência única de que tratam os arts. 259, caput, do Decreto nº 12.955, de 29 de abril
+de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+CAPÍTULO II
+DA HABILITAÇÃO
+Art. 3º  A fruição da suspensão depende de habilitação prévia da central petroquímica,
+reconhecida por ato declaratório executivo conjunto da Secretaria Especial da Receita Federal do Brasil –
+RFB e do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS.
+§ 1º  A habilitação será reconhecida por estabelecimento, e a relação das centrais
+petroquímicas habilitadas, com razão social, número de inscrição no Cadastro Nacional da Pessoa Jurídica
+– CNPJ, número da autorização da ANP e unidade federada de localização, será mantida atualizada nos
+sítios eletrônicos da RFB e do CGIBS.
+§ 2º  A habilitação de que trata o caput produz efeitos a partir da data de publicação do ato
+declaratório executivo conjunto.
+Art. 4º  A habilitação de que trata o art. 3º será solicitada mediante requerimento instruído
+com documentos que demonstrem:
+I - a autorização vigente da ANP para o exercício da atividade de central petroquímica ou de
+central de matéria-prima petroquímica;
+II - a regularidade cadastral, nos termos do Capítulo I do Título II do Livro I do Decreto nº
+12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, perante a RFB e as
+administrações tributárias dos entes onde a central petroquímica que solicita a habilitação possua
+estabelecimentos;
+III - a manutenção de sistema de controle de estoques e de produção que permita o balanço
+de massa de que trata o art. 9º; e
+
+IV - a descrição do processo industrial petroquímico, com indicação dos hidrocarbonetos
+abrangidos utilizados, dos produtos petroquímicos básicos e dos coprodutos combustíveis obtidos e dos
+respectivos rendimentos e perdas técnicas.
+§ 1º  A RFB e o CGIBS verificarão, no âmbito de suas competências, o alcance de cada norma,
+em especial quanto:
+I - à regularidade fiscal relativa aos tributos administrados pela RFB, inclusive às
+contribuições sociais, nos termos do art. 195, § 3º, da Constituição Federal de 1988 e do art. 60 da Lei nº
+9.069, de 29 de junho de 1995, e relativa ao IBS, nos termos da legislação aplicável;
+II - à proibição de recebimento de benefícios ou incentivos fiscais, nos termos do art. 12,
+caput, incisos I a III, da Lei nº 8.429, de 2 de junho de 1992;
+III - a pendências no Cadastro Informativo de Créditos não Quitados do Setor Público
+Federal – Cadin, nos termos do art. 6º, caput, inciso II, da Lei nº 10.522, de 19 de julho de 2002;
+IV - à proibição de recebimento de incentivos ou benefícios fiscais derivada de condutas e
+atividades lesivas ao meio ambiente, nos termos do art. 10 da Lei nº 9.605, de 12 de fevereiro de 1998;
+V - à regularidade perante o Fundo de Garantia do Tempo de Serviço – FGTS, nos termos do
+art. 27, caput, alínea “c”, da Lei nº 8.036, de 11 de maio de 1990; e
+VI - à proibição de recebimento de incentivos, com fundamento no art. 19, caput, inciso IV,
+da Lei nº 12.846, de 1º de agosto de 2013.
+§ 2º  Os requisitos de que tratam o caput e o § 1º deverão ser mantidos durante todo o
+período de fruição da suspensão.
+CAPÍTULO III
+DO CANCELAMENTO DA HABILITAÇÃO
+Art. 5º  O cancelamento da habilitação de que trata o art. 3º ocorrerá:
+I - a pedido;
+II - de ofício, na hipótese em que a central petroquímica não satisfazia ou deixou de
+satisfazer, ou não cumpria ou deixou de cumprir, os requisitos para a habilitação, inclusive em caso de
+revogação, suspensão ou caducidade da autorização da ANP; ou
+III - de ofício, na hipótese em que a central petroquímica não destinou os hidrocarbonetos
+abrangidos à utilização como insumo pela indústria petroquímica e não recolheu espontaneamente, nos
+termos do art. 10, caput e § 1º, a CBS e o IBS não pagos em decorrência da suspensão.
+§ 1º  O cancelamento será formalizado por ato declaratório executivo conjunto da RFB e do
+CGIBS, emitido para o número de inscrição no CNPJ do estabelecimento, e, quando efetuado de ofício,
+para efeitos da garantia ao contraditório e à ampla defesa, será precedido de intimação da central
+petroquímica para manifestar-se no prazo de 30 (trinta) dias, com a apresentação de toda a documentação
+que entenda como passível de amparar o direito à manutenção da habilitação.
+§ 2º  A central petroquímica que tiver a habilitação cancelada não poderá utilizar a
+suspensão a partir da data de produção de efeitos do cancelamento declarada no respectivo ato
+declaratório executivo conjunto, sem prejuízo do disposto no art. 10, caput, inciso IV.
+
+§ 3º  A nova habilitação de central petroquímica cuja habilitação tenha sido cancelada na
+forma do inciso III do caput somente poderá ser requerida após o decurso de 2 (dois) anos, contados da
+data de produção de efeitos do cancelamento.
+CAPÍTULO IV
+DA SUSPENSÃO
+Art. 6º  Ficam suspensos a CBS e o IBS incidentes no fornecimento e na importação de
+hidrocarbonetos abrangidos por este Ato Conjunto adquiridos por central petroquímica habilitada para a
+utilização como insumo pela indústria petroquímica.
+§ 1º  O fornecedor fará constar do documento fiscal eletrônico o código de classificação
+tributária próprio da suspensão e o número do ato declaratório executivo conjunto de habilitação do
+adquirente, e deverá verificar, na data da operação, a regularidade da habilitação na relação de que trata
+o art. 3º, § 1º.
+§ 2º  Na importação, a suspensão será indicada na declaração de importação registrada pela
+central petroquímica habilitada.
+§ 3º  A suspensão da CBS e do IBS é mantida na transferência, entre estabelecimentos
+habilitados da mesma central petroquímica, de hidrocarbonetos abrangidos por este Ato Conjunto.
+Art. 7º A CBS e o IBS suspensos por força do art. 6º não serão exigidos se houver a efetiva
+utilização dos hidrocarbonetos abrangidos como insumo pela indústria petroquímica, comprovada pelo
+balanço de massa de que trata o art. 9º.
+§ 1º  A obtenção de coprodutos combustíveis no processo industrial petroquímico não
+afasta o disposto no caput, e as saídas desses coprodutos serão tributadas no regime específico dos
+combustíveis, pela central petroquímica, na condição de contribuinte de que tratam os arts. 263 do
+Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+§ 2º  Não caracterizam desvio de finalidade as perdas inerentes ao processo industrial
+petroquímico, tecnicamente inevitáveis, dentro dos rendimentos e das perdas técnicas declarados na
+habilitação ou, quando exigido, atestados no laudo técnico de que trata o art. 9º, § 3º, e registradas no
+controle de que trata o mesmo artigo.
+§ 3º  A exportação dos hidrocarbonetos abrangidos adquiridos com suspensão não enseja
+a exigência de que trata o art. 10, observada a legislação aplicável às exportações.
+Art. 8º  Os hidrocarbonetos abrangidos adquiridos com suspensão deverão ser utilizados
+como insumo pela indústria petroquímica no prazo de 6 (seis) meses, contado da data de sua entrada no
+estabelecimento.
+Parágrafo único.  Para fins do caput, considera-se que as saídas e os consumos de cada
+produto ocorrem na ordem cronológica das entradas.
+CAPÍTULO V
+DO CONTROLE
+Art. 9º  A central petroquímica habilitada manterá balanço de massa mensal, por
+estabelecimento e por produto, que demonstre:
+I - os estoques inicial e final dos hidrocarbonetos abrangidos;
+
+II - as entradas de hidrocarbonetos abrangidos com suspensão, com identificação dos
+documentos fiscais e das declarações de importação;
+III - as quantidades consumidas no processo industrial petroquímico;
+IV - as quantidades de produtos petroquímicos básicos e de coprodutos combustíveis
+obtidos;
+V - as perdas técnicas; e
+VI - as saídas dos hidrocarbonetos abrangidos sem processamento, com indicação de sua
+destinação.
+§ 1º  As quantidades serão expressas na unidade de medida dos documentos fiscais e,
+quando em litros, convertidas à temperatura de 20 °C (vinte graus Celsius), nos termos do ato conjunto de
+que tratam os arts. 260, § 2º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de
+30 de abril de 2026.
+§ 2º  O balanço de massa será mantido à disposição da RFB e das administrações tributárias
+dos entes de localização dos estabelecimentos das centrais petroquímicas até o término do prazo
+decadencial e transmitido na forma e no prazo estabelecidos em nota técnica.
+§ 3º  A RFB e as administrações tributárias dos entes de localização dos estabelecimentos
+das centrais petroquímicas poderão exigir laudo técnico emitido por entidade independente acerca dos
+rendimentos e das perdas técnicas declarados, e compartilharão com a ANP, nos termos de instrumento
+de cooperação, as informações necessárias ao controle da destinação dos hidrocarbonetos abrangidos.
+CAPÍTULO VI
+DO DESCUMPRIMENTO DAS CONDIÇÕES
+Art. 10.  A central petroquímica habilitada nos termos deste Ato Conjunto fica obrigada a
+recolher a CBS e o IBS não pagos em decorrência da suspensão, acrescidos de juros e multa de mora,
+contados a partir da data de ocorrência do fato gerador da operação de aquisição dos hidrocarbonetos
+abrangidos, em relação às quantidades:
+I - objeto de desvio de finalidade;
+II - não utilizadas no prazo de que trata o art. 8º;
+III - cujas perdas excedam os limites de que trata o art. 7º, § 2º; e
+IV - remanescentes em estoque na data de produção de efeitos do cancelamento da
+habilitação.
+§ 1º  A CBS e o IBS de que trata o caput serão calculados de acordo com o regime aplicável
+à destinação efetivamente dada aos hidrocarbonetos abrangidos, observando-se:
+I - o regime específico dos combustíveis, quando utilizados em mistura mecânica para a
+produção de gasolina ou de óleo diesel ou comercializados como correntes; e
+II - o regime regular, nos demais casos.
+§ 2º  O IBS de que trata o caput será atribuído ao Estado ou ao Distrito Federal e ao
+Município do local de entrega dos hidrocarbonetos abrangidos ao estabelecimento da central
+petroquímica.
+
+CAPÍTULO VII
+DISPOSIÇÕES FINAIS
+Art. 11.  Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da
+União e no sítio eletrônico do CGIBS, produzindo efeitos em relação aos fatos geradores ocorridos a partir
+de 1º de janeiro de 2027.
+
+Assinatura digital
+ROBINSON SAKIYAMA BARREIRINHAS
+Secretário Especial da Receita Federal do Brasil
+
+Assinatura digital
+FLAVIO CESAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do Imposto sobre
+Bens e Serviços
+
+---
+
+## ATO CONJUNTO RFB/CGIBS Nº 27, DE 22 DE DEZEMBRO DE 2026
+
+- **Seção:** Atos Conjuntos
+- **Ementa:** Altera o Ato Conjunto RFB/CGIBS nº 4, de 30 de julho de 2026, que estabelece as datas de início da obrigatoriedade de emissão dos documentos fiscais eletrônicos de que tratam os arts. 112 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+- **Publicado no site em:** 23/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf
+
+### Texto integral
+
+1 de 2
+ATO CONJUNTO RFB/CGIBS Nº 27, DE 22 DE DEZEMBRO DE 2026
+Altera o Ato Conjunto RFB/CGIBS nº 4, de 30 de julho
+de 2026, que estabelece as datas de início da
+obrigatoriedade de emissão dos documentos fiscais
+eletrônicos de que tratam os arts. 112 do Decreto nº
+12.955, de 29 de abril de 2026, e da Resolução CGIBS
+nº 6, de 30 de abril de 2026.
+
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ
+GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem,
+respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita
+Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento
+Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução
+CGIBS nº 4, de 8 de abril de 2026, tendo em vista o disposto nos arts. 112 do Decreto nº 12.955, de 29 de
+abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, considerando a aprovação deste Ato
+Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços em sua 25ª Reunião
+Extraordinária, realizada em 22 de dezembro de 2026, nos termos do art. 11, caput, inciso V, da Lei
+Complementar nº 227, de 13 de janeiro de 2026,
+
+RESOLVEM:
+
+Art. 1º  O Ato Conjunto RFB/CGIBS nº 4, de 30 de julho de 2026, passa a vigorar com as
+seguintes alterações:
+“Art. 1º  ....................................................................................................................................
+.................................................................................................................................................
+III - ...........................................................................................................................................
+.................................................................................................................................................
+e) nos fornecimentos de bens imateriais não enquadrados na lista de serviços anexa à Lei
+Complementar nº 116, de 31 de julho de 2003, e não sujeitos à incidência do Imposto sobre
+Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de
+Transporte Interestadual e Intermunicipal e de Comunicação – ICMS, ainda que abrangidos
+pelo art. 150, caput, inciso VI, alíneas “d” e “e”, da Constituição Federal: 1º de março de
+2027;
+f) na cobrança pelo condomínio edilício de taxas e demais valores condominiais, bem como
+outras receitas do condomínio: 1º de março de 2027;
+g) nas locações de bens móveis e nas locações, cessões onerosas e arrendamentos de bens
+imóveis, ressalvados os fornecimentos referidos na alínea “d”: 1º de março de 2027; e
+
+2 de 2
+.......................................................................................................................................
+§ 1º  Para os contribuintes optantes pelo Regime Especial Unificado de Arrecadação de
+Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte –
+Simples Nacional não optantes pelo regime regular da CBS e do IBS, a obrigatoriedade de
+emissão dos documentos iniciar-se-á em 1º de março de 2027.
+.......................................................................................................................................” (NR)
+Art. 2º  Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da
+União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS.
+
+Assinatura digital
+ROBINSON SAKIYAMA BARREIRINHAS
+Secretário Especial da Receita Federal do
+Brasil
+
+Assinatura digital
+FLAVIO CESAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do Imposto sobre
+Bens e Serviços
 
 ---
 

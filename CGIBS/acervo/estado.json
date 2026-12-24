@@ -575,5 +575,41 @@
     "secao": "atos-conjuntos",
     "sha256": "46473bbcac29bb902ee3f5fef70b1d134cf938bf0cffd0ed335b000a03cc544c",
     "capturado_em": "2026-12-22"
+  },
+  "atos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf": {
+    "titulo": "ATO CONJUNTO RFB/CGIBS Nº 24, DE 22 DE DEZEMBRO DE 2026",
+    "ementa": "Estabelece os procedimentos de habilitação para fins de suspensão do pagamento da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS no fornecimento de bens materiais com o fim específico de exportação a empresa comercial exportadora e no fornecimento de produtos agropecuários in natura para contribuinte do regime regular que promova industrialização destinada à exportação para o exterior, bem como os procedimentos de cancelamento dessas habilitações.",
+    "publicada": "23/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf",
+    "secao": "atos-conjuntos",
+    "sha256": "283f4f8d57410efa257f174d181892f7ad9954fb714dded3305447725ee8b7d0",
+    "capturado_em": "2026-12-24"
+  },
+  "atos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf": {
+    "titulo": "ATO CONJUNTO RFB/CGIBS Nº 25, DE 22 DE DEZEMBRO DE 2026",
+    "ementa": "Dispõe sobre os limites percentuais mínimos e máximos e os parâmetros percentuais aplicáveis sobre o valor de referência dos bens imóveis para fins de determinação do valor de mercado como base de cálculo da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS, nas operações não onerosas ou a valor inferior ao de mercado de locação, cessão e arrendamento de bens imóveis, bem como de constituição, transmissão ou cessão de direitos reais sobre bens imóveis.",
+    "publicada": "23/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf",
+    "secao": "atos-conjuntos",
+    "sha256": "026acf9621ff9519b0bf9ef3d3c67f4d13303ab3a9ebd313db79557ce64fcaee",
+    "capturado_em": "2026-12-24"
+  },
+  "atos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/23212129-minuta-ato-conjunto-rfb-cgibs-26-2212-pdf-261223-212037.pdf": {
+    "titulo": "ATO CONJUNTO RFB/CGIBS Nº 26, DE 22 DE DEZEMBRO DE 2026",
+    "ementa": "",
+    "publicada": "23/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/23212129-minuta-ato-conjunto-rfb-cgibs-26-2212-pdf-261223-212037.pdf",
+    "secao": "atos-conjuntos",
+    "sha256": "398d89da7b13aa9d88ae3f75cd697040ed4f2efadd25ed9bde19ad9da7d25124",
+    "capturado_em": "2026-12-24"
+  },
+  "atos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf": {
+    "titulo": "ATO CONJUNTO RFB/CGIBS Nº 27, DE 22 DE DEZEMBRO DE 2026",
+    "ementa": "Altera o Ato Conjunto RFB/CGIBS nº 4, de 30 de julho de 2026, que estabelece as datas de início da obrigatoriedade de emissão dos documentos fiscais eletrônicos de que tratam os arts. 112 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.",
+    "publicada": "23/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf",
+    "secao": "atos-conjuntos",
+    "sha256": "5f6c71e0ef0fc5740e5d5e34fc5feb6bdc30a0e47eb2ec138d6fc37e0aac38ea",
+    "capturado_em": "2026-12-24"
   }
 }
