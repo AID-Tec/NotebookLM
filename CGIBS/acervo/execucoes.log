@@ -260,3 +260,12 @@ Internal Server Error
 2026-12-25 17:28:12 atos-conjuntos: 27 documento(s) listado(s).
 2026-12-25 17:28:47 atos-tecnicos-conjuntos: 16 documento(s) listado(s).
 2026-12-25 17:28:47 Sem novidades no acervo.
+2026-12-25 23:14:54 regulamentos: 4 documento(s) listado(s).
+2026-12-25 23:14:56 portarias: 15 documento(s) listado(s).
+2026-12-25 23:14:58 portarias-direx: 4 documento(s) listado(s).
+2026-12-25 23:15:00 portarias-conjuntas: 2 documento(s) listado(s).
+2026-12-25 23:15:38 atos-conjuntos: 27 documento(s) listado(s).
+2026-12-25 23:15:40 atos-tecnicos-conjuntos: 16 documento(s) listado(s).
+2026-12-25 23:15:40 Sem novidades no acervo.
+2026-12-25 23:16:10 API /ingest CGIBS-Legislacao-Vol01.md -> HTTP 503
+{"status":"invalida","erro":"Authentication expired or invalid. https://notebook.google.com/ served a signed-out page, and its sign-in check redirected to https://accounts.google.com/<redacted>\nRun 'notebooklm login' to re-authenticate."}
