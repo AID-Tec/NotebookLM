@@ -285,3 +285,10 @@ Internal Server Error
 2026-12-26 22:34:25 Sem novidades no acervo.
 2026-12-26 22:34:54 API /ingest CGIBS-Legislacao-Vol01.md -> HTTP 503
 {"status":"invalida","erro":"Authentication expired or invalid. https://notebook.google.com/ served a signed-out page, and its sign-in check redirected to https://accounts.google.com/<redacted>\nRun 'notebooklm login' to re-authenticate."}
+2026-12-27 17:13:51 regulamentos: 4 documento(s) listado(s).
+2026-12-27 17:13:53 portarias: 15 documento(s) listado(s).
+2026-12-27 17:13:55 portarias-direx: 4 documento(s) listado(s).
+2026-12-27 17:14:31 portarias-conjuntas: 2 documento(s) listado(s).
+2026-12-27 17:14:34 atos-conjuntos: 27 documento(s) listado(s).
+2026-12-27 17:15:10 atos-tecnicos-conjuntos: 16 documento(s) listado(s).
+2026-12-27 17:15:10 Sem novidades no acervo.
