@@ -30,6 +30,7 @@ CREATE TABLE IF NOT EXISTS credencial (
 CHAVE = "notebooklm"
 
 _ultimo_hash: str | None = None
+_versao_em_uso = "0"
 
 
 def url() -> str:
@@ -88,7 +89,12 @@ def carregar() -> tuple[str, str] | None:  # pragma: no cover - depende do banco
     return (linha[0], linha[1]) if linha else None
 
 
-def salvar(conteudo: str, versao: str | None = None) -> None:  # pragma: no cover
+def salvar(conteudo: str, versao: str) -> None:  # pragma: no cover - depende do banco real
+    """Grava a credencial, exceto se o banco já tiver uma versão mais nova.
+
+    No deploy, a instância antiga ainda roda por um tempo ao lado da nova e não
+    pode gravar os cookies velhos por cima.
+    """
     with _conectar() as conn, conn.cursor() as cur:
         cur.execute(
             """
@@ -96,17 +102,19 @@ def salvar(conteudo: str, versao: str | None = None) -> None:  # pragma: no cove
             VALUES (%s, %s, %s, now())
             ON CONFLICT (id) DO UPDATE
                SET conteudo = EXCLUDED.conteudo,
-                   versao = COALESCE(%s, credencial.versao),
+                   versao = EXCLUDED.versao,
                    atualizado_em = now()
+             WHERE credencial.versao <= EXCLUDED.versao
             """,
-            (CHAVE, conteudo, versao or versao_ambiente(), versao),
+            (CHAVE, conteudo, versao),
         )
 
 
 def restaurar_no_boot() -> None:
     """Coloca em disco a credencial mais nova entre banco e ambiente."""
-    global _ultimo_hash
+    global _ultimo_hash, _versao_em_uso
 
+    _versao_em_uso = versao_ambiente()
     conteudo_ambiente = (
         STORAGE_PATH.read_text(encoding="utf-8") if STORAGE_PATH.exists() else None
     )
@@ -123,13 +131,15 @@ def restaurar_no_boot() -> None:
         return
 
     escolhido, gravar = escolher(conteudo_ambiente, versao_ambiente(), registro)
+    if registro and not gravar:
+        _versao_em_uso = registro[1]
     if escolhido and escolhido != conteudo_ambiente:
         STORAGE_PATH.parent.mkdir(parents=True, exist_ok=True)
         STORAGE_PATH.write_text(escolhido, encoding="utf-8")
         logger.info("credencial restaurada do banco (%d bytes)", len(escolhido))
     if gravar and conteudo_ambiente:
         try:
-            salvar(conteudo_ambiente)
+            salvar(conteudo_ambiente, _versao_em_uso)
             logger.info("credencial do ambiente gravada no banco")
         except Exception as exc:  # noqa: BLE001
             logger.warning("falha ao gravar credencial inicial: %s", exc)
@@ -147,7 +157,7 @@ def sincronizar_se_mudou() -> None:
     if atual == _ultimo_hash:
         return
     try:
-        salvar(conteudo)
+        salvar(conteudo, _versao_em_uso)
         _ultimo_hash = atual
         logger.info("cookies rotacionados persistidos no banco")
     except Exception as exc:  # noqa: BLE001

@@ -5,8 +5,15 @@ Datas em `AAAA-MM-DD`.
 
 ## [Não versionado]
 
+### Corrigido
+
+- A sessão renovada pelo Google não é mais trocada pela credencial original a cada
+  pedido nem a cada reinício.
+- Durante o deploy, a instância antiga não apaga mais a credencial nova no banco.
+
 ### Adicionado
 
+- Renovação da sessão ao iniciar e a cada 10 min.
 - Interface web em `/` (mobile-first): destinos, pergunta, resposta com citações
   e aviso de fontes/vagas. Login por chave na versão hospedada.
 - `scripts/ui_local.py`: interface local com o token injetado no repasse, para

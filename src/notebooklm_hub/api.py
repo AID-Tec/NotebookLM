@@ -36,6 +36,35 @@ logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(messag
 TAMANHO_MAXIMO_INGESTAO = 60 * 1024 * 1024
 MAX_ARQUIVOS_INGESTAO = 25
 
+# O Google troca parte dos cookies a cada 10 min e recusa os antigos em horas.
+INTERVALO_RENOVACAO = 600
+INTERVALO_SESSAO_CAIDA = 3600  # só um login novo resolve, e ele reinicia o serviço
+
+
+async def renovar_sessao() -> int:
+    """Usa a sessão uma vez, para o motor renová-la, e guarda o resultado.
+
+    Devolve quantos segundos esperar até a próxima vez.
+    """
+    log = logging.getLogger(__name__)
+    try:
+        async with open_engine() as engine:
+            await engine.list_notebooks()
+        await asyncio.to_thread(db.sincronizar_se_mudou)
+    except AuthError:
+        log.warning("renovacao: sessao do Google invalida, precisa de login novo")
+        return INTERVALO_SESSAO_CAIDA
+    except Exception as exc:  # noqa: BLE001 - a renovação nunca derruba o hub
+        log.warning("renovacao falhou: %s", type(exc).__name__)
+        return INTERVALO_RENOVACAO
+    log.info("renovacao: sessao em uso e guardada")
+    return INTERVALO_RENOVACAO
+
+
+async def _manter_sessao() -> None:
+    while True:
+        await asyncio.sleep(await renovar_sessao())
+
 
 @asynccontextmanager
 async def _lifespan(_: FastAPI) -> AsyncIterator[None]:
@@ -47,7 +76,13 @@ async def _lifespan(_: FastAPI) -> AsyncIterator[None]:
         STORAGE_PATH.exists(),
         db.ativo(),
     )
+    # Só na nuvem: no PC a credencial é do próprio dono e o CLI já a renova.
+    tarefa = (
+        asyncio.create_task(_manter_sessao()) if os.environ.get("NOTEBOOKLM_AUTH_B64") else None
+    )
     yield
+    if tarefa:
+        tarefa.cancel()
 
 
 app = FastAPI(title="NotebookLM Hub", version=__version__, lifespan=_lifespan)

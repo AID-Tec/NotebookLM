@@ -15,6 +15,8 @@ NOTEBOOKLM_HOME = DADOS / "notebooklm"
 REGISTRY_PATH = PROJECT_ROOT / "notebooks.yaml"
 STORAGE_PATH = NOTEBOOKLM_HOME / "profiles" / "default" / "storage_state.json"
 
+_materializada = False
+
 
 def registry_path() -> Path:
     """Registro efetivo: ``HUB_REGISTRY`` vence o arquivo do projeto."""
@@ -39,13 +41,21 @@ def _materialize_credentials() -> None:
     Na nuvem não há disco persistente: o ``storage_state`` e o ``master_token``
     chegam por variável de ambiente e são gravados no perfil antes do primeiro
     uso. Sem o arquivo do master token, o motor não consegue reemitir cookies.
+
+    Só uma vez por processo: depois disso o arquivo tem os cookies que o Google
+    renovou, e regravar a credencial original por cima derruba a sessão.
     """
+    global _materializada
+
+    if _materializada:
+        return
     auth_json = _env_value("NOTEBOOKLM_AUTH_JSON", "NOTEBOOKLM_AUTH_B64")
     if not auth_json:
         logger.debug("sem NOTEBOOKLM_AUTH_JSON/B64: usando credencial já em disco")
         return
     STORAGE_PATH.parent.mkdir(parents=True, exist_ok=True)
     STORAGE_PATH.write_text(auth_json, encoding="utf-8")
+    _materializada = True
 
     master_json = _env_value(
         "NOTEBOOKLM_MASTER_TOKEN_JSON", "NOTEBOOKLM_MASTER_TOKEN_B64"

@@ -2,10 +2,21 @@
 
 > Ler no início da sessão; atualizar no fim.
 
-**Atualizado em:** 2026-12-10
+**Atualizado em:** 2026-12-29
 
 ## Estado atual
 
+- **2026-12-29, sessão que caía sozinha**: corrigidos dois defeitos que faziam o hub
+  voltar à credencial original (a cada pedido e a cada reinício). Agora ele renova a
+  sessão ao iniciar e a cada 10 min (`renovar_sessao` em `api.py`). Não está provado
+  que era a única causa: acompanhar o `vigia-credencial.yml` por alguns dias. Se
+  ainda cair, avaliar o PC enviar a credencial renovada.
+- **CobrancaAnDes** usa o hub na Ajuda (notebook AnDesCOB).
+- **Não aumentar o keep-alive**: as 750 h grátis do Render são da conta inteira e
+  outro serviço usa quase todas. Ao dormir, o hub guarda a sessão no banco e a renova
+  quando acorda.
+- `notebooklm auth check --test` no PC pode criar uma sessão nova pelo
+  `master_token.json`: não serve para saber se a credencial da nuvem ainda vale.
 - **Produção**: `https://notebooklm-hub.onrender.com` responde `/health`. A sessão
   da conta dedicada `notebooklmtoolagent@gmail.com` foi **renovada** a partir da
   sessão local válida e aplicada no Render em 2026-12-10, e de novo em
@@ -63,7 +74,7 @@
 - **Segredos rotacionados** em 2026-12-10: `HUB_API_TOKEN` (Render, segredo do
   GitHub e `dados/hub_api_token.txt`) e senha do Neon (`DATABASE_URL` no Render,
   deploy refeito).
-- Testes: 61 passando. `ruff check src` e `ruff check scripts` limpos.
+- Testes: 67 passando. `ruff check src` e `ruff check scripts` limpos.
 - Repositório: `https://github.com/AID-Tec/NotebookLM` (público), branch `main`.
 - `AGENTS.md` completo, com commit próprio. Histórico do repositório limpo do
   arquivo que continha o token antigo (backup em `dados/`).
