@@ -20,7 +20,11 @@
   guardar o `master_token.json` e recriar a sessão quando ela vence (`docs/installation.md`
   seção D e ADR-0023 do projeto original). Contraria a regra 1 abaixo. A falha de
   2026-12-08 teve a mesma sessão em uso no PC e na nuvem, e o token do PC segue válido em
-  2026-12-29: a causa registrada na época pode não ser a certa. Só com aprovação.
+  2026-12-29: a causa registrada na época pode não ser a certa.
+  **O dono decidiu em 2026-12-29: ativar só se a sessão cair de novo.** O código está
+  pronto e testado (72 testes) no branch local `reserva-login`, sem publicar. Para ativar:
+  unir o branch, publicar, colocar `NOTEBOOKLM_MASTER_TOKEN_B64` no Render e provar com
+  `POST /auth/recriar`, que devolve a sessão anterior se o Google recusar.
 - **CobrancaAnDes** usa o hub na Ajuda (notebook AnDesCOB).
 - **Não aumentar o keep-alive**: as 750 h grátis do Render são da conta inteira e
   outro serviço usa quase todas. Ao dormir, o hub guarda a sessão no banco e a renova
