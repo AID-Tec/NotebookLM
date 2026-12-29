@@ -107,7 +107,7 @@ Global rules (`~/.config/opencode/AGENTS.md`) also apply. This file wins on conf
 
 ### 11. Business and content rules (optional)
 <!-- PT: 11. Regras de negócio e conteúdo (opcional) -->
-- Locked rules (tone, CTA, what must never be disclosed, proof requirements): nunca revelar valores de segredo; a nuvem recebe só cookies, nunca o master token; a mesma credencial não pode ser usada no PC e na nuvem ao mesmo tempo; toda resposta do agente precisa de fonte citada.
+- Locked rules (tone, CTA, what must never be disclosed, proof requirements): nunca revelar valores de segredo; o master token só existe no cofre do Render e em `dados/` no PC, nunca em outro lugar, log ou Git; a mesma sessão (cookies) não pode ser usada no PC e na nuvem ao mesmo tempo; toda resposta do agente precisa de fonte citada.
 <!-- PT: Regras travadas (tom, CTA, o que nunca divulgar, exigência de provas): lista. -->
 - Forbidden/required terms: nunca afirmar que o limite de 50 fontes por notebook foi removido ou burlado (a estratégia é distribuir em mais notebooks); nunca prometer login automatizado do Google; sempre citar a fonte.
 <!-- PT: Termos proibidos ou obrigatórios: lista. -->
