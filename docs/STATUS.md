@@ -16,15 +16,12 @@
   `storage_state.json` do PC: não usar o CLI no PC com ela, porque duas cópias em uso ao
   mesmo tempo se derrubam. Para usar o PC, criar antes uma sessão própria
   (`notebooklm login --master-token-refresh`).
-- **Proposta em aberto (decisão do dono)**: o `notebooklm-py` recomenda, para servidor,
-  guardar o `master_token.json` e recriar a sessão quando ela vence (`docs/installation.md`
-  seção D e ADR-0023 do projeto original). Contraria a regra 1 abaixo. A falha de
-  2026-12-08 teve a mesma sessão em uso no PC e na nuvem, e o token do PC segue válido em
-  2026-12-29: a causa registrada na época pode não ser a certa.
-  **Decisão do dono em 2026-12-29:** a rotina que recria a sessão fica no servidor, não no
-  PC, e só age se a sessão cair. O código está publicado e inerte até existir
-  `NOTEBOOKLM_MASTER_TOKEN_B64` no Render. Prova: `POST /auth/recriar`, que devolve a
-  sessão anterior se o Google recusar.
+- **Login de reserva ligado em 2026-12-29** (decisão do dono): `NOTEBOOKLM_MASTER_TOKEN_B64`
+  no Render, como o `notebooklm-py` recomenda para servidor. O motor recria a sessão
+  sozinho quando ela vence. Provado em produção: `POST /auth/recriar` respondeu `ok` com
+  3 notebooks. Ainda não aconteceu uma queda real para ver a recriação automática.
+  Para cancelar a chave: remover o dispositivo na segurança da conta Google dedicada
+  (trocar a senha não basta) e apagar a variável no Render.
 - **CobrancaAnDes** usa o hub na Ajuda (notebook AnDesCOB).
 - **Não aumentar o keep-alive**: as 750 h grátis do Render são da conta inteira e
   outro serviço usa quase todas. Ao dormir, o hub guarda a sessão no banco e a renova
@@ -88,15 +85,15 @@
 - **Segredos rotacionados** em 2026-12-10: `HUB_API_TOKEN` (Render, segredo do
   GitHub e `dados/hub_api_token.txt`) e senha do Neon (`DATABASE_URL` no Render,
   deploy refeito).
-- Testes: 67 passando. `ruff check src` e `ruff check scripts` limpos.
+- Testes: 72 passando. `ruff check src` e `ruff check scripts` limpos.
 - Repositório: `https://github.com/AID-Tec/NotebookLM` (público), branch `main`.
 - `AGENTS.md` completo, com commit próprio. Histórico do repositório limpo do
   arquivo que continha o token antigo (backup em `dados/`).
 
 ## Regras que não podem ser quebradas
 
-1. A nuvem recebe **só cookies** (`NOTEBOOKLM_AUTH_B64`), nunca o master token:
-   o Google rejeita a reemissão de outro IP e revoga a sessão inteira.
+1. O master token fica **só no cofre do Render e em `dados/` no PC**. Ele abre a conta
+   Google dedicada inteira. (Até 2026-12-29 a regra era nunca enviá-lo à nuvem.)
 2. Não usar a mesma credencial no PC e na nuvem ao mesmo tempo.
 3. Ao subir credencial nova, atualizar também `NOTEBOOKLM_AUTH_VERSAO` — é o que
    faz o ambiente vencer o banco.
