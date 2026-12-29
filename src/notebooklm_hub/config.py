@@ -15,6 +15,8 @@ NOTEBOOKLM_HOME = DADOS / "notebooklm"
 REGISTRY_PATH = PROJECT_ROOT / "notebooks.yaml"
 STORAGE_PATH = NOTEBOOKLM_HOME / "profiles" / "default" / "storage_state.json"
 
+MASTER_PATH = STORAGE_PATH.parent / "master_token.json"
+
 _materializada = False
 
 
@@ -61,14 +63,13 @@ def _materialize_credentials() -> None:
         "NOTEBOOKLM_MASTER_TOKEN_JSON", "NOTEBOOKLM_MASTER_TOKEN_B64"
     )
     if master_json:
-        (STORAGE_PATH.parent / "master_token.json").write_text(master_json, encoding="utf-8")
+        MASTER_PATH.write_text(master_json, encoding="utf-8")
+        MASTER_PATH.chmod(0o600)
 
     logger.info(
         "credenciais materializadas: storage=%d bytes, master=%d bytes em %s",
         STORAGE_PATH.stat().st_size,
-        (STORAGE_PATH.parent / "master_token.json").stat().st_size
-        if (STORAGE_PATH.parent / "master_token.json").exists()
-        else 0,
+        MASTER_PATH.stat().st_size if MASTER_PATH.exists() else 0,
         STORAGE_PATH.parent,
     )
 
