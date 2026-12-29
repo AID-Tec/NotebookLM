@@ -22,6 +22,8 @@
   3 notebooks. Ainda não aconteceu uma queda real para ver a recriação automática.
   Para cancelar a chave: remover o dispositivo na segurança da conta Google dedicada
   (trocar a senha não basta) e apagar a variável no Render.
+- **Limite de horas do Render:** decidido em 2026-12-29 ficar no Render e testar. Se o
+  serviço parar por falta de horas, seguir `docs/PLANO-RAILWAY.md`.
 - **CobrancaAnDes** usa o hub na Ajuda (notebook AnDesCOB).
 - **Não aumentar o keep-alive**: as 750 h grátis do Render são da conta inteira e
   outro serviço usa quase todas. Ao dormir, o hub guarda a sessão no banco e a renova
