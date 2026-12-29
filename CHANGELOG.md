@@ -14,6 +14,7 @@ Datas em `AAAA-MM-DD`.
 ### Adicionado
 
 - Renovação da sessão ao iniciar e a cada 10 min.
+- Login de reserva opcional (`NOTEBOOKLM_MASTER_TOKEN_B64`) e `POST /auth/recriar` para prová-lo.
 - Interface web em `/` (mobile-first): destinos, pergunta, resposta com citações
   e aviso de fontes/vagas. Login por chave na versão hospedada.
 - `scripts/ui_local.py`: interface local com o token injetado no repasse, para
