@@ -11,6 +11,16 @@
   sessão ao iniciar e a cada 10 min (`renovar_sessao` em `api.py`). Não está provado
   que era a única causa: acompanhar o `vigia-credencial.yml` por alguns dias. Se
   ainda cair, avaliar o PC enviar a credencial renovada.
+- **Credencial aplicada em 2026-12-29** (`NOTEBOOKLM_AUTH_VERSAO=2026-12-29T10:24:43Z`):
+  `/auth/check` ok, manual do AnDesCOB trocado e 6 perguntas respondidas. Ela é cópia do
+  `storage_state.json` do PC: não usar o CLI no PC com ela, porque duas cópias em uso ao
+  mesmo tempo se derrubam. Para usar o PC, criar antes uma sessão própria
+  (`notebooklm login --master-token-refresh`).
+- **Proposta em aberto (decisão do dono)**: o `notebooklm-py` recomenda, para servidor,
+  guardar o `master_token.json` e recriar a sessão quando ela vence (`docs/installation.md`
+  seção D e ADR-0023 do projeto original). Contraria a regra 1 abaixo. A falha de
+  2026-12-08 teve a mesma sessão em uso no PC e na nuvem, e o token do PC segue válido em
+  2026-12-29: a causa registrada na época pode não ser a certa. Só com aprovação.
 - **CobrancaAnDes** usa o hub na Ajuda (notebook AnDesCOB).
 - **Não aumentar o keep-alive**: as 750 h grátis do Render são da conta inteira e
   outro serviço usa quase todas. Ao dormir, o hub guarda a sessão no banco e a renova
