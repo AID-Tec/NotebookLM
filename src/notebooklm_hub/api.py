@@ -12,11 +12,12 @@ from pathlib import Path
 
 from fastapi import FastAPI, File, Form, Header, HTTPException, Request, UploadFile
 from fastapi.responses import HTMLResponse, JSONResponse
+from notebooklm.auth import MasterTokenError, master_token_remint
 from notebooklm.exceptions import AuthError
 from pydantic import BaseModel, Field
 
 from . import __version__, db
-from .config import STORAGE_PATH, prepare_environment, registry_path
+from .config import MASTER_PATH, STORAGE_PATH, prepare_environment, registry_path
 from .engine import open_engine
 from .ingest import (
     aplicar,
@@ -238,6 +239,34 @@ async def auth_check(
         return JSONResponse(
             status_code=503,
             content={"status": "invalida", "erro": str(exc)[:300]},
+        )
+    return JSONResponse(status_code=200, content={"status": "ok", "notebooks": len(infos)})
+
+
+@app.post("/auth/recriar")
+async def auth_recriar(
+    x_hub_token: str | None = Header(default=None),
+) -> JSONResponse:
+    """Cria uma sessão nova com o login de reserva (``master_token.json``).
+
+    O motor já faz isso sozinho quando a sessão vence; aqui é para provar que a
+    reserva funciona. Se o Google recusar, a sessão que estava em uso volta.
+    """
+    _check_token(x_hub_token)
+    prepare_environment()
+    if not MASTER_PATH.exists():
+        raise HTTPException(status_code=409, detail="login de reserva não configurado")
+    anterior = STORAGE_PATH.read_text(encoding="utf-8") if STORAGE_PATH.exists() else None
+    try:
+        await master_token_remint(STORAGE_PATH)
+        async with open_engine() as engine:
+            infos = await engine.list_notebooks()
+    except Exception as exc:  # noqa: BLE001 - qualquer falha devolve a sessão anterior
+        if anterior is not None:
+            STORAGE_PATH.write_text(anterior, encoding="utf-8")
+        detalhe = str(exc) if isinstance(exc, MasterTokenError | AuthError) else type(exc).__name__
+        return JSONResponse(
+            status_code=503, content={"status": "recusada", "erro": detalhe[:300]}
         )
     return JSONResponse(status_code=200, content={"status": "ok", "notebooks": len(infos)})
 

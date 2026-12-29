@@ -6,6 +6,8 @@ import asyncio
 import base64
 
 import pytest
+from fastapi.testclient import TestClient
+from notebooklm.auth import MasterTokenError
 from notebooklm.exceptions import AuthError
 
 from . import api, config, db
@@ -120,3 +122,59 @@ def test_renovacao_usa_a_sessao_e_guarda(monkeypatch, erro, espera):
     assert asyncio.run(api.renovar_sessao()) == espera
     assert motor.usos == 1
     assert guardou == ([] if erro else [1])
+
+
+@pytest.fixture
+def reserva(monkeypatch: pytest.MonkeyPatch, tmp_path):
+    sessao, chave = tmp_path / "storage_state.json", tmp_path / "master_token.json"
+    sessao.write_text("em uso", encoding="utf-8")
+    chave.write_text("{}", encoding="utf-8")
+    monkeypatch.setenv("HUB_API_TOKEN", "t")
+    monkeypatch.delenv("DATABASE_URL", raising=False)
+    monkeypatch.setattr(api, "prepare_environment", lambda: None)
+    monkeypatch.setattr(api, "STORAGE_PATH", sessao)
+    monkeypatch.setattr(api, "MASTER_PATH", chave)
+
+    def recriar(erro_da_chave=None, erro_da_sessao=None):
+        async def remint(caminho):
+            if erro_da_chave:
+                raise erro_da_chave
+            caminho.write_text("recriada", encoding="utf-8")
+
+        monkeypatch.setattr(api, "master_token_remint", remint)
+        monkeypatch.setattr(api, "open_engine", Motor(erro_da_sessao))
+        return TestClient(api.app).post("/auth/recriar", headers={"x-hub-token": "t"})
+
+    return sessao, chave, recriar
+
+
+def test_reserva_cria_sessao_nova(reserva):
+    sessao, _, recriar = reserva
+    assert recriar().json() == {"status": "ok", "notebooks": 0}
+    assert sessao.read_text(encoding="utf-8") == "recriada"
+
+
+@pytest.mark.parametrize(
+    "falha",
+    [{"erro_da_chave": MasterTokenError("recusada")}, {"erro_da_sessao": AuthError("deslogada")}],
+)
+def test_reserva_recusada_devolve_a_sessao_em_uso(reserva, falha):
+    sessao, _, recriar = reserva
+    assert recriar(**falha).status_code == 503
+    assert sessao.read_text(encoding="utf-8") == "em uso"
+
+
+def test_reserva_exige_chave_do_hub_e_configuracao(reserva):
+    _, chave, recriar = reserva
+    chave.unlink()
+    assert recriar().status_code == 409
+    assert TestClient(api.app).post("/auth/recriar").status_code == 401
+
+
+def test_chave_de_reserva_vai_para_o_disco_ao_iniciar(nuvem, monkeypatch, tmp_path):
+    _, _, subir = nuvem
+    chave = tmp_path / "perfil" / "master_token.json"
+    monkeypatch.setattr(config, "MASTER_PATH", chave)
+    monkeypatch.setenv("NOTEBOOKLM_MASTER_TOKEN_B64", base64.b64encode(b"reserva").decode())
+    subir("original", "2026-12-29")
+    assert chave.read_text(encoding="utf-8") == "reserva"
