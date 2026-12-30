@@ -214,5 +214,23 @@
     "sha256": "56e838f67afefc7d0f4983b37abd0f9fd67bd628179fbb25c02780ebdd28b505",
     "capturado_em": "2026-12-10",
     "volume": 1
+  },
+  "https://cgibs.gov.br/upload/arquivos/202612/30132808-resolucao-cgibs-25-2026-remuneracao-261230-132458.pdf": {
+    "titulo": "RESOLUÇÃO CGIBS Nº 25, DE 30 DE DEZEMBRO DE 2026",
+    "ementa": "Institui as vantagens remuneratórias dos membros do Conselho Superior e dos servidores de carreira cedidos ao Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS.",
+    "publicada": "30/11/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/30132808-resolucao-cgibs-25-2026-remuneracao-261230-132458.pdf",
+    "sha256": "93e33e95f5802cdc1e651f835f92458e40219ba4eaa443ac8fbc0658a92373a0",
+    "capturado_em": "2026-12-30",
+    "volume": 1
+  },
+  "https://cgibs.gov.br/upload/arquivos/202612/30132807-resolucao-26-2026-diarias-1-261230-132511.pdf": {
+    "titulo": "RESOLUÇÃO CGIBS Nº 26, DE 30 DE DEZEMBRO DE 2026",
+    "ementa": "Regulamenta a concessão de diárias, passagens e transporte aos membros do Conselho Superior, ao Corregedor-Geral, ao Auditor Interno-Geral, aos Diretores, aos servidores públicos e aos empregados públicos do CGIBS.",
+    "publicada": "30/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/30132807-resolucao-26-2026-diarias-1-261230-132511.pdf",
+    "sha256": "f04a3029a5a59f0fa5ba26b8e4b5d5d01689e7d72d60c68a35c337fb61d8907d",
+    "capturado_em": "2026-12-30",
+    "volume": 1
   }
 }

@@ -611,5 +611,23 @@
     "secao": "atos-conjuntos",
     "sha256": "5f6c71e0ef0fc5740e5d5e34fc5feb6bdc30a0e47eb2ec138d6fc37e0aac38ea",
     "capturado_em": "2026-12-24"
+  },
+  "atos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf": {
+    "titulo": "ATO CONJUNTO RFB/CGIBS Nº 28, DE 29 DE DEZEMBRO DE 2026.",
+    "ementa": "Estende ao período de 1º de janeiro a 28 de fevereiro de 2027 a aplicação do Ato Conjunto RFB/CGIBS nº 5, de 12 de agosto de 2026, que regulamenta o Programa Nacional de Conformidade Tributária.",
+    "publicada": "29/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf",
+    "secao": "atos-conjuntos",
+    "sha256": "bb3566f200753e251119cb0eb0a519fe4c87b5826b30fbbac0ad853cd165644a",
+    "capturado_em": "2026-12-30"
+  },
+  "atos-conjuntos|https://cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf": {
+    "titulo": "ATO CONJUNTO RFB/CGIBS Nº 29, DE 29 DE DEZEMBRO DE 2026",
+    "ementa": "Dispõe sobre as alíquotas da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS aplicáveis no ano-calendário de 2027 para as operações que especifica.",
+    "publicada": "29/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf",
+    "secao": "atos-conjuntos",
+    "sha256": "d4cd95924465bbd3b34b834c5cc10b6192087bf9b96a0f55fd4766ad2413ed95",
+    "capturado_em": "2026-12-30"
   }
 }
