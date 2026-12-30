@@ -39,7 +39,7 @@ TEXTOS = PASTA / "textos"
 PDFS = PASTA / "pdfs"
 LOG = PASTA / "execucoes.log"
 
-HUB_API_PADRAO = "https://notebooklm-hub.onrender.com"
+HUB_API_PADRAO = "https://notebooklm-hub-production.up.railway.app"
 DESTINO = os.environ.get("HUB_DESTINO", "reforma-tributaria")
 SALVAR_PDFS = os.environ.get("CGIBS_SALVAR_PDFS", "1") != "0"
 UA = {"User-Agent": "Mozilla/5.0 (rotina-acervo-cgibs)"}

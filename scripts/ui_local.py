@@ -22,7 +22,7 @@ from urllib.request import Request, urlopen
 RAIZ = Path(__file__).resolve().parents[1]
 PAGINA = RAIZ / "src" / "notebooklm_hub" / "static" / "index.html"
 COFRE = RAIZ / "dados" / "hub_api_token.txt"
-API = os.environ.get("HUB_API_URL", "https://notebooklm-hub.onrender.com").rstrip("/")
+API = os.environ.get("HUB_API_URL", "https://notebooklm-hub-production.up.railway.app").rstrip("/")
 PREFIXOS_API = ("/notebooks", "/sources", "/auth/check")
 
 

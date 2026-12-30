@@ -45,7 +45,7 @@ TEXTOS = PASTA / "textos"             # texto extraido de cada PDF
 PDFS = PASTA / "pdfs"
 LOG = PASTA / "execucoes.log"
 HUB = Path(r"D:\AIDSoluções\tools\NotebookLM\.venv\Scripts\hub.exe")
-HUB_API_PADRAO = "https://notebooklm-hub.onrender.com"
+HUB_API_PADRAO = "https://notebooklm-hub-production.up.railway.app"
 DESTINO = os.environ.get("HUB_DESTINO", "reforma-tributaria")
 SALVAR_PDFS = os.environ.get("CGIBS_SALVAR_PDFS", "1") != "0"  # no GitHub: 0 (repo leve)
 UA = {"User-Agent": "Mozilla/5.0 (rotina-resolucoes-cgibs)"}

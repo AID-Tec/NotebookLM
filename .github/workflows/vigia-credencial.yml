@@ -4,7 +4,7 @@ name: vigia-credencial
 # GitHub manda e-mail para o dono do repositório. Assim o refazer-login só
 # acontece quando realmente precisa.
 #
-# Rodar depois do keepalive (minuto 17) evita pegar o cold start do Render.
+# O hub dorme sem uso; o tempo limite de 180 s cobre o acordar.
 
 on:
   schedule:
@@ -30,7 +30,7 @@ jobs:
           body=$(mktemp)
           code=$(curl -sS -o "$body" -w '%{http_code}' --max-time 180 \
             -H "x-hub-token: $HUB_API_TOKEN" \
-            https://notebooklm-hub.onrender.com/auth/check || true)
+            https://notebooklm-hub-production.up.railway.app/auth/check || true)
           echo "HTTP $code"
           cat "$body"
           if [ "$code" != "200" ]; then

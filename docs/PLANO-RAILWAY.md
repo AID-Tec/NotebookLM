@@ -1,8 +1,9 @@
 # Plano de troca: Render para Railway
 
 Situação em 2026-12-30: **em andamento**. O Render suspendeu o serviço por falta de horas
-em 2026-12-29 à noite. A conta do Railway está vazia (há projeto livre). Passo 2 feito
-(`HUB_DORME=1`). Falta o dono ligar o GitHub e autorizar a chave mestra no cofre do Railway.
+em 2026-12-29 à noite. A conta do Railway está vazia (há projeto livre). Passos 1 a 5
+feitos: serviço no ar, login do Google aceito. Faltam uma pergunta real, publicar a Cobrança
+com o endereço novo, achar o endereço usado pela Reforma e manter o Render suspenso.
 
 ## Quando usar
 

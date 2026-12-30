@@ -1,11 +1,9 @@
 name: keepalive
 
-# Mantém o serviço free acordado (o Render dorme após ~15 min sem tráfego).
-# Roda a cada 10 minutos e não consome segredo nenhum: /health é público.
+# Só à mão. No Railway o hub deve dormir sem uso: acordá-lo de tempos em tempos
+# gasta a cota grátis. /health é público e não consome segredo nenhum.
 
 on:
-  schedule:
-    - cron: "*/10 * * * *"
   workflow_dispatch:
 
 permissions: {}
@@ -20,7 +18,7 @@ jobs:
           set -euo pipefail
           for i in 1 2 3; do
             code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 90 \
-              https://notebooklm-hub.onrender.com/health || true)
+              https://notebooklm-hub-production.up.railway.app/health || true)
             echo "tentativa $i: HTTP $code"
             if [ "$code" = "200" ]; then exit 0; fi
             sleep 20

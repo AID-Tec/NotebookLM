@@ -30,7 +30,10 @@
   quando acorda.
 - `notebooklm auth check --test` no PC pode criar uma sessão nova pelo
   `master_token.json`: não serve para saber se a credencial da nuvem ainda vale.
-- **Produção**: `https://notebooklm-hub.onrender.com` responde `/health`. A sessão
+- **Produção desde 2026-12-30**: `https://notebooklm-hub-production.up.railway.app` (Railway, teste de 30 dias; depois escolher o
+  plano Free). Render suspenso por horas até 2027-01-01: mantê-lo suspenso, porque a
+  sessão não pode rodar nos dois. Falta uma pergunta real pelo site da Cobrança.
+- **Histórico (Render)**: `https://notebooklm-hub.onrender.com` respondia `/health`. A sessão
   da conta dedicada `notebooklmtoolagent@gmail.com` foi **renovada** a partir da
   sessão local válida e aplicada no Render em 2026-12-10, e de novo em
   2026-12-16 (`NOTEBOOKLM_AUTH_VERSAO=2026-12-16T20:28:42Z`); `/auth/check`

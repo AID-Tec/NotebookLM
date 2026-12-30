@@ -63,7 +63,7 @@ Global rules (`~/.config/opencode/AGENTS.md`) also apply. This file wins on conf
 <!-- PT: O projeto NÃO faz: lista. -->
 - Users and access: dono como admin (CLI e API com token). Clientes entram só na F4, pelo portal com login multi-tenant.
 <!-- PT: Usuários e acesso: só o dono, equipe ou clientes; precisa de login? quem é o admin? -->
-- Coverage and platform: Brasil; CLI no Windows (PC do dono) e API HTTP na nuvem (Render free), com Postgres Neon.
+- Coverage and platform: Brasil; CLI no Windows (PC do dono) e API HTTP na nuvem (Railway grátis), com Postgres Neon.
 <!-- PT: Abrangência e plataforma: cidade, Brasil ou outra; web, Windows ou linha de comando. -->
 
 ### 6. Data and privacy
@@ -84,7 +84,7 @@ Global rules (`~/.config/opencode/AGENTS.md`) also apply. This file wins on conf
 
 ### 8. Stack and commands
 <!-- PT: 8. Stack e comandos -->
-- Stack: Python 3.12+ (3.14 no PC), `notebooklm-py` 0.8.7, Typer, PyYAML, FastAPI/Uvicorn, psycopg; testes com pytest e lint com ruff. Nuvem: Render free + Postgres Neon free; rotinas em GitHub Actions. Do not switch without approval.
+- Stack: Python 3.12+ (3.14 no PC), `notebooklm-py` 0.8.7, Typer, PyYAML, FastAPI/Uvicorn, psycopg; testes com pytest e lint com ruff. Nuvem: Railway grátis (`Dockerfile`) + Postgres Neon free; rotinas em GitHub Actions. Do not switch without approval.
 <!-- PT: Stack: a definida, ou "não definida: escolher pela regra global 9 após a entrevista". Não trocar sem aprovação. -->
 - Commands: `docs/COMANDOS.md` (filled by the AI with commands that already exist; the owner may edit). Never guess a command.
 <!-- PT: Comandos: docs/COMANDOS.md (preenchido pela IA só com comandos que já existem; o dono pode editar). Nunca chutar comando. -->
@@ -100,21 +100,21 @@ Global rules (`~/.config/opencode/AGENTS.md`) also apply. This file wins on conf
 
 ### 10. Autonomy
 <!-- PT: 10. Autonomia -->
-- The AI may act alone and report afterwards: criar e editar arquivos dentro da pasta, rodar testes e lint, instalar dependências no `.venv`, gerar documentação, rodar o hub localmente, consultar em leitura o Neon (SQL de SELECT) e os logs/deploys do Render, disparar os workflows de verificação (keepalive e vigia).
+- The AI may act alone and report afterwards: criar e editar arquivos dentro da pasta, rodar testes e lint, instalar dependências no `.venv`, gerar documentação, rodar o hub localmente, consultar em leitura o Neon (SQL de SELECT) e os logs/deploys do Railway, disparar os workflows de verificação (keepalive e vigia).
 <!-- PT: A IA pode agir sozinha e avisar depois: lista de ações seguras e repetíveis. -->
 - Always ask first: push (autorizado após validação: testes e ruff verdes), deleting files, schema or locked-rule changes, paid services, production actions, anything outside the folder.
 <!-- PT: Sempre perguntar antes: push (ou "push autorizado após validação"), apagar arquivos, mudar schema ou regras travadas, serviços pagos, ações em produção, qualquer coisa fora da pasta. -->
 
 ### 11. Business and content rules (optional)
 <!-- PT: 11. Regras de negócio e conteúdo (opcional) -->
-- Locked rules (tone, CTA, what must never be disclosed, proof requirements): nunca revelar valores de segredo; o master token só existe no cofre do Render e em `dados/` no PC, nunca em outro lugar, log ou Git; a mesma sessão (cookies) não pode ser usada no PC e na nuvem ao mesmo tempo; toda resposta do agente precisa de fonte citada.
+- Locked rules (tone, CTA, what must never be disclosed, proof requirements): nunca revelar valores de segredo; o master token só existe no cofre do Railway, no do Render (suspenso) e em `dados/` no PC, nunca em outro lugar, log ou Git; a mesma sessão (cookies) não pode ser usada no PC e na nuvem ao mesmo tempo; toda resposta do agente precisa de fonte citada.
 <!-- PT: Regras travadas (tom, CTA, o que nunca divulgar, exigência de provas): lista. -->
 - Forbidden/required terms: nunca afirmar que o limite de 50 fontes por notebook foi removido ou burlado (a estratégia é distribuir em mais notebooks); nunca prometer login automatizado do Google; sempre citar a fonte.
 <!-- PT: Termos proibidos ou obrigatórios: lista. -->
 
 ### 12. Routines (optional)
 <!-- PT: 12. Rotinas (opcional) -->
-- Scheduled or automatic jobs: `keepalive.yml` a cada 10 min e `vigia-credencial.yml` a cada 6h, ambos em GitHub Actions; deploy automático no Render a cada push na `main`. Periodic updates: `docs/STATUS.md` a cada sessão; `docs/DECISOES.md` só acrescenta e é atualizado quando há decisão nova.
+- Scheduled or automatic jobs: `vigia-credencial.yml` a cada 6h em GitHub Actions (`keepalive.yml` só à mão); deploy automático no Railway a cada push na `main`. Periodic updates: `docs/STATUS.md` a cada sessão; `docs/DECISOES.md` só acrescenta e é atualizado quando há decisão nova.
 <!-- PT: Tarefas agendadas ou automáticas: o quê, quando, onde roda. Atualizações periódicas: frequência mínima, quem configura. -->
 
 ### 13. Documentation and status

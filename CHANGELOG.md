@@ -11,9 +11,13 @@ Datas em `AAAA-MM-DD`.
   pedido nem a cada reinício.
 - Durante o deploy, a instância antiga não apaga mais a credencial nova no banco.
 
+### Alterado
+
+- O hub passou do Render para o Railway; `keepalive.yml` não roda mais sozinho.
+
 ### Adicionado
 
-- `Dockerfile` e `railway.json`: montagem do serviço no Railway (o montador padrão perdia o `uvicorn`).
+- `Dockerfile`: montagem do serviço no Railway (o montador padrão perdia o `uvicorn`).
 - `HUB_DORME=1`: renova a sessão só ao acordar, para o serviço poder dormir no Railway.
 - Renovação da sessão ao iniciar e a cada 10 min.
 - Login de reserva opcional (`NOTEBOOKLM_MASTER_TOKEN_B64`) e `POST /auth/recriar` para prová-lo.
@@ -98,6 +102,10 @@ Datas em `AAAA-MM-DD`.
   oficial é `.github/workflows/cgibs-resolucoes.yml`.
 
 ## [0.1.0] — 2026-12-08
+
+### Alterado
+
+- O hub passou do Render para o Railway; `keepalive.yml` não roda mais sozinho.
 
 ### Adicionado
 

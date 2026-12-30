@@ -16,7 +16,7 @@ from mcp.server.mcpserver import MCPServer
 from .config import DADOS
 from .ingest import EXTENSOES_SUPORTADAS, coletar
 
-URL_PADRAO = "https://notebooklm-hub.onrender.com"
+URL_PADRAO = "https://notebooklm-hub-production.up.railway.app"
 LIMITE_ENVIO = 60 * 1024 * 1024
 TIMEOUT = httpx.Timeout(300.0, connect=30.0)
 

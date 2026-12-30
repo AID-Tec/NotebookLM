@@ -62,7 +62,7 @@ python -m venv .venv
 
 Ferramentas: `catalogo`, `consultar`, `fontes`, `ingerir`. O servidor fala só
 com a API HTTP; o token vem do ambiente ou, no PC, de
-`dados/hub_api_token.txt`. `HUB_API_URL` ausente usa a URL do Render.
+`dados/hub_api_token.txt`. `HUB_API_URL` ausente usa a URL do Railway.
 
 Configuração no cliente (`opencode.json` do projeto já tem esta entrada):
 
@@ -91,7 +91,7 @@ registrado em `opencode.json` deste projeto (criado com `opencode mcp add`).
 # abrir http://100.115.133.109:8787/
 ```
 
-A interface hospedada fica em `https://notebooklm-hub.onrender.com/` e pede a
+A interface hospedada fica em `https://notebooklm-hub-production.up.railway.app/` e pede a
 chave da API (a mesma de `dados/hub_api_token.txt`); ela fica só na aba do
 navegador.
 
@@ -148,7 +148,7 @@ curl.exe -s -X DELETE "http://127.0.0.1:8799/sources/<notebook_id>/<source_id>" 
 .\.venv\Scripts\python.exe scripts\export_cloud_credentials.py
 # imprime NOTEBOOKLM_AUTH_VERSAO=<timestamp> — use esse valor no passo 3
 
-# 3. no Render, atualizar NOTEBOOKLM_AUTH_B64 e NOTEBOOKLM_AUTH_VERSAO
+# 3. no Railway, atualizar NOTEBOOKLM_AUTH_B64 e NOTEBOOKLM_AUTH_VERSAO
 #    e reiniciar o serviço
 ```
 
@@ -172,13 +172,13 @@ SELECT id, versao, length(conteudo) AS bytes, atualizado_em FROM credencial;
 
 | Workflow | Quando | O que faz |
 | --- | --- | --- |
-| `keepalive.yml` | a cada 10 min | bate em `/health` para o Render free não dormir |
+| `keepalive.yml` | só à mão | bate em `/health` para acordar o hub |
 | `vigia-credencial.yml` | a cada 6h | chama `/auth/check`; se a sessão cair, o job falha e o GitHub avisa |
 | `cgibs-resolucoes.yml` | 08:00 e 16:00 (Brasília) | captura resoluções do CGIBS e envia/substitui o volume no notebook Reforma Tributária |
 
 O token usado pelo vigia fica no segredo `HUB_API_TOKEN` do repositório. Para
 trocar o token: gerar novo, gravar `dados/hub_api_token.txt`, atualizar a env var
-no Render e recriar o segredo do GitHub (cifrado com a chave pública do repo).
+no Railway e recriar o segredo do GitHub (cifrado com a chave pública do repo).
 
 ### Rotina CGIBS
 

@@ -19,7 +19,7 @@ Cada frente:
 3. junta tudo em **um documento de nome fixo**
    (`volumes/CGIBS-Resolucoes-Vol01.md` e `acervo/volumes/CGIBS-Legislacao-Vol01.md`);
 4. envia cada documento ao notebook "Reforma Tributária" pela API do hub
-   (`POST https://notebooklm-hub.onrender.com/ingest`) com `substituir=true`:
+   (`POST https://notebooklm-hub-production.up.railway.app/ingest`) com `substituir=true`:
    a versão nova **troca** a antiga e ocupa só 1 fonte por frente.
 
 O GitHub é só o agendador. A sessão do Google vive no Render, porque é presa ao

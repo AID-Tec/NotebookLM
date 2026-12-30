@@ -93,8 +93,8 @@ O workflow `.github/workflows/cgibs-resolucoes.yml` roda **duas vezes por dia**
 4. envia ao destino `reforma-tributaria` pela API do hub com `substituir=true`;
 5. commita estado, documento e log com `[skip render]`, sem redeployar o hub.
 
-O GitHub é só o agendador: a sessão do Google fica no Render, presa ao IP. O
-segredo `HUB_API_TOKEN` do repositório é o mesmo configurado no Render.
+O GitHub é só o agendador: a sessão do Google fica no Railway, no banco. O
+segredo `HUB_API_TOKEN` do repositório é o mesmo configurado no Railway.
 Detalhes e solução de problemas: `CGIBS/LEIAME.md` e `CGIBS/OPENCODE.md`.
 
 A mesma ideia será replicada, nesta ordem, para `regulamentos`, `portarias`,
@@ -124,7 +124,7 @@ hub mcp --listar
 O servidor está registrado em `opencode.json` deste projeto. No PC ele lê o
 token do cofre local (`dados/hub_api_token.txt`), então o cliente não carrega
 segredo. Fora do PC, use `HUB_API_TOKEN` no ambiente (e `HUB_API_URL` se o hub
-não for o do Render).
+não for o do Railway).
 
 Configuração equivalente:
 
@@ -147,7 +147,7 @@ Configuração equivalente:
 A mesma API serve uma página em `/` (mobile-first): escolha o destino, faça a
 pergunta e receba a resposta com as citações. Funciona em qualquer navegador.
 
-- **Hospedada**: `https://notebooklm-hub.onrender.com/` pede a chave de acesso
+- **Hospedada**: `https://notebooklm-hub-production.up.railway.app/` pede a chave de acesso
   (a mesma da API, em `dados/hub_api_token.txt`). A chave fica só na aba.
 - **No celular pela Tailscale**: o PC serve a página e injeta a chave no
   repasse, então o aparelho não guarda segredo:
@@ -259,7 +259,7 @@ notebooks:
   cofre do host — nunca em log, git ou chat.
 - Limite do plano gratuito: **50 fontes por notebook**, 100 notebooks. A
   ingestão distribui os documentos entre os notebooks do destino.
-- A nuvem está conectada: `https://notebooklm-hub.onrender.com` (Render free +
+- A nuvem está conectada: `https://notebooklm-hub-production.up.railway.app` (Railway grátis +
   Postgres Neon). A credencial rotacionada é persistida no banco; o PC e a nuvem
   nunca usam a mesma sessão ao mesmo tempo.
 
