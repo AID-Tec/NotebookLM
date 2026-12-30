@@ -63,8 +63,16 @@ async def renovar_sessao() -> int:
 
 
 async def _manter_sessao() -> None:
+    """Renova ao acordar e, onde o serviço fica ligado, de tempos em tempos.
+
+    ``HUB_DORME=1``: a hospedagem (Railway) só deixa dormir quem não gera tráfego
+    de saída, e a renovação periódica o manteria acordado, gastando a cota grátis.
+    """
     while True:
-        await asyncio.sleep(await renovar_sessao())
+        espera = await renovar_sessao()
+        if os.environ.get("HUB_DORME", "").strip() == "1":
+            return
+        await asyncio.sleep(espera)
 
 
 @asynccontextmanager

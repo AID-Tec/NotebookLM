@@ -1,7 +1,8 @@
 # Plano de troca: Render para Railway
 
-Situação em 2026-12-29: **não executado**. O dono decidiu ficar no Render e testar. Só
-trocar se o problema for o limite de horas do Render, e com a aprovação dele.
+Situação em 2026-12-30: **em andamento**. O Render suspendeu o serviço por falta de horas
+em 2026-12-29 à noite. A conta do Railway está vazia (há projeto livre). Passo 2 feito
+(`HUB_DORME=1`). Falta o dono ligar o GitHub e autorizar a chave mestra no cofre do Railway.
 
 ## Quando usar
 

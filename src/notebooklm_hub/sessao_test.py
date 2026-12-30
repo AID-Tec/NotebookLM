@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import asyncio
 import base64
+import contextlib
 
 import pytest
 from fastapi.testclient import TestClient
@@ -122,6 +123,23 @@ def test_renovacao_usa_a_sessao_e_guarda(monkeypatch, erro, espera):
     assert asyncio.run(api.renovar_sessao()) == espera
     assert motor.usos == 1
     assert guardou == ([] if erro else [1])
+
+
+@pytest.mark.parametrize(("dorme", "vezes"), [("1", 1), ("", 3)])
+def test_servico_que_dorme_renova_so_ao_acordar(monkeypatch, dorme, vezes):
+    usos = []
+
+    async def renovar() -> int:
+        usos.append(1)
+        if len(usos) == 3:
+            raise asyncio.CancelledError
+        return 0
+
+    monkeypatch.setenv("HUB_DORME", dorme)
+    monkeypatch.setattr(api, "renovar_sessao", renovar)
+    with contextlib.suppress(asyncio.CancelledError):
+        asyncio.run(api._manter_sessao())
+    assert len(usos) == vezes
 
 
 @pytest.fixture

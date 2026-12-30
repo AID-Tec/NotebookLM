@@ -13,6 +13,7 @@ Datas em `AAAA-MM-DD`.
 
 ### Adicionado
 
+- `HUB_DORME=1`: renova a sessão só ao acordar, para o serviço poder dormir no Railway.
 - Renovação da sessão ao iniciar e a cada 10 min.
 - Login de reserva opcional (`NOTEBOOKLM_MASTER_TOKEN_B64`) e `POST /auth/recriar` para prová-lo.
 - Interface web em `/` (mobile-first): destinos, pergunta, resposta com citações
