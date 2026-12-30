@@ -322,3 +322,23 @@ Internal Server Error
 2026-12-29 18:27:22 atos-conjuntos: 27 documento(s) listado(s).
 2026-12-29 18:27:25 atos-tecnicos-conjuntos: 16 documento(s) listado(s).
 2026-12-29 18:27:25 Sem novidades no acervo.
+2026-12-29 23:59:56 regulamentos: 4 documento(s) listado(s).
+2026-12-29 23:59:57 portarias: 15 documento(s) listado(s).
+2026-12-29 23:59:59 portarias-direx: 4 documento(s) listado(s).
+2026-12-30 00:00:00 portarias-conjuntas: 2 documento(s) listado(s).
+2026-12-30 00:00:02 atos-conjuntos: 27 documento(s) listado(s).
+2026-12-30 00:00:03 atos-tecnicos-conjuntos: 16 documento(s) listado(s).
+2026-12-30 00:00:03 Sem novidades no acervo.
+2026-12-30 00:00:04 API /ingest CGIBS-Legislacao-Vol01.md -> HTTP 503
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Service Suspended</title>
+</head>
+<body>
+This service has been suspended.
+</body>
+</html>
+
