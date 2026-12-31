@@ -1,7 +1,7 @@
 # Legislação do CGIBS — Volume 01
 
 Fonte: https://cgibs.gov.br
-Atualizado em 30/12/2026 18:13. Contém 70 documento(s), sem repetição.
+Atualizado em 31/12/2026 00:13. Contém 72 documento(s), sem repetição.
 
 ## Índice
 
@@ -36,6 +36,8 @@ Atualizado em 30/12/2026 18:13. Contém 70 documento(s), sem repetição.
 - PORTARIA CGIBS/DIREX Nº05 DE 23 DE NOVEMBRO DE 2026 (publicado em 25/11/2026)
 - PORTARIA CGIBS/DIREX Nº06 DE 27 DE NOVEMBRO DE 2026 (publicado em 30/11/2026)
 - PORTARIA CGIBS/DIREX Nº07 DE 30 DE NOVEMBRO DE 2026 (publicado em 30/11/2026)
+- PORTARIA CGIBS/DIREX Nº 10, DE 30 DE DEZEMBRO DE 2026 (publicado em 30/12/2026)
+- PORTARIA CGIBS/DIREX Nº 9 , DE 30 DE DEZEMBRO DE 2026 (publicado em 30/12/2026)
 
 ### Portarias Conjuntas
 
@@ -21119,6 +21121,283 @@ Fazenda do Espírito Santo; Estado do Espírito Santo.
 Municipal; matrícula 8057176; Origem: Secretaria
 Municipal da Fazenda de São Paulo; Município de São
 Paulo γ SP.
+
+---
+
+## PORTARIA CGIBS/DIREX Nº 10, DE 30 DE DEZEMBRO DE 2026
+
+- **Seção:** Portarias DIREX
+- **Ementa:** —
+- **Publicado no site em:** 30/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/30195242-portaria-n10-adendo-centralizador-261230-194948.pdf
+
+### Texto integral
+
+PORTARIA CGIBS/DIREX Nº
+10 , DE 30 DE DEZEMBRO DE 2026
+
+Altera a Portaria CGIBS/DIREX nº 04, de
+23 de novembro de 2026, que designa a
+equipe de planejamento da contratação
+de serviços bancários e financeiros de
+banco centralizador para o Comitê
+Gestor do Imposto sobre Bens e Serviços
+– CGIBS.
+
+O DIRETOR - EXECUTIVO, A DIRETORA DE TESOURARIA, O DIRETOR DE
+ARRECADAÇÃO E COBRANÇA E A DIRETORA ADMINISTRATIVA DO COMITÊ
+GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS
+ - CGIBS , no uso das atribuições
+que lhes são conferidas pelo art. 12 e pelo item 5 do Anexo I da Resolução CGIBS
+nº 24 , de 12 de novembro de 2026, e pelo art. 4º, § 4º, da Resolução CGIBS nº 20,
+de 17 de novembro de 2026
+,
+CONSIDERANDO
+ a Portaria CGIBS/DIREX nº 4, de 23 de novembro de
+2026, que designa a Equipe de Planejamento da Contratação de serviços
+bancários e financeiros de banco centralizador para o CGIBS; e
+
+CONSIDERANDO
+ a necessidade de ampliar a composição da referida
+Equipe, a fim de assegurar a adequada condução das atividades da fase
+preparatória da contratação, observado o disposto nos arts. 7º e 18 da Lei nº 14.133,
+de 1º de abril de 202
+1,
+RESOLVEM:
+Art. 1º A Portaria CGIBS/DIREX nº 4, de 23 de novembro de 2026, passa a
+vigorar com as seguintes alterações
+:
+“Art. 1º ........................................................................................
+.............................................................................................
+IX – Rafael Nucci Leite; Ente Federativo: Salvador (BA); Cargo: Auditor
+Fazendário; Matrícula nº 315.302
+- 0; Origem: Secretaria da Fazenda de
+Salvador;
+X – Nicholas Luna Moreira; Ente Federativo: Paço do Lumiar (MA);
+Cargo: Auditor Fiscal; Matrícula nº 117350
+- 1; Origem: Secretaria Municipal de
+Receita, Urbanismo e Regularização Fundiária; e
+
+XI – Adenilson de Oliveira Ferreira; Ente Federativo: João Pessoa (PB);
+Cargo: Agente Fiscal Auditor de Tributação; Matrícula nº 34325
+- 1; Origem:
+Secretaria da Receita Municipal de João Pessoa.” (NR)
+
+Art. 2º Esta Portaria entra em vigor na data de sua
+disponibilização
+ no sítio
+eletrônico oficial do CGIBS.
+
+Brasília, 30 de dezembro de 2026.
+
+Assinatura digital
+
+Miqueas Libório de Jesus
+
+Diretor - Executivo do CGIBS
+
+Assinatura digital
+
+Cindy Ferreira Barbosa dos Santos
+
+Diretora Administrativa
+ do CGIBS
+
+Assinatura digital
+
+Elvira Cândida Cerdeira Silva
+Diretor a de Tesouraria do CGIBS
+
+Assinatura digital
+
+Wellington Alves da Silva Sobrinho
+Diretor de Arrecadação e Cobrança
+ do
+CGIBS
+
+---
+
+## PORTARIA CGIBS/DIREX Nº 9 , DE 30 DE DEZEMBRO DE 2026
+
+- **Seção:** Portarias DIREX
+- **Ementa:** —
+- **Publicado no site em:** 30/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/30195245-portaria-n9-publicidade-legal-261230-194926.pdf
+
+### Texto integral
+
+1
+PORTARIA CGIBS/DIREX Nº
+9, DE 30 DE DEZEMBRO DE 2026
+
+Designa a Equipe de Planejamento da
+Contratação relativa aos serviços de
+publicidade legal do Comitê Gestor do
+Imposto sobre Bens e Serviços
+– CGIBS,
+referentes à publicação de atos oficiais
+no Diário Oficial da União e à publicação
+de extratos de editais
+em jornal diário de
+grande circulação.
+
+O DIRETOR - EXECUTIVO E A DIRETORA ADMINISTRATIVA DO COMITÊ
+GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS
+ – CGIBS , no uso das atribuições
+que lhes são conferidas pelo art. 12, caput, combinado com o item 5 do Anexo I da
+Resolução CGIBS nº 24, de 2 de dezembro de 2026,
+
+CONSIDERANDO
+ o disposto no art. 49 da Lei Complementar nº 227, de
+13 de janeiro de 2026, que submete as licitações e as contratações realizadas pelo
+CGIBS às normas gerais de licitação e contratação aplicáveis às administrações
+públicas diretas, autárquicas e fundacio
+nais da União, dos Estados, do Distrito
+Federal e dos Municípios;
+
+CONSIDERANDO
+ que o art. 54, § 1º, da Lei nº 14.133, de 1º de abril de
+2021, exige, além da divulgação no Portal Nacional de Contratações Públicas
+–
+PNCP, a publicação do extrato do edital no Diário Oficial da União, do Estado, do
+Distrito Federal ou do Município, ou,
+no caso de consórcio público, do ente de maior
+nível entre eles, e em jornal diário de grande circulação;
+
+CONSIDERANDO
+ a previsão das contratações de serviços de
+publicidade legal no Plano de Contratações Anual do CGIBS;
+
+CONSIDERANDO
+ que o CGIBS se encontra em fase de estruturação
+institucional e, enquanto não dispõe de quadro próprio de pessoal, atua por meio
+de servidores disponibilizados pelos Estados e pelos Municípios;
+
+CONSIDERANDO
+ a necessidade de designar os agentes públicos que
+integrarão a equipe de planejamento e de adotar as providências da fase
+preparatória das contratações, observado o disposto nos arts. 7º e 18 da Lei nº
+14.133, de 2021,
+RESOLVEM:
+
+2
+Art. 1º Fica designada a Equipe de Planejamento da Contratação para
+realizar as atividades da fase preparatória das seguintes contratações relativas à
+publicidade legal do Comitê Gestor do Imposto sobre Bens e Serviços
+– CGIBS:
+I – publicação de atos oficiais e matérias de interesse do CGIBS no Diário
+Oficial da União, por meio da Imprensa Nacional; e
+
+II – publicação de extratos de editais e de outros atos em jornal diário de
+grande circulação, nos termos do art. 54, § 1º, da Lei nº 14.133, de 2021.
+
+Parágrafo único
+. A Equipe de que trata o caput será composta pelos
+seguintes servidores:
+
+I – Katlen Rose Sales Osorio, do Município de Macaé
+– RJ, Assistente
+Jurídico, matrícula nº 45.519, lotada na Procuradoria
+- Geral do Município,
+coordenadora;
+II – Anderson Aparecido Felix, do Estado de Minas Gerais, Auditor Fiscal
+da Receita Estadual, matrícula nº 372.489
+- 5, lotado na Secretaria de Estado de
+Fazenda de Minas Gerais;
+
+III – Rafael Aparecido Montanhari Costa
+, do Município de Cravinhos
+– SP,
+Escriturário, matrícula nº 10450.3, lotado na Secretaria Municipal de
+Administração e Finanças; e
+
+IV – Isabela Lopes de Oliveira, do Município de Curvelo
+– MG, Auxiliar
+Administrativo, matrícula nº 77891, lotada na Secretaria Municipal
+ de Fazenda de
+Curvelo.
+Art. 2º Compete à Equipe de Planejamento da Contratação realizar as
+atividades da fase preparatória das contratações de que trata o art. 1º, nos termos
+do art. 18 da Lei nº 14.133, de 2021, observada a regulamentação aplicável, em
+especial:
+I – caracterizar a necessidade administrativa a ser atendida e avaliar as
+alternativas disponíveis;
+
+II – elaborar o Estudo Técnico Preliminar, quando exigível, e os demais
+documentos de planejamento pertinentes;
+
+III – elaborar o Termo de Referência ou documento equivalente, a partir
+da solução definida na fase
+preparatória ;
+IV – realizar ou subsidiar os levantamentos de mercado, as pesquisas e
+estimativas de preços e a identificação
+dos requisitos da contratação;
+
+3
+V – identificar e avaliar os riscos relacionados à contratação e subsidiar
+a definição das medidas de tratamento cabíveis; e
+
+VI – promover a compatibilização dos documentos de planejamento e
+prestar os esclarecimentos técnicos necessários ao
+ prosseguimento da instrução
+processual.
+§ 1º A definição da solução a ser contratada deverá resultar dos estudos
+e avaliações realizados durante a fase
+ preparatória, observadas as necessidades
+institucionais identificadas, a viabilidade técnica e econômica e a legislação
+
+aplicável.
+§ 2º As atribuições previstas neste artigo não compreendem, por si sós,
+o exercício das competências de autorização da
+ contratação, julgamento,
+adjudicação, homologação ou outras atribuições decisórias reservadas às
+autoridades e aos
+ agentes competentes.
+
+Art. 3º A Equipe de Planejamento da Contratação atuará sob a
+coordenação da Diretoria Administrativa, especialmente quanto à instrução e ao
+prosseguimento dos processos de contratação e à integração dos respectivos
+procedimentos.
+
+Art. 4º A designação de que trata esta Portaria tem caráter específico e
+excepcional, em razão da atual fase de estruturação administrativa do CGIBS, e
+limita - se à fase preparatória das contratações de que trata o art. 1º, sem prejuízo
+das atribuições funcionais
+dos servidores nos respectivos órgãos de origem e das
+condições de sua disponibilização ao CGIBS.
+
+Art. 5º A Equipe de Planejamento da Contratação observará, no
+exercício de suas atribuições, a Lei nº 14.133, de 2021, a Lei Complementar nº 227,
+de 2026, a Resolução CGIBS nº 24, de 2026, e as demais normas aplicáveis,
+inclusive quanto à segregação de funções, à
+ prevenção de conflitos de interesses
+e à gestão de riscos.
+
+Parágrafo único
+. Os servidores designados deverão declarar a
+ausência de conflito de interesses antes de atuar em cada processo, nos termos
+do art. 12, § 2º, da Resolução CGIBS nº 24, de 2026.
+
+Art. 6º Esta Portaria entra em vigor na data de
+sua disponibilização no
+sítio eletrônico do CGIBS
+.
+
+Brasília, 30 de dezembro de 2026.
+
+4
+
+Assinatura digital
+
+Miqueas Libório de Jesus
+
+Diretor - Executivo do CGIBS
+
+Assinatura digital
+
+Cindy Ferreira Barbosa dos Santos
+
+Diretora Administrativa do CGIBS
 
 ---
 

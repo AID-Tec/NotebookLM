@@ -154,3 +154,6 @@ Simulação: 1 envio(s) previsto(s), nada foi alterado (--dry-run).
 2026-12-30 18:12:59 CGIBS-Resolucoes-Vol01.md atualizado: 26 resolucoes, 210900 palavras (42% do limite).
 2026-12-30 18:13:14 API /ingest CGIBS-Resolucoes-Vol01.md -> HTTP 200
 {"simulado":false,"teto":100,"acoes":[{"arquivo":"CGIBS-Resolucoes-Vol01.md","notebook":"45ff153b-515d-48c1-bc2d-98776bbeeabc","tipo":"substituir","motivo":"conteúdo mudou; a fonte antiga será trocada","fonte_id":"f7fb8402-1703-4e2e-88a4-0581ab42d9e8"}],"resultados":[{"arquivo":"CGIBS-Resolucoes-Vol01.md","ok":true,"fonte_id":"99dcc5eb-88e5-42d0-83cd-0ffd5b6f2486","erro":""}],"ignorados":[]}
+2026-12-31 00:13:33 Site lido: 26 resolucoes listadas; 26 ja capturadas.
+2026-12-31 00:13:33 Sem novidades.
+2026-12-31 00:13:33 Nada pendente para enviar ao NotebookLM.

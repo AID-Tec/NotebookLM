@@ -629,5 +629,23 @@
     "secao": "atos-conjuntos",
     "sha256": "d4cd95924465bbd3b34b834c5cc10b6192087bf9b96a0f55fd4766ad2413ed95",
     "capturado_em": "2026-12-30"
+  },
+  "portarias-direx|https://cgibs.gov.br/upload/arquivos/202612/30195245-portaria-n9-publicidade-legal-261230-194926.pdf": {
+    "titulo": "PORTARIA CGIBS/DIREX Nº 9 , DE 30 DE DEZEMBRO DE 2026",
+    "ementa": "",
+    "publicada": "30/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/30195245-portaria-n9-publicidade-legal-261230-194926.pdf",
+    "secao": "portarias-direx",
+    "sha256": "a768a868de186437c3fd236ec0e90a4b31c84baa26b58cadff8cd9dae33fd144",
+    "capturado_em": "2026-12-31"
+  },
+  "portarias-direx|https://cgibs.gov.br/upload/arquivos/202612/30195242-portaria-n10-adendo-centralizador-261230-194948.pdf": {
+    "titulo": "PORTARIA CGIBS/DIREX Nº 10, DE 30 DE DEZEMBRO DE 2026",
+    "ementa": "",
+    "publicada": "30/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/30195242-portaria-n10-adendo-centralizador-261230-194948.pdf",
+    "secao": "portarias-direx",
+    "sha256": "5e8766ca95a2a58aca4bbb5a2c586590e70733b54b0c63b5e1e3b8232e9c0708",
+    "capturado_em": "2026-12-31"
   }
 }
