@@ -1,7 +1,7 @@
 # Legislação do CGIBS — Volume 01
 
 Fonte: https://cgibs.gov.br
-Atualizado em 31/12/2026 00:13. Contém 72 documento(s), sem repetição.
+Atualizado em 31/12/2026 18:21. Contém 77 documento(s), sem repetição.
 
 ## Índice
 
@@ -75,6 +75,10 @@ Atualizado em 31/12/2026 00:13. Contém 72 documento(s), sem repetição.
 - ATO CONJUNTO RFB/CGIBS Nº 28, DE 29 DE DEZEMBRO DE 2026. (publicado em 29/12/2026)
 - ATO CONJUNTO RFB/CGIBS Nº 29, DE 29 DE DEZEMBRO DE 2026 (publicado em 29/12/2026)
 - ATO CONJUNTO RFB/CGIBS Nº 4, DE 30 DE JULHO DE 2026 (publicado em 31/07/2026)
+- ATO CONJUNTO RFB/CGIBS Nº 30, DE 30 DE DEZEMBRO DE 2026. (publicado em 31/12/2026)
+- ATO CONJUNTO RFB/CGIBS Nº 31, DE 30 DE DEZEMBRO DE 2026 (publicado em 31/12/2026)
+- ATO CONJUNTO RFB/CGIBS Nº 32, DE 30 DE DEZEMBRO DE 2026 (publicado em 31/12/2026)
+- ATO CONJUNTO RFB/CGIBS Nº 33, DE 30 DE DEZEMBRO DE 2026 (publicado em 31/12/2026)
 
 ### Atos Técnicos Conjuntos
 
@@ -94,6 +98,7 @@ Atualizado em 31/12/2026 00:13. Contém 72 documento(s), sem repetição.
 - ATO TÉCNICO CONJUNTO RFB/CGIBS Nº 2, DE 21 DE AGOSTO DE 2026 (publicado em 24/08/2026)
 - ATO TÉCNICO CONJUNTO RFB/CGIBS Nº 5, DE 22 DE SETEMBRO DE 2026 (publicado em 24/09/2026)
 - ATO TÉCNICO CONJUNTO RFB/CGIBS Nº 9, DE 20 DE OUTUBRO DE 2026 (publicado em 26/10/2026)
+- ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 18, DE 23 DE DEZEMBRO DE 2026 (publicado em 31/12/2026)
 
 ---
 
@@ -28436,6 +28441,604 @@ Dados: 2026.07.30
 
 ---
 
+## ATO CONJUNTO RFB/CGIBS Nº 30, DE 30 DE DEZEMBRO DE 2026.
+
+- **Seção:** Atos Conjuntos
+- **Ementa:** Dispõe sobre os efeitos da decisão do Supremo Tribunal Federal, no âmbito das Ações Diretas de Inconstitucionalidade nº 8.053/DF e nº 8.071/DF.
+- **Publicado no site em:** 31/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf
+
+### Texto integral
+
+ATO CONJUNTO RFB/CGIBS Nº 30, DE 30 DE DEZEMBRO DE  2026.
+
+Dispõe sobre os efeitos da decisão do Supremo
+Tribunal Federal, no âmbito das Ações Diretas
+de Inconstitucionalidade nº 8.053/DF e nº
+8.071/DF.
+
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO
+COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem,
+respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita
+Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento
+Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução
+CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o acordo homologado pelo Ministro Dias Toffoli,
+do Supremo Tribunal Federal, no âmbito das Ações Diretas de Inconstitucionalidade nº 8.053/DF e
+nº 8.071/DF, que adia de 1º de janeiro de 2027 para 1º de março de 2027 o início da incidência e da
+cobrança do Imposto sobre Bens e Serviços – IBS e da Contribuição Social sobre Bens e Serviços –
+CBS, e considerando a aprovação deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do
+Imposto sobre Bens e Serviços em sua 26ª Reunião Extraordinária, realizada em 30 de dezembro de
+2026, nos termos do art. 11, caput, inciso V, da Lei Complementar nº 227, de 13 de janeiro de 2026,
+
+RESOLVEM:
+
+Art. 1º Este Ato Conjunto dispõe sobre a alteração de datas e prazos em decorrência
+do acordo homologado pelo Ministro Dias Toffoli, do Supremo Tribunal Federal, no âmbito das Ações
+Diretas de Inconstitucionalidade nº 8.053/DF e nº 8.071/DF, que adia de 1º de janeiro de 2027 para
+1º de março de 2027 o início da incidência e da cobrança do Imposto sobre Bens e Serviços – IBS e
+da Contribuição Social sobre Bens e Serviços – CBS.
+Art. 2º As referências a 31 de dezembro de 2026 e a 1º de janeiro de 2027 serão
+consideradas como referências, respectivamente, a 28 de fevereiro de 2027 e a 1º de março de 2027,
+nos seguintes Atos Conjuntos:
+I - Ato Conjunto RFB/CGIBS nº 11, de 9 de dezembro de 2026, que dispõe sobre o
+procedimento específico para estimar o valor de mercado do bem imóvel;
+II - Ato Conjunto RFB/CGIBS nº 21, de 18 de dezembro de 2026, que dispõe sobre o
+procedimento de recálculo da CBS e do IBS incidentes sobre as alienações de unidades imobiliárias
+resultantes de incorporação imobiliária ou de parcelamento do solo, nas hipóteses em que tenha
+sido utilizado valor estimado para compor o redutor de ajuste no início das vendas;
+III - Ato Conjunto RFB/CGIBS nº 22, de 18 de dezembro de 2026, que dispõe sobre o
+laudo de avaliação para comprovação da deficiência e da condição de pessoa com transtorno do
+espectro autista e sobre o reconhecimento do direito às reduções a zero das alíquotas da CBS e do
+IBS na aquisição de automóveis; e
+
+IV - Ato Conjunto RFB/CGIBS nº 23, de 18 de dezembro de 2026, que dispõe sobre os
+critérios para determinação da base de cálculo da CBS e do IBS, nas operações de seguros de ramos
+elementares e de pessoas sem cobertura por sobrevivência.
+Art. 3º O disposto no art. 2º não se aplica ao art. 8º, caput, inciso I, alínea “a”, e § 1º,
+do Ato Conjunto RFB/CGIBS nº 11, de 9 de dezembro de 2026.
+Art. 4º A comprovação do valor de mercado com base em transações de imóveis
+equivalentes de que trata o art. 8º, caput, inciso II, do Ato Conjunto RFB/CGIBS nº 11, de 9 de
+dezembro de 2026, deverá abranger transações entre 1º de setembro de 2026 e 28 de fevereiro de
+2027.
+Art. 5º Relativamente às obrigações acessórias, ficam preservados os marcos
+temporais estabelecidos na legislação específica, observado o art. 6º.
+Art. 6º A produção de efeitos do art. 105, § 4º-A, inciso I, do Decreto nº 12.955, de
+29 de abril de 2026, e do art. 617, inciso IV, da Resolução CGIBS nº 6, de 30 de abril de 2026,
+relativamente à obrigatoriedade de inscrição no CNPJ da pessoa física na condição de contribuinte
+ou de responsável tributário, terá início em 1º de março de 2027.
+Art. 7º As referências às datas de 31 de dezembro de 2026 e de 1º de janeiro de 2027,
+no art. 465 do Decreto nº 12.955, de 29 de abril de 2026, e no art. 466 da Resolução CGIBS nº 6, de
+30 de abril de 2026, serão consideradas como referências, respectivamente, às datas de 28 de
+fevereiro de 2027 e de 1º de março de 2027.
+Parágrafo único. O saldo a recuperar, inclusive decorrente de créditos presumidos, em
+28 de fevereiro de 2027, relativo à apuração de que tratam os arts. 44 do Decreto nº 12.955, de 29
+de abril de 2026 e da Resolução CGIBS nº 6, de 30 de abril de 2026, será desconsiderado para fins
+da apuração da CBS e do IBS relacionada aos fatos geradores que ocorrerem a partir de 1º de março
+de 2027, bem como não será objeto de ressarcimento.
+Art. 8º O disposto neste Ato Conjunto aplica-se enquanto perdurarem os efeitos da
+decisão que homologou o Instrumento de Acordo e Composição Judicial no âmbito das Ações Diretas
+de Inconstitucionalidade nº 8.053/DF e nº 8.071/DF.
+Art. 9º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial
+da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS.
+
+Assinatura digital
+ROBINSON SAKIYAMA BARREIRINHAS
+Secretário Especial da Receita Federal do Brasil
+Assinatura digital
+FLÁVIO CÉSAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do Imposto sobre
+Bens e Serviços
+
+---
+
+## ATO CONJUNTO RFB/CGIBS Nº 31, DE 30 DE DEZEMBRO DE 2026
+
+- **Seção:** Atos Conjuntos
+- **Ementa:** Dispõe sobre a conversão à temperatura de 20 °C (vinte graus Celsius) do volume dos combustíveis líquidos comercializados por volume, para fins de determinação da base de cálculo do Imposto sobre Bens e Serviços – IBS e da Contribuição Social sobre Bens e Serviços – CBS no regime específico dos combustíveis.
+- **Publicado no site em:** 31/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/31111005-ato-conjunto-rfb-cgibs-31-30-12-261231-110524.pdf
+
+### Texto integral
+
+1 de 7
+ATO CONJUNTO RFB/CGIBS Nº 31, DE 30 DE DEZEMBRO DE 2026
+Dispõe sobre a conversão à temperatura de 20 °C
+(vinte graus Celsius) do volume dos combustíveis
+líquidos comercializados por volume, para fins de
+determinação da base de cálculo do Imposto sobre
+Bens e Serviços – IBS e da Contribuição Social sobre
+Bens e Serviços – CBS no regime específico dos
+combustíveis.
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ
+GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem,
+respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita
+Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento
+Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução
+CGIBS nº 4, de 8 de abril de 2026, tendo em vista o disposto nos arts. 260, § 2º do Decreto nº 12.955, de
+29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a aprovação deste
+Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços em sua 26ª
+Reunião Extraordinária, realizada em 30 de dezembro de 2026, nos termos do art. 11, caput, inciso V, da
+Lei Complementar nº 227, de 13 de janeiro de 2026,
+RESOLVEM:
+CAPÍTULO I
+DISPOSIÇÕES PRELIMINARES
+Art. 1º  Este Ato Conjunto disciplina a conversão à temperatura de 20 °C (vinte graus Celsius)
+do volume dos combustíveis líquidos comercializados por volume, de que tratam os arts. 260, § 2º, do
+Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, para fins de
+determinação da base de cálculo e de informação de volume nos documentos fiscais relativos às
+operações com esses combustíveis.
+Parágrafo único. O disposto neste Ato Conjunto aplica-se aos combustíveis cuja unidade de
+medida seja o litro, nos termos dos arts. 260, § 3º, do Decreto nº 12.955, de 29 de abril de 2026, e da
+Resolução CGIBS nº 6, de 30 de abril de 2026:
+I - gasolina A e suas correntes;
+II - etanol anidro combustível – EAC;
+III - óleo diesel A e suas correntes;
+IV - biodiesel – B100;
+
+2 de 7
+V -  etanol hidratado combustível – EHC;
+VI - querosene de aviação – QAV; e
+VII - combustíveis líquidos relacionados no ato conjunto de que tratam os arts. 259, caput,
+inciso XII, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026,
+cuja unidade de medida seja o litro.
+Art. 2º  Para fins deste Ato Conjunto, considera-se:
+I - temperatura observada: a temperatura do produto, em graus Celsius, medida no
+momento da transferência de custódia;
+II - volume observado – Vobs: o volume do produto à temperatura observada, em litros;
+III - massa específica a 20 °C: a massa específica do produto à temperatura de 20 °C (vinte
+graus Celsius), em quilogramas por metro cúbico, determinada a partir da massa específica observada;
+IV - coeficiente de correção de volume – CCV: o coeficiente, obtido nas tabelas de que trata
+o art. 4º, correspondente à massa específica a 20 °C (vinte graus Celsius) e à temperatura observada do
+produto;
+V - volume a 20 °C – V20: o volume do produto convertido à temperatura de 20 °C (vinte
+graus Celsius), em litros; e
+VI - fator de correção do volume – FCV: o fator médio, por unidade federada, equivalente à
+razão entre o volume a 20 °C e o volume observado, conforme divulgado no Anexo Único.
+CAPÍTULO II
+DA CONVERSÃO DO VOLUME
+Art. 3º  A base de cálculo do IBS e da CBS nas operações com os combustíveis de que trata
+o art. 1º corresponde ao volume a 20 °C, obtido pela seguinte fórmula:
+V20 = Vobs × CCV
+§ 1º  A conversão será efetuada por operação ou por carregamento, com aplicação do CCV
+com, no mínimo, quatro casas decimais, e o volume a 20 °C será expresso em litros, arredondado para três
+casas decimais.
+§ 2º  Quando a quantidade for apurada em massa, o volume a 20 °C corresponderá ao
+quociente entre a massa e a massa específica do produto a 20 °C, convertido em litros.
+§ 3º  A quantidade de gasolina A de que trata o art. 265, § 1º, inciso II, do Decreto nº 12.955,
+de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, utilizada no cálculo da retenção
+relativa ao EAC, corresponde ao volume a 20 °C apurado na forma deste artigo.
+Art. 4º  O CCV será obtido nas seguintes tabelas e normas técnicas:
+I - para a gasolina A, o óleo diesel A, o querosene de aviação e as respectivas correntes, nas
+Tabelas I e II da Resolução ANP nº 894, de 18 de novembro de 2022, editada pela Agência Nacional do
+Petróleo, Gás Natural e Biocombustíveis – ANP;
+II - para o EAC e o EHC, nas tabelas de massa específica e de teor alcoólico em função da
+temperatura previstas na norma ABNT NBR 5992, ou em norma técnica que a substitua, observada a
+regulamentação da ANP; e
+
+3 de 7
+III - para o B100 e os demais biocombustíveis líquidos, nas tabelas ou nos métodos de
+correção estabelecidos pela ANP para o produto.
+§ 1º  As alterações das tabelas e normas técnicas de que trata o caput aplicam-se a partir
+de sua vigência, independentemente de alteração deste Ato Conjunto.
+§ 2º  Para as misturas de combustíveis, inclusive a gasolina C e o óleo diesel B, a conversão
+observará o método estabelecido pela ANP para a mistura ou, na sua falta, a tabela aplicável ao
+componente fóssil.
+Art. 5º  A temperatura observada e a massa específica serão determinadas no momento da
+transferência de custódia do produto, mediante instrumentos e procedimentos de medição que atendam
+à regulamentação metrológica da ANP e do Instituto Nacional de Metrologia, Qualidade e Tecnologia –
+Inmetro.
+§ 1º  Os registros de temperatura observada, de massa específica e de volume observado
+serão mantidos pelo contribuinte ou responsável à disposição das administrações tributárias até o término
+do prazo decadencial.
+§ 2º  Na importação, o volume a 20 °C (vinte graus Celsius) será apurado com base no
+certificado de quantidade emitido na descarga do produto por firma inspetora credenciada pela ANP e
+informado na declaração de importação.
+CAPÍTULO III
+DOS DOCUMENTOS FISCAIS
+Art. 6º  Nas operações sujeitas à incidência única do IBS e da CBS e nas operações em que
+for efetuada a retenção de que trata o art. 265 do Decreto nº 12.955, de 29 de abril de 2026, e da
+Resolução CGIBS nº 6, de 30 de abril de 2026, o documento fiscal eletrônico informará:
+I - o volume a 20 °C (vinte graus Celsius), como quantidade comercializada e base de cálculo;
+e
+II - o volume observado, a temperatura observada e a massa específica a 20 °C (vinte graus
+Celsius), nos campos próprios do grupo de informações de combustíveis, na forma da documentação
+técnica.
+Art. 7º  Nas operações subsequentes à incidência única, a distribuidora de combustíveis e
+o transportador-revendedor-retalhista – TRR que comercializarem combustível à temperatura ambiente
+informarão, no documento fiscal eletrônico, também o volume convertido a 20 °C (vinte graus Celsius),
+mediante aplicação do CCV ou do FCV da unidade federada de saída.
+§ 1º  Para fins do art. 267, § 3º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução
+CGIBS nº 6, de 30 de abril de 2026, os valores do IBS e da CBS recolhidos antecipadamente, informados
+por unidade de medida no documento fiscal relativo à operação à temperatura ambiente, serão calculados
+sobre o volume convertido a 20 °C.
+§ 2º  Para fins do art. 267, § 4º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução
+CGIBS nº 6, de 30 de abril de 2026, o volume de combustível corresponde ao volume convertido a 20 °C
+(vinte graus Celsius), na forma do § 1º.
+§ 3º  Na venda a consumidor final pelo revendedor varejista, o volume convertido a 20 °C
+(vinte graus Celsius) será obtido mediante aplicação do FCV da unidade federada de localização do
+estabelecimento, sempre que exigida a informação dos valores de que trata o § 1º.
+
+4 de 7
+CAPÍTULO IV
+DA VARIAÇÃO VOLUMÉTRICA
+Art. 8º  Não constitui nova operação tributável, nem enseja nova incidência do IBS e da CBS,
+a saída de combustível à temperatura ambiente em volume superior ao adquirido a 20 °C (vinte graus
+Celsius), decorrente exclusivamente de variação volumétrica em razão da temperatura, desde que a
+variação esteja dentro do limite resultante da aplicação do FCV da unidade federada.
+§ 1º  A variação volumétrica negativa decorrente exclusivamente da temperatura, dentro
+do limite de que trata o caput, não gera direito a crédito, restituição ou ressarcimento.
+§ 2º  A variação superior ao limite de que trata o caput será objeto de verificação fiscal,
+podendo caracterizar operação desacompanhada de documento fiscal, nos termos da legislação do IBS e
+da CBS, e terá como parâmetro o volume não justificado, apurado por estabelecimento e por período de
+apuração mediante a seguinte fórmula:
+VNJ = (EF + S) − [EI + E + (E20 / FCV)]
+em que:
+I - VNJ: volume não justificado;
+II - EF: volume em estoque final, à temperatura ambiente;
+III - S: volume total de saídas, à temperatura ambiente;
+IV - EI: volume em estoque inicial, à temperatura ambiente;
+V - E: volume total de entradas faturadas à temperatura ambiente; e
+VI - E20: volume total de entradas faturadas a 20 °C.
+Art. 9º  O FCV de cada unidade federada é o constante no Anexo Único a este Ato Conjunto.
+CAPÍTULO V
+DISPOSIÇÕES FINAIS
+Art. 10.  Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da
+União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços, produzindo efeitos em
+relação aos fatos geradores ocorridos a partir de 1º de janeiro de 2027.
+Parágrafo único.  Em relação ao IBS, o disposto neste Ato Conjunto aplica-se à determinação
+da base de cálculo a partir da vigência das alíquotas específicas do imposto sobre combustíveis e, até
+então, à determinação das quantidades utilizadas no cálculo do IBS incidente sobre combustíveis em 2027
+e 2028.
+
+5 de 7
+
+Assinatura digital
+ROBINSON SAKIYAMA BARREIRINHAS
+Secretário Especial da Receita Federal do Brasil
+
+Assinatura digital
+FLÁVIO CÉSAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do Imposto sobre
+Bens e Serviços
+
+6 de 7
+ANEXO ÚNICO
+FATOR DE CORREÇÃO DO VOLUME (FCV)
+
+Produto
+UF
+Temperatura (°C)
+Gasolina A
+Óleo Diesel A
+
+Fator
+Fator
+AC
+27,5
+0,9917
+0,9939
+AL
+28,0
+0,9912
+0,9935
+AM
+30,0
+0,9890
+0,9918
+AP
+29,5
+0,9895
+0,9923
+BA
+27,5
+0,9917
+0,9939
+CE
+29,0
+0,9901
+0,9927
+DF
+24,0
+0,9956
+0,9967
+ES
+27,0
+0,9923
+0,9943
+GO
+26,5
+0,9928
+0,9947
+MA
+30,0
+0,9890
+0,9918
+MG
+24,0
+0,9956
+0,9967
+MS
+27,5
+0,9917
+0,9939
+MT
+28,5
+0,9906
+0,9931
+PA
+29,0
+0,9901
+0,9927
+
+7 de 7
+PB
+28,0
+0,9912
+0,9935
+PE
+28,0
+0,9912
+0,9935
+PI
+30,0
+0,9890
+0,9918
+PR
+22,5
+0,9973
+0,9980
+RJ
+26,0
+0,9934
+0,9951
+RN
+29,5
+0,9895
+0,9923
+RO
+29,5
+0,9895
+0,9923
+RR
+30,5
+0,9884
+0,9914
+RS
+21,0
+0,9989
+0,9992
+SC
+23,5
+0,9962
+0,9971
+SE
+28,5
+0,9906
+0,9931
+SP
+23,0
+0,9967
+0,9976
+TO
+29,0
+0,9901
+0,9927
+
+---
+
+## ATO CONJUNTO RFB/CGIBS Nº 32, DE 30 DE DEZEMBRO DE 2026
+
+- **Seção:** Atos Conjuntos
+- **Ementa:** Estabelece hipóteses em que o pagamento da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS incidentes na importação de bens materiais por sujeito passivo certificado no Programa Brasileiro de Operador Econômico Autorizado – Programa OEA poderá ocorrer em momento posterior à entrega dos bens submetidos a despacho para consumo.
+- **Publicado no site em:** 31/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/31111009-ato-conjunto-rfb-cgibs-32-30-12-doupdf-261231-110511.pdf
+
+### Texto integral
+
+1 de 3
+ATO CONJUNTO RFB/CGIBS Nº 32, DE 30 DE DEZEMBRO DE 2026
+Estabelece hipóteses em que o pagamento da
+Contribuição Social sobre Bens e Serviços – CBS e do
+Imposto sobre Bens e Serviços – IBS incidentes na
+importação de bens materiais por sujeito passivo
+certificado no Programa Brasileiro de Operador
+Econômico Autorizado – Programa OEA poderá
+ocorrer em momento posterior à entrega dos bens
+submetidos a despacho para consumo.
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ
+GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem,
+respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita
+Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento
+Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução
+CGIBS nº 4, de 8 de abril de 2026, tendo em vista o disposto nos arts. 87, § 3º, inciso I, e § 4º, do Decreto
+nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a
+aprovação deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços
+em sua 26ª Reunião Extraordinária, realizada em 30 de dezembro de 2026, nos termos do art. 11, caput,
+inciso V, da Lei Complementar nº 227, de 13 de janeiro de 2026,
+
+RESOLVEM:
+
+Art. 1º Este Ato Conjunto estabelece as hipóteses em que o pagamento da Contribuição
+Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS incidentes na importação de
+bens materiais, realizada por sujeito passivo certificado no Programa Brasileiro de Operador Econômico
+Autorizado – Programa OEA, poderá ocorrer em momento posterior à entrega dos bens submetidos a
+despacho para consumo.
+Art. 2º A opção pela postergação do pagamento referida no art. 1º poderá ser exercida nas
+seguintes operações:
+I - importação definitiva; e
+II - aquisição de bens materiais depositados em entreposto aduaneiro, inclusive de bens
+entrepostados por terceiros não certificados no Programa OEA.
+Art. 3º São requisitos para a fruição da postergação do pagamento da CBS e do IBS:
+I - o sujeito passivo deverá ser certificado no Programa OEA em modalidade e nível de
+certificação que permita a postergação do pagamento dos tributos devidos na operação de importação,
+conforme previsto em legislação específica;
+
+2 de 3
+II - o despacho aduaneiro deverá ser realizado com base em Declaração Única de
+Importação – DUIMP; e
+III - deverá ser indicado na DUIMP o enquadramento específico correspondente ao
+tratamento disciplinado por este Ato Conjunto.
+§ 1º O sujeito passivo que não efetuar o pagamento da CBS e do IBS postergados nos termos
+deste Ato Conjunto até a data estabelecida no art. 5º fica impedido de optar pela postergação para todas
+as declarações de importação registradas após essa data.
+§ 2º O impedimento de que trata o § 1º perdura até a regularização da situação pelo sujeito
+passivo.
+§ 3º A certificação no Programa OEA referida no inciso I do caput deverá permanecer válida
+desde a data de registro da DUIMP até a data de ocorrência do evento que determina o prazo de
+pagamento de que trata o art. 5º, caput, incisos I a III.
+Art. 4º A postergação do pagamento referida no art. 1º não dispensa o cumprimento das
+demais condições estabelecidas na legislação para as hipóteses em que houver entrega dos bens pelo
+depositário.
+Art. 5º O montante da CBS e do IBS objeto de postergação deverá ser pago até o vigésimo
+dia do mês subsequente à data da:
+I - entrega pelo depositário de recinto alfandegado dos bens submetidos a despacho para
+consumo;
+II - liberação dos bens pela autoridade aduaneira, quando a entrega ocorrer antes dessa
+liberação; ou
+III - liberação da declaração de importação utilizada no despacho para destinação ao
+mercado interno de bens sob regime suspensivo do pagamento do IBS e da CBS.
+§ 1º Quando o vencimento a que se refere o caput recair em dia não útil, o pagamento
+poderá ser efetuado no primeiro dia útil subsequente.
+§ 2º O pagamento será efetuado pelos meios e códigos de receita estabelecidos pela RFB e
+pelo CGIBS.
+§ 3º A retificação da DUIMP após o pagamento postergado da qual decorra alteração nos
+valores do IBS ou da CBS produzirá os efeitos previstos na legislação tributária e aduaneira, sem prejuízo
+da exigência de eventual diferença acompanhada dos acréscimos legais cabíveis calculados a partir da data
+de vencimento de que trata o caput.
+Art. 6º A RFB e o CGIBS realizarão o controle dos valores objeto de postergação do
+pagamento de forma integrada e, preferencialmente, automatizada.
+Parágrafo único.  Os créditos tributários constituídos serão disponibilizados nos sistemas da
+RFB e do CGIBS para controle, pagamento, cobrança e fiscalização.
+Art. 7º O pagamento efetuado após a data de vencimento prevista no art. 5º ficará sujeito
+à cobrança dos acréscimos previstos na legislação, calculados a partir do primeiro dia subsequente ao do
+vencimento.
+Parágrafo único. O atraso ou descumprimento de obrigação de pagamento objeto de
+postergação não invalida a entrega dos bens nem altera a constituição dos créditos tributários, sem
+prejuízo da cobrança de ofício e das demais medidas previstas na legislação.
+
+3 de 3
+Art. 8º A exclusão da certificação no Programa OEA ou a interrupção da fruição dos
+benefícios do Programa OEA impedem a opção pela postergação do pagamento em novas operações a
+partir da data de produção dos efeitos da respectiva decisão ou declaração.
+Parágrafo único.  O disposto no caput não altera a data de vencimento aplicável às
+operações anteriormente registradas.
+Art. 9º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da
+União e no sítio eletrônico do CGIBS, produzindo efeitos de 1º de janeiro de 2027 a 31 de dezembro de
+2027.
+
+Assinatura digital
+ROBINSON SAKIYAMA BARREIRINHAS
+Secretário Especial da Receita Federal do Brasil
+Assinatura digital
+FLÁVIO CÉSAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do Imposto sobre
+Bens e Serviços
+
+---
+
+## ATO CONJUNTO RFB/CGIBS Nº 33, DE 30 DE DEZEMBRO DE 2026
+
+- **Seção:** Atos Conjuntos
+- **Ementa:** Disciplina o pagamento da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS devidos na importação de bens materiais por remessas internacionais, realizado pela empresa pública prestadora de serviço postal ou por empresa de courier responsável pelo despacho aduaneiro.
+- **Publicado no site em:** 31/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/31111013-ato-conjunto-rfb-cgibs-33-30-12-261231-110456.pdf
+
+### Texto integral
+
+ATO CONJUNTO RFB/CGIBS Nº 33, DE 30 DE DEZEMBRO DE 2026
+
+Disciplina o pagamento da Contribuição Social sobre
+Bens e Serviços – CBS e do Imposto sobre Bens e
+Serviços – IBS devidos na importação de bens
+materiais por remessas internacionais, realizado pela
+empresa pública prestadora de serviço postal ou por
+empresa de courier responsável pelo despacho
+aduaneiro.
+
+O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ
+GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem,
+respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita
+Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento
+Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução
+CGIBS nº 4, de 8 de abril de 2026, tendo em vista o disposto nos arts. 175, § 3º, do Decreto nº 12.955, de
+29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, e considerando a aprovação deste
+Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços em sua 26ª
+Reunião Extraordinária, realizada em 30 de dezembro de 2026, nos termos do art. 11, caput, inciso V, da
+Lei Complementar nº 227, de 13 de janeiro de 2026,
+
+RESOLVEM:
+
+Art. 1º Este Ato Conjunto disciplina o pagamento da Contribuição Social sobre Bens e
+Serviços – CBS e do Imposto sobre Bens e Serviços – IBS incidentes na importação de bens materiais por
+meio de remessas internacionais, nas hipóteses previstas nos arts. 175 do Decreto nº 12.955, de 29 de
+abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
+Parágrafo único.  O disposto neste Ato Conjunto aplica-se às remessas internacionais
+submetidas a despacho aduaneiro com base em Declaração de Importação de Remessa – DIR.
+Art. 2º O pagamento dos valores correspondentes à CBS e ao IBS devidos na importação
+será efetuado pelo destinatário da remessa internacional, ou em seu nome, à empresa pública prestadora
+de serviço postal ou à empresa de transporte internacional expresso porta a porta (empresa de courier)
+responsável pelo despacho aduaneiro.
+
+Parágrafo único.  O pagamento de que trata o caput deste artigo observará os prazos
+aplicáveis às remessas internacionais estabelecidos na legislação específica.
+Art. 3º A empresa pública prestadora de serviço postal ou a empresa de courier deverá
+disponibilizar ao destinatário da remessa internacional demonstrativo que contenha, no mínimo:
+I - a identificação da empresa;
+II - o código de identificação da remessa;
+III - o número da DIR;
+IV - a descrição e o valor dos bens;
+V - o valor e a base de cálculo da CBS;
+VI - o valor e a base de cálculo do IBS;
+VII - o valor de multas e acréscimos legais relativos à CBS e ao IBS, quando for o caso; e
+VIII - a discriminação dos demais tributos e valores incidentes sobre a remessa.
+§ 1º Os valores da CBS e do IBS deverão ser apresentados separadamente entre si e dos
+demais tributos, multas, acréscimos legais, tarifas e encargos incidentes sobre a remessa.
+§ 2º O demonstrativo poderá ser disponibilizado por meio eletrônico.
+Art. 4º A empresa pública prestadora de serviço postal ou a empresa de courier deverá
+fornecer ao destinatário comprovante dos valores recebidos a título de CBS e de IBS.
+Parágrafo único.  O comprovante de que trata o caput deste artigo:
+I - deverá permitir a identificação:
+a) da remessa internacional;
+b) da respectiva DIR;
+c) do valor recebido a título de CBS;
+d) do valor recebido a título de IBS; e
+e) da data do pagamento;
+II - poderá integrar o demonstrativo de que trata o art. 3º; e
+III - poderá ser disponibilizado por meio eletrônico.
+Art. 5º O recolhimento dos valores da CBS e do IBS será efetuado pela empresa pública
+prestadora de serviço postal ou pela empresa de courier responsável pelo despacho aduaneiro, em seu
+nome e sob o respectivo número de inscrição no Cadastro Nacional da Pessoa Jurídica, com a identificação
+da remessa e do respectivo destinatário.
+§ 1º A CBS e o IBS serão recolhidos separadamente, por meio dos documentos, sistemas ou
+instrumentos de arrecadação estabelecidos para cada tributo.
+§ 2º O recolhimento poderá ser efetuado de forma consolidada para grupo de remessas,
+desde que:
+I - seja possível identificar as remessas e as respectivas DIR;
+II - os valores da CBS e do IBS sejam individualizados por remessa; e
+
+III - a soma dos valores individualizados corresponda ao total recolhido para cada tributo.
+§ 3º O recolhimento observará os prazos estabelecidos na legislação específica.
+Art. 6º A empresa pública prestadora de serviço postal ou a empresa de courier deverá
+prestar, nos sistemas próprios, as informações necessárias à vinculação entre:
+I - a remessa internacional;
+II - a DIR;
+III - o pagamento efetuado pelo destinatário, ou em seu nome; e
+IV - os valores da CBS e do IBS recolhidos.
+Parágrafo único.  As informações deverão ser prestadas separadamente para a CBS e para o
+IBS, ainda que os valores tenham sido cobrados do destinatário em uma única operação de pagamento.
+Art. 7º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da União
+e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços.
+
+Assinatura digital
+ROBINSON SAKIYAMA BARREIRINHAS
+Secretário Especial da Receita Federal do Brasil
+Assinatura digital
+FLÁVIO CÉSAR MENDES DE OLIVEIRA
+Presidente do Comitê Gestor do Imposto sobre
+Bens e Serviços
+
+---
+
 ## ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 16, DE 15 DE DEZEMBRO DE 2026
 
 - **Seção:** Atos Técnicos Conjuntos
@@ -40467,3 +41070,66 @@ RFB
 Siglas:
 Secretaria Especial da Receita Federal do Brasil – RFB
 Diretoria Executiva do Comitê Gestor do Imposto sobre Bens e Serviços – DIREX
+
+---
+
+## ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 18, DE 23 DE DEZEMBRO DE 2026
+
+- **Seção:** Atos Técnicos Conjuntos
+- **Ementa:** —
+- **Publicado no site em:** 31/12/2026
+- **PDF original:** https://cgibs.gov.br/upload/arquivos/202612/31101854-atc-18-2026-dere-assinado-assinado-261231-101840.pdf
+
+### Texto integral
+
+1 de 2
+ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 18, DE 23 DE DEZEMBRO DE 2026
+Dispõe sobre a aprovação, pela Secretaria Especial da
+Receita Federal do Brasil – RFB e pelo Comitê Gestor
+do Imposto sobre Bens e Serviços – CGIBS, da
+documentação técnica da Declaração de Regimes
+Específicos – DeRE.
+A SUBSECRETÁRIA DE FISCALIZAÇÃO DA SECRETARIA ESPECIAL DA RECEITA FEDERAL DO
+BRASIL – RFB, o COORDENADOR-GERAL DE FISCALIZAÇÃO DA RFB, o DIRETOR-EXECUTIVO DO COMITÊ
+GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS e o DIRETOR DE INFORMAÇÕES ECONÔMICO-
+FISCAIS DO CGIBS, no uso das atribuições que lhes conferem, respectivamente, os arts. 357, caput, inciso
+III, e 358, caput, inciso II, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil,
+aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e a Resolução CGIBS nº 17, de 30 de julho de
+2026, com fundamento no disposto nos arts. 112 e 116 do Decreto nº 12.955, de 29 de abril de 2026, e
+nos arts. 112 e 116 da Resolução CGIBS nº 6, de 30 de abril de 2026,
+RESOLVEM:
+Art. 1º Fica aprovada a documentação técnica a seguir indicada, aplicável à Contribuição
+Social sobre Bens e Serviços – CBS e ao Imposto sobre Bens e Serviços – IBS, relativa à Declaração de
+Regimes Específicos – DeRE:
+I - Manual de Orientação do Usuário da DeRE – MOD - versão 1.4.1;
+II - Leiautes da DeRE - Especificação Técnica dos Eventos - versão 1.4.1; e
+III - Leiautes da DeRE - Anexo II - Regras de Validação - versão 1.4.1.
+Parágrafo único. A documentação técnica a que se refere o caput será disponibilizada nos
+sítios eletrônicos https://www.gov.br/sped e https://www.cgibs.gov.br, neste último também em formato
+eletrônico interativo.
+Art. 2º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de sua publicação
+no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS.
+
+2 de 2
+
+Assinatura digital
+VANDRÉIA MOTA ROCHA
+Auditora-Fiscal da Receita Federal do Brasil
+Subsecretária de Fiscalização da RFB
+
+Assinatura digital
+MIQUEAS LIBÓRIO DE JESUS
+Auditor-Fiscal de Tributos do Município de
+Joinville - SC
+Diretor-Executivo do CGIBS
+
+Assinatura digital
+JULIANO CARDOSO DE SOUZA LAPA
+Auditor-Fiscal da Receita Federal do Brasil
+Coordenador-Geral de Fiscalização da RFB
+
+Assinatura digital
+LUIZ DIAS DE ALENCAR NETO
+Auditor-Fiscal de Tributos Estaduais do Amazonas
+Diretor de Informações Econômico-Fiscais do
+CGIBS
