@@ -692,5 +692,23 @@
     "secao": "atos-tecnicos-conjuntos",
     "sha256": "c860ac3c4d36f9dc24b165a78ab216f63410fe854a151fc7b262fd1933abed27",
     "capturado_em": "2026-12-31"
+  },
+  "portarias-conjuntas|https://cgibs.gov.br/upload/arquivos/202612/31222427-portaria-conjunta-mf-cgibs-n-19-261231-221304.pdf": {
+    "titulo": "PORTARIA CONJUNTA MF/CGIBS Nº 19, DE 31 DE DEZEMBRO DE 2026",
+    "ementa": "",
+    "publicada": "31/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/31222427-portaria-conjunta-mf-cgibs-n-19-261231-221304.pdf",
+    "secao": "portarias-conjuntas",
+    "sha256": "455215880ccb6c5ae3d76a60e059aa1143ef401975b1977429b325966dd8ef0b",
+    "capturado_em": "2027-01-01"
+  },
+  "portarias-conjuntas|https://cgibs.gov.br/upload/arquivos/202612/31221917-portaria-conjunta-mf-cgibs-n-20-261231-221317.pdf": {
+    "titulo": "PORTARIA CONJUNTA MF/CGIBS Nº 20, DE 31 DE DEZEMBRO DE 2026",
+    "ementa": "",
+    "publicada": "31/12/2026",
+    "pdf": "https://cgibs.gov.br/upload/arquivos/202612/31221917-portaria-conjunta-mf-cgibs-n-20-261231-221317.pdf",
+    "secao": "portarias-conjuntas",
+    "sha256": "3589ee9e207af40769dfe83bcc44926c220447564797dc7cefbb5b9c52a22d42",
+    "capturado_em": "2027-01-01"
   }
 }
